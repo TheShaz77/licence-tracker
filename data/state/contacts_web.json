@@ -1215,9 +1215,9 @@
 "period": "2025-05-31"
 },
 "ch:01872472": {
-"employees": 11,
+"employees": 10,
 "name": "Kamco Limited",
-"period": "2025-06-30"
+"period": "2026-06-30"
 },
 "ch:01872912": {
 "employees": 1,
@@ -1851,9 +1851,9 @@
 "period": "2026-03-31"
 },
 "ch:02687953": {
-"employees": 6,
+"employees": 5,
 "name": "DEALPRAISE LIMITED",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:02687975": {
 "employees": 1,
@@ -2395,6 +2395,11 @@
 "name": "BOGNOR PIER LEISURE LIMITED",
 "period": "2025-10-31"
 },
+"ch:03201001": {
+"employees": 4,
+"name": "ST BARNABAS PROMOTIONS LIMITED",
+"period": "2026-03-31"
+},
 "ch:03202367": {
 "employees": 3,
 "name": "BEAUTY CREATIONS LTD",
@@ -2495,7 +2500,7 @@
 "ch:03298547": {
 "employees": 1,
 "name": "Kevin's Cloth Emporium Limited",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:03300914": {
 "employees": 1,
@@ -3265,6 +3270,11 @@
 "employees": 1,
 "name": "Stan Somers (Racing) Limited",
 "period": "2026-05-31"
+},
+"ch:03786396": {
+"employees": 7,
+"name": "Inara-Transfers Limited",
+"period": "2025-12-31"
 },
 "ch:03796307": {
 "employees": 1,
@@ -7029,9 +7039,9 @@
 "period": "2025-04-30"
 },
 "ch:05105706": {
-"employees": 2,
-"name": "Maps Ltd",
-"period": "2025-03-31"
+"employees": 0,
+"name": "MAPS LTD",
+"period": "2026-03-31"
 },
 "ch:05107083": {
 "employees": 5,
@@ -8013,9 +8023,9 @@
 "period": "2026-03-31"
 },
 "ch:05376547": {
-"employees": 8,
+"employees": 9,
 "name": "P &amp; J Butterworth Limited",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:05378186": {
 "employees": 1,
@@ -9957,9 +9967,9 @@
 "period": "2025-03-31"
 },
 "ch:05954749": {
-"employees": 7,
+"employees": 0,
 "name": "M.A.G. Financial Services Limited",
-"period": "2025-10-31"
+"period": "2026-10-31"
 },
 "ch:05956669": {
 "employees": 2,
@@ -16510,7 +16520,7 @@
 "ch:07520084": {
 "employees": 1,
 "name": "Gary Martin Limited",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:07520196": {
 "employees": 12,
@@ -19850,6 +19860,11 @@
 "name": "B &amp; K NEWSAGENTS LTD",
 "period": "2026-05-31"
 },
+"ch:08075710": {
+"employees": 0,
+"name": "Khera World Ltd",
+"period": "2025-11-30"
+},
 "ch:08077564": {
 "employees": 4,
 "name": "Shop &amp; Save Off Licence Ltd",
@@ -21998,6 +22013,13 @@
 "name": "ETOILE &amp; CO LIMITED",
 "period": "2026-02-28"
 },
+"ch:08432450": {
+"currency": "GBP",
+"employees": 101,
+"name": "TYS RETAIL LTD",
+"period": "2026-02-28",
+"revenue": 11720035.0
+},
 "ch:08434710": {
 "employees": 2,
 "name": "Tony Internet Cafe Ltd",
@@ -24077,9 +24099,9 @@
 "period": "2025-11-30"
 },
 "ch:08790753": {
-"employees": 4,
+"employees": 5,
 "name": "RIAZ AHMAD &amp; CO LIMITED",
-"period": "2024-12-31"
+"period": "2025-12-31"
 },
 "ch:08790820": {
 "employees": 0,
@@ -25358,7 +25380,7 @@
 "ch:08960597": {
 "employees": 0,
 "name": "BILAL AHMAD LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:08960915": {
 "employees": 18,
@@ -25996,6 +26018,11 @@
 "employees": 2,
 "name": "QAS JACKOS LTD",
 "period": "2025-05-31"
+},
+"ch:09054012": {
+"employees": 1,
+"name": "World Change Ltd",
+"period": "2026-03-31"
 },
 "ch:09055151": {
 "employees": 4,
@@ -28423,6 +28450,11 @@
 "ch:09429269": {
 "employees": 3,
 "name": "SHREECHANDER LIMITED",
+"period": "2026-02-28"
+},
+"ch:09432501": {
+"employees": 1,
+"name": "NAEEM AHMAD LIMITED",
 "period": "2026-02-28"
 },
 "ch:09443179": {
@@ -30987,8 +31019,8 @@
 },
 "ch:09784317": {
 "employees": 4,
-"name": "Londis Supermarket Limited",
-"period": "2025-03-31"
+"name": "LONDIS SUPERMARKET LIMITED",
+"period": "2026-03-31"
 },
 "ch:09784566": {
 "employees": 3,
@@ -32439,6 +32471,11 @@
 "name": "K &amp; J Staines Ltd",
 "period": "2026-02-28"
 },
+"ch:10013127": {
+"employees": 1,
+"name": "VALUMART LTD",
+"period": "2026-02-28"
+},
 "ch:10017019": {
 "employees": 1,
 "name": "TP MO LIMITED",
@@ -32458,6 +32495,11 @@
 "employees": 2,
 "name": "Optim System Ltd",
 "period": "2026-03-31"
+},
+"ch:10071143": {
+"employees": 85,
+"name": "Shaftesbury Casino Limited",
+"period": "2025-12-31"
 },
 "ch:10072744": {
 "employees": 0,
@@ -35536,6 +35578,11 @@
 "name": "SHALOM SURREY LIMITED",
 "period": "2026-02-28"
 },
+"ch:10607967": {
+"employees": 0,
+"name": "OVAL CONVENIENCE STORE LIMITED",
+"period": "2026-02-28"
+},
 "ch:10639436": {
 "employees": 12,
 "name": "ASK GLOBAL SOLUTIONS LTD",
@@ -35983,7 +36030,7 @@
 "ch:10678351": {
 "employees": 2,
 "name": "PHONE ETNIES KINGSTON LTD",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:10678483": {
 "employees": 3,
@@ -36150,7 +36197,7 @@
 "ch:10696090": {
 "employees": 0,
 "name": "MR SINGH LIMITED",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:10696335": {
 "employees": 5,
@@ -45687,6 +45734,11 @@
 "name": "GREEN DREAM MARRIAGE AND CONSULTANCY LTD",
 "period": "2025-11-30"
 },
+"ch:11687071": {
+"employees": 0,
+"name": "BOOK NOOK LTD",
+"period": "2025-11-30"
+},
 "ch:11687614": {
 "employees": 0,
 "name": "READING LOCAL LIMITED",
@@ -47098,6 +47150,11 @@
 "ch:11815990": {
 "employees": 2,
 "name": "Azizi Exchange Limited",
+"period": "2026-02-28"
+},
+"ch:11818503": {
+"employees": 2,
+"name": "ROSHANI LIMITED",
 "period": "2026-02-28"
 },
 "ch:11822390": {
@@ -57249,9 +57306,9 @@
 "period": "2025-09-30"
 },
 "ch:12860161": {
-"employees": 12,
+"employees": 13,
 "name": "THE LEEDS DELI LIMITED",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:12860218": {
 "employees": 1,
@@ -60655,7 +60712,7 @@
 "ch:13205371": {
 "employees": 2,
 "name": "AZHARIQBAL LTD",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:13205807": {
 "employees": 6,
@@ -71900,6 +71957,11 @@
 "name": "CALL HOME LIMITED",
 "period": "2026-02-27"
 },
+"ch:14692883": {
+"employees": 0,
+"name": "Dellerose Ltd",
+"period": "2026-02-28"
+},
 "ch:14700415": {
 "employees": 5,
 "name": "ELM FAMILY SHOP LTD",
@@ -72158,7 +72220,7 @@
 "ch:14728758": {
 "employees": 0,
 "name": "Ghulam Sarwar LTD",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:14729440": {
 "employees": 8,
@@ -79925,7 +79987,7 @@
 "ch:15533231": {
 "employees": 1,
 "name": "SAFAA LTD",
-"period": "2025-02-28"
+"period": "2026-02-28"
 },
 "ch:15534505": {
 "employees": 0,
@@ -80492,7 +80554,7 @@
 "ch:15587971": {
 "employees": 2,
 "name": "M&amp;R PATEL LTD",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:15589157": {
 "employees": 2,
@@ -89633,7 +89695,7 @@
 "ch:SC502688": {
 "employees": 4,
 "name": "NADS Store Ltd.",
-"period": "2025-04-30"
+"period": "2026-04-30"
 },
 "ch:SC503028": {
 "employees": 1,
@@ -93218,6 +93280,7 @@
 "Accounts_Bulk_Data-2026-11-25.zip",
 "Accounts_Bulk_Data-2026-11-26.zip",
 "Accounts_Bulk_Data-2026-11-27.zip",
+"Accounts_Bulk_Data-2026-11-28.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -101965,6 +102028,15 @@
 "https://handt.co.uk"
 ]
 },
+"q:Q106164168": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.vb-oberberg.de"
+]
+},
 "q:Q106506759": {
 "checked": "2026-11-12",
 "linkedin": "https://www.linkedin.com/company/deskoin",
@@ -102058,6 +102130,15 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.banquepopulaire.fr/valdefrance"
+]
+},
+"q:Q108570679": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.bankingcircle.com"
 ]
 },
 "q:Q108788211": {
@@ -103052,6 +103133,15 @@
 "http://www.morgan-motor.co.uk"
 ]
 },
+"q:Q116731907": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.volksbank-raiffeisenbank-regensburg-schwandorf.de"
+]
+},
 "q:Q116890880": {
 "checked": "2026-11-12",
 "linkedin": "",
@@ -103557,6 +103647,24 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.hermsdorfer-kreuz.de"
+]
+},
+"q:Q124377748": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.meinevrbank.de"
+]
+},
+"q:Q124388662": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.volksbank-baumberge.de"
 ]
 },
 "q:Q124393975": {
@@ -105306,6 +105414,15 @@
 "revenue_year": "2024",
 "sites": [
 "https://spark.ngo"
+]
+},
+"q:Q131937818": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.volksbank-zollernalb.de"
 ]
 },
 "q:Q132125897": {
@@ -107550,6 +107667,15 @@
 "https://www.cantor.com"
 ]
 },
+"q:Q141622347": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://ilavo.cz/cs"
+]
+},
 "q:Q141623657": {
 "checked": "2026-11-12",
 "employees": 400.0,
@@ -107800,6 +107926,15 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.getjobber.com"
+]
+},
+"q:Q142308631": {
+"checked": "2026-11-28",
+"linkedin": "https://www.linkedin.com/company/combs-&-company-llc",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.combsandco.com"
 ]
 },
 "q:Q1423788": {
@@ -109995,6 +110130,15 @@
 "parent_linkedin": "",
 "sites": [
 "http://www.volksbank-lahr.de"
+]
+},
+"q:Q16669345": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"http://www.paytop.com"
 ]
 },
 "q:Q1669402": {
@@ -120102,6 +120246,15 @@
 "https://www.atfx.com"
 ]
 },
+"q:Q56419996": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.vr-genobank.de/wir-fuer-sie/ueber-uns/zahlen-fakten.html"
+]
+},
 "q:Q5646027": {
 "checked": "2026-11-12",
 "currency": "GBP",
@@ -120450,6 +120603,15 @@
 "https://www.havenshospices.org.uk"
 ]
 },
+"q:Q60965629": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.coinhouse.com"
+]
+},
 "q:Q61196302": {
 "checked": "2026-11-12",
 "linkedin": "https://www.linkedin.com/company/euro-kartensysteme-gmbh",
@@ -120553,6 +120715,15 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.somerset.gov.uk"
+]
+},
+"q:Q63872122": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.raiba-rehling.de"
 ]
 },
 "q:Q6404826": {
@@ -122829,6 +123000,15 @@
 "parent_linkedin": "https://www.linkedin.com/company/wirecard",
 "sites": [
 "https://www.wirecard-cardsolutions.co.uk"
+]
+},
+"q:Q98826420": {
+"checked": "2026-11-28",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.vb-hm.de"
 ]
 },
 "q:Q98834701": {
@@ -260548,6 +260728,7 @@
 "cfd_eu:213800R54EFFINMY1P02": "Q113466157",
 "cfd_eu:213800UFLAA5SS55IZ10": "Q9645118",
 "cfd_eu:213800VKA8OF2G91X349": "Q113464357",
+"cfd_eu:213800W1NGBLERUS6M39": "Q108570679",
 "cfd_eu:23B6332KMR0JIZLJG565": "Q131539850",
 "cfd_eu:2549000MXQ8UZM1BF851": "Q131553687",
 "cfd_eu:2549007H11SP7GCXGN21": "Q131553718",
@@ -260696,6 +260877,7 @@
 "cfd_eu:52990047L72LJ1Y6U753": "Q56199282",
 "cfd_eu:5299004C94OCSH482642": "Q2531816",
 "cfd_eu:5299004CHGUXFJGS9O10": "Q2307638",
+"cfd_eu:5299004D2UMCDTD9JG58": "Q116731907",
 "cfd_eu:5299004HBAECUACNWN98": "Q1637412",
 "cfd_eu:5299004IB85Q1YRX3B03": "Q2307525",
 "cfd_eu:5299004IRKN0NA0VSL09": "Q2328127",
@@ -260705,6 +260887,7 @@
 "cfd_eu:5299004TE2DYMKEAM814": "Q1202793",
 "cfd_eu:52990050SU0S4QQ4Z793": "Q1802114",
 "cfd_eu:52990051JDPDRCH81306": "Q1768338",
+"cfd_eu:52990051OUSIGVLQ2082": "Q124388662",
 "cfd_eu:529900533THA1UQ2HY63": "Q2531693",
 "cfd_eu:52990053QE1M1V4P6U87": "Q2505471",
 "cfd_eu:52990055VN3I202R2809": "Q1737542",
@@ -260874,6 +261057,7 @@
 "cfd_eu:529900CLVK38HUKPKF71": "Q2208765",
 "cfd_eu:529900CMFR5GQHWTXY51": "Q1421107",
 "cfd_eu:529900CNHJP2Y9F6Z240": "Q1734365",
+"cfd_eu:529900CNL32BATSBXF59": "Q56419996",
 "cfd_eu:529900COPYLMXONPTC24": "Q1425085",
 "cfd_eu:529900CR5152VSCMSA83": "Q1635654",
 "cfd_eu:529900CS2DTIIVXYK804": "Q1499502",
@@ -261007,6 +261191,7 @@
 "cfd_eu:529900JHQ2OFFMM02038": "Q1268986",
 "cfd_eu:529900JIWTBNXOL05L62": "Q2307586",
 "cfd_eu:529900JNZC8XGW2AW886": "Q18029277",
+"cfd_eu:529900JONLIJEZUYT574": "Q63872122",
 "cfd_eu:529900JQ43BB79J1F649": "Q19278897",
 "cfd_eu:529900JQS7IQHS1L1Q97": "Q124439917",
 "cfd_eu:529900JR1L6WNLIJJD61": "Q2307391",
@@ -261071,7 +261256,9 @@
 "cfd_eu:529900NFJKJ2DP8JF676": "Q2307301",
 "cfd_eu:529900NFZFYAHTEZA581": "Q1281840",
 "cfd_eu:529900NJ4Q1DCL4PDE25": "Q1795025",
+"cfd_eu:529900NK7TIIGQEJ6L07": "Q98826420",
 "cfd_eu:529900NPGCYRD0A7GI52": "Q1787794",
+"cfd_eu:529900NPL89WYDTGGZ78": "Q131937818",
 "cfd_eu:529900NR1G2B6QARQS38": "Q23787793",
 "cfd_eu:529900NW66QSDX238D24": "Q2307701",
 "cfd_eu:529900NY4QE4LF18FA62": "Q1787798",
@@ -261091,6 +261278,7 @@
 "cfd_eu:529900ONEKTCQ8GTCM88": "Q54867473",
 "cfd_eu:529900OPLFNQ83732X45": "Q20850816",
 "cfd_eu:529900OQ9BR23GQ6MD82": "Q1881567",
+"cfd_eu:529900OSV01JOCMF4Z23": "Q106164168",
 "cfd_eu:529900OSVFQK3XISEQ85": "Q137779206",
 "cfd_eu:529900OTV4FX3MU97R40": "Q23196617",
 "cfd_eu:529900OVERR058YXOB66": "Q18410516",
@@ -261308,6 +261496,7 @@
 "cfd_eu:529900Z6F7VIWUL8U594": "Q18334903",
 "cfd_eu:529900Z8NURZEOHKWK86": "Q47523607",
 "cfd_eu:529900Z8UBNQXJICNG59": "Q18287994",
+"cfd_eu:529900Z9LN7U0GBF2S53": "Q124377748",
 "cfd_eu:529900ZB4NCETE37DG53": "Q124440048",
 "cfd_eu:529900ZC0WL2F329G071": "Q1537492",
 "cfd_eu:529900ZDHNWPHOLBE586": "Q1365877",
@@ -261649,6 +261838,7 @@
 "eba:FI_FIN_FSA!29182549": "Q137779150",
 "eba:FI_FIN_FSA!32888032": "Q137779151",
 "eba:FI_FIN_FSA!33680559": "Q141163716",
+"eba:FR_ACPR!13032": "Q16669345",
 "eba:FR_ACPR!13091": "Q28873035",
 "eba:FR_ACPR!55885": "Q115167268",
 "eba:FR_ACPR!58954": "Q50258367",
@@ -261662,6 +261852,7 @@
 "eba:FR_ACPR!737174": "Q137779160",
 "eba:FR_ACPR!737342": "Q67323294",
 "eba:FR_ACPR!751683": "Q113232090",
+"eba:FR_ACPR!756888": "Q60965629",
 "eba:FR_ACPR!756900": "Q137779157",
 "eba:FR_ACPR!758745": "Q137779155",
 "eba:FR_ACPR!759030": "Q137779158",
@@ -262188,6 +262379,7 @@
 "igm_us:86854": "Q485593",
 "igm_us:86912": "Q7850758",
 "igm_us:86977": "Q380",
+"igm_us:87086": "Q142308631",
 "igm_us:87098": "Q128586687",
 "igm_us:87285": "Q121886362",
 "igm_us:87467": "Q295774",
@@ -262222,6 +262414,7 @@
 "mica:213800IMKAUV5KW28586": "Q11171029",
 "mica:213800K35A9YPYDQKB81": "Q137779181",
 "mica:213800QBQVHWRBHJTA89": "Q137779168",
+"mica:213800W1NGBLERUS6M39": "Q108570679",
 "mica:2549005CVR5HH70FDO07": "Q133815048",
 "mica:254900641D8KNHUZYX24": "Q137779164",
 "mica:2549008CBASK5Q680X12": "Q137779131",
@@ -262234,6 +262427,7 @@
 "mica:3157002JBFAI478MD587": "Q1718069",
 "mica:3157005QCM6Y91CUV844": "Q130557391",
 "mica:3157009R9J4OHLL5NY32": "Q67815431",
+"mica:315700DWN9FHXPPTHD55": "Q141622347",
 "mica:315700J0QGFRKN11MF15": "Q116894763",
 "mica:3912000K5NAA00M4HH04": "Q137779138",
 "mica:391200236O6D9SGBE882": "Q124439920",
@@ -262254,7 +262448,9 @@
 "mica:5299001O5S0MLDXH7A21": "Q1775137",
 "mica:5299002PZ7ROI71ZQW56": "Q2569326",
 "mica:5299002RCY3D5M211G35": "Q1420522",
+"mica:5299004D2UMCDTD9JG58": "Q116731907",
 "mica:5299004HBAECUACNWN98": "Q1637412",
+"mica:52990051OUSIGVLQ2082": "Q124388662",
 "mica:52990053QE1M1V4P6U87": "Q2505471",
 "mica:5299005I4LYIFW7GKB54": "Q137779111",
 "mica:5299005O2LPWV9IP2Z21": "Q15134107",
@@ -262282,8 +262478,10 @@
 "mica:529900C0H5OM7TYSQK47": "Q15841601",
 "mica:529900C850VGJ80C6E84": "Q20850625",
 "mica:529900CG5HHEUT0AHK10": "Q15133385",
+"mica:529900CNL32BATSBXF59": "Q56419996",
 "mica:529900DCW7IO492RBC56": "Q2531816",
 "mica:529900DLAJ534R7YPF91": "Q22915306",
+"mica:529900DXTOU2U9IZDY54": "Q2506474",
 "mica:529900E9AS5RG8YBF660": "Q15852337",
 "mica:529900EXG2PM316ISO63": "Q1204498",
 "mica:529900FB29C36LKTAW50": "Q15852311",
@@ -262297,6 +262495,7 @@
 "mica:529900JB9XYZ8E87N345": "Q27479372",
 "mica:529900JEKLBM7SSTQS98": "Q22915295",
 "mica:529900JFOPPEDUR61H13": "Q137779125",
+"mica:529900JONLIJEZUYT574": "Q63872122",
 "mica:529900K1110GFV3VUM61": "Q2531714",
 "mica:529900K4NCP94LQNCG60": "Q39562070",
 "mica:529900KTP3Y86BZKY754": "Q137779114",
@@ -262306,7 +262505,10 @@
 "mica:529900MKYC1FZ83V3121": "Q15107731",
 "mica:529900MNNP2L0BZKDM04": "Q124424453",
 "mica:529900MQJIQGD8N3YV53": "Q1576297",
+"mica:529900NK7TIIGQEJ6L07": "Q98826420",
+"mica:529900NPL89WYDTGGZ78": "Q131937818",
 "mica:529900OBUVM58249Q315": "Q1771409",
+"mica:529900OSV01JOCMF4Z23": "Q106164168",
 "mica:529900OSVFQK3XISEQ85": "Q137779206",
 "mica:529900P0204W9HA8JP36": "Q137779123",
 "mica:529900P8OKWO25XE4251": "Q18333291",
@@ -262315,8 +262517,10 @@
 "mica:529900QH6TWSXWH0XM44": "Q137779173",
 "mica:529900R1I4GVDN3WN882": "Q1253915",
 "mica:529900RC04FR9EHUT228": "Q133815053",
+"mica:529900S5P5N8SBXTZG56": "Q14945774",
 "mica:529900S90ZQ3HED40876": "Q33280318",
 "mica:529900SH7SAVJN3TFQ06": "Q2531752",
+"mica:529900TW43QJ0F6TWD45": "Q15134101",
 "mica:529900U2YWMWH2WVJA75": "Q1471911",
 "mica:529900U7HFGPGXW9JB86": "Q22674551",
 "mica:529900UC2OD7II24Z667": "Q670792",
@@ -262328,6 +262532,7 @@
 "mica:529900XUBIXXFHP44185": "Q124393975",
 "mica:529900YOBXEE8ZYM4V56": "Q56285239",
 "mica:529900YT5VCRYQ5WI821": "Q18202211",
+"mica:529900Z9LN7U0GBF2S53": "Q124377748",
 "mica:529900ZMDTSQYEYCKL45": "Q137779141",
 "mica:529900ZW3QH424NY3959": "Q16295290",
 "mica:5493000LM0MZ4JPMGM90": "Q7096483",
@@ -262387,10 +262592,12 @@
 "mica:9695003EKRFOMYXJQL11": "Q137779159",
 "mica:969500D241WXU9J7MI33": "Q50258367",
 "mica:969500DBF3ZL9U0KUA51": "Q137779153",
+"mica:969500E5GFHK2RKF8251": "Q60965629",
 "mica:969500FX8K40ZDW4F377": "Q137779160",
 "mica:969500PQYLQG3CSJ5041": "Q137779155",
 "mica:969500PTJJZTCE0I3B60": "Q137779158",
 "mica:969500QH6WD4FO79B261": "Q106506759",
+"mica:969500VA4A8CRCS2N988": "Q16669345",
 "mica:9845001DD90AF543DC90": "Q137779188",
 "mica:9845003B8462B18FHE35": "Q110516569",
 "mica:9845003D98SCC2851458": "Q137779163",
@@ -262409,6 +262616,7 @@
 "mica:984500F75CJ82D8B7D76": "Q137779170",
 "mica:984500FD0NZ8949F4363": "Q137779171",
 "mica:K8MS7FD7N5Z2WQ51AZ71": "Q806189",
+"mica_emt:213800W1NGBLERUS6M39": "Q108570679",
 "mica_emt:724500GVWT7QULV8CR59": "Q137779197",
 "mica_emt:9695002I9DJHZ3449O66": "Q131552879",
 "mica_emt:969500FX8K40ZDW4F377": "Q137779160",
