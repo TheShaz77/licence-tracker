@@ -1,10 +1,10 @@
 url: https://www.gamblingcommission.gov.uk/downloads/business-licence-register-licences.csv
-bytes: 491890  starts: b'Account '
+bytes: 491755  starts: b'Account '
 error: None
 columns used: {'name': '(guessed) Licence Account Name', 'type': 'Type', 'id': 'Account Number', 'lei': None, 'city': None, 'date': 'Start Date', 'status': 'Status', 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': 'End Date', 'exclude': None, 'require': None}
 headers: ['Account Number', 'Licence Number', 'Status', 'Type', 'Activity', 'Start Date', 'End Date', 'Account Number', 'Licence Account Name']
-data rows: 4507  kept: 2336
-type values: [('Non-Remote', 2359), ('Remote', 1613), ('Ancillary Remote', 533)]
+data rows: 4506  kept: 2335
+type values: [('Non-Remote', 2358), ('Remote', 1613), ('Ancillary Remote', 533)]
 first lines:
 'Account Number,Licence Number,Status,Type,Activity,Start Date,End Date'
 '"102","000102-A-342261-001","Active","Ancillary Remote","Bingo","2026-04-14T00:00:00.000Z",'

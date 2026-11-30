@@ -1,12 +1,12 @@
 url: https://api.hkma.gov.hk/public/bank-svf-info/register-svf-licensees?lang=en&segment=SVFLic&offset=0
-bytes: 2765  starts: b'{"header'
+bytes: 2527  starts: b'{"header'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'licence_no', 'lei': None, 'city': None, 'date': 'effective_date', 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'local_address', 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'local_address', 'licence_no', 'effective_date', 'latitude', 'longitude']
-data rows: 11  kept: 11
-type values: [('', 11)]
+data rows: 10  kept: 10
+type values: [('', 10)]
 first lines:
-'{"header":{"success":true,"err_code":"0000","err_msg":"No error found"},"result":{"datasize":11,"records":[{"name":"33 Financial Services Limited","local_address":"Suite 710, 7th Floor, Ocean Centre, Harbour City, 5 Canton Road, Kowloon, Hong Kong","licence_no":"SVF0010","effective_date":"2016-11-04'
+'{"header":{"success":true,"err_code":"0000","err_msg":"No error found"},"result":{"datasize":10,"records":[{"name":"33 Financial Services Limited","local_address":"Suite 710, 7th Floor, Ocean Centre, Harbour City, 5 Canton Road, Kowloon, Hong Kong","licence_no":"SVF0010","effective_date":"2016-11-04'
 
 url: https://api.hkma.gov.hk/public/bank-svf-info/register-ais-lros?lang=en&pagesize=1000&offset=0
 bytes: 70598  starts: b'{"header'
