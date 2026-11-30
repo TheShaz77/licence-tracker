@@ -1,0 +1,53 @@
+diff --git a/regtracker/sources/southafrica.py b/regtracker/sources/southafrica.py
+--- a/regtracker/sources/southafrica.py
++++ b/regtracker/sources/southafrica.py
+@@ -18,6 +18,8 @@ import html as htmlmod
+ import re
+ from urllib.parse import urljoin
+ 
++import requests
++
+ from ..http import robots_allowed
+ from ..model import Record
+ from .base import Context, Source, SourceNotReady
+@@ -342,9 +344,11 @@ class _ZASource(Source):
+         manual = self._manual(ctx)
+         try:
+             return self.fetch_web(ctx)
+-        except SourceNotReady as e:
++        except (SourceNotReady, requests.RequestException) as e:
+             if not manual:
+-                raise SourceNotReady(f"{e}. Download it in your browser and upload it to data/manual/ as "
++                reason = (str(e) if isinstance(e, SourceNotReady)
++                          else f"regulator temporarily unavailable ({e})")
++                raise SourceNotReady(f"{reason}. Download it in your browser and upload it to data/manual/ as "
+                                      f"{self.manual_hint or self.name + '.pdf'}") from None
+         return self._run(ctx, [(p, self.parse_for_file(p)) for p in manual])
+
+diff --git a/tests/test_tracker.py b/tests/test_tracker.py
+--- a/tests/test_tracker.py
++++ b/tests/test_tracker.py
+@@ -1398,6 +1398,23 @@ def test_za_fsca_link_manual_files_and_finma_fintech(tmp_path, monkeypatch):
+     assert [r.name for r in got] == ["Fintech AG"]
+ 
+ 
++def test_za_regulator_connection_failure_retains_last_snapshot(tmp_path, monkeypatch):
++    import requests
++    from regtracker.sources import southafrica as za
++    from regtracker.sources.base import Context, SourceNotReady
++
++    ctx = Context({}, None, "2026-11-30", tmp_path, set(), logging.getLogger("t"))
++    src = za.ZATPPPSource()
++    monkeypatch.setattr(
++        src,
++        "fetch_web",
++        lambda c: (_ for _ in ()).throw(requests.ConnectionError("SARB returned repeated HTTP 500 responses")),
++    )
++
++    with pytest.raises(SourceNotReady, match="regulator temporarily unavailable"):
++        src.fetch(ctx)
++
++
+ def test_mica_tab():
+     from regtracker.sheets import mica_tab, build_tabs
+     from regtracker.sources.mica import parse_casps, parse_emts
