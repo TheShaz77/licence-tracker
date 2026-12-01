@@ -10,7 +10,7 @@ first lines:
 '</p></div></div><div class="flex flex-col h-full fg-border-subtle border-t pt-2xl gap-3xl"><div class="flex flex-col gap-3xl xl:pr-5xl items-baseline flex-1"><p class="typography-label-md text-lg fg-text-default-black">FCA</p><p class="typography-body-md flex-1 overflow-hidden fg-text-default-black"'
 
 url: https://www.axi.com/au
-bytes: 739921  starts: b'<!DOCTYP'
+bytes: 739887  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -20,7 +20,7 @@ first lines:
 '<!DOCTYPE html><html data-dpl-id="7f4913f02876c8ef82b0c7c7d38b4015932bbbcf" lang="en-AU" dir="ltr" class="light group/html font_variable__SvpZj font_variable__omlP2 __variable_b7bede" data-design-system="v2" data-page-type="axi-main" data-scroll-behavior="smooth"><head><meta charSet="utf-8"/><link r'
 
 url: https://gleneagle.com.au/
-bytes: 272494  starts: b'<!doctyp'
+bytes: 272480  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -37,14 +37,14 @@ first lines:
 ''
 
 url: https://www.kcmtradeplus.com.au/
-bytes: 65869  starts: b'<!DOCTYP'
+bytes: 66009  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><!-- Last Published: Thu Nov 05 2026 04:47:28 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.kcmtradeplus.com.au" data-wf-page="63b788a9dc31a7f2cb834a70" data-wf-site="63b788a9dc31a7c8a0834a71" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.web'
+'<!DOCTYPE html><!-- Last Published: Tue Dec 01 2026 02:10:41 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.kcmtradeplus.com.au" data-wf-page="63b788a9dc31a7f2cb834a70" data-wf-site="63b788a9dc31a7c8a0834a71" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.web'
 '<script>'
 '  var _paq = window._paq = window._paq || [];'
 '  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */'
@@ -54,7 +54,7 @@ first lines:
 '  (function() {'
 
 url: https://multibank.exchange/en/about/regulations
-bytes: 174881  starts: b'<!DOCTYP'
+bytes: 174612  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -63,7 +63,7 @@ type values: [('', 1)]
 first lines:
 '<!DOCTYPE html><html lang="en" dir="ltr" class="dwYJqa_variable"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2" as="font" crossorigin="" type="font/woff2"/><link'
 '$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentN'
-'<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement(\'script\');d.innerHTML="window.__CF$cv$params={r:\'a62a6d7c7a6b0d8e\',t:\'MTc5NjA0Nzc0Mw==\'};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new '
+'<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement(\'script\');d.innerHTML="window.__CF$cv$params={r:\'a63304b1cf7b5086\',t:\'MTc5NjEzNzgyMw==\'};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new '
 
 url: https://www.mitrade.com/en
 bytes: 149417  starts: b'<!DOCTYP'
@@ -83,7 +83,7 @@ first lines:
 '<path d="M5 18H19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
 
 url: https://pepperstone.com/en-au
-bytes: 441657  starts: b'<!DOCTYP'
+bytes: 441688  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -111,7 +111,7 @@ first lines:
 '</body></html>'
 
 url: https://www.zeromarkets.com/
-bytes: 221057  starts: b'<!DOCTYP'
+bytes: 221065  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -128,7 +128,7 @@ first lines:
 '\t<title>Trade with Confidence at ZERO Markets | Zero Markets | Forex Broker\t</title>'
 
 url: https://www.tmgm.com/en
-bytes: 359451  starts: b'<!DOCTYP'
+bytes: 359231  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -162,7 +162,7 @@ first lines:
 '      "name": "Totality",'
 
 url: https://www.oanda.com/au-en/
-bytes: 250318  starts: b'\n\n\n\n\n\n\n\n'
+bytes: 250414  starts: b'\n\n\n\n\n\n\n\n'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -230,7 +230,7 @@ first lines:
 '\t\t\t<script>'
 
 url: https://capital.com/en-au
-bytes: 547430  starts: b'<!DOCTYP'
+bytes: 548240  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -238,23 +238,23 @@ data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
 '<!DOCTYPE html><html class="DHVbqa_html _3SJCXq_variable" dir="ltr" lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover"/><link rel="preload" as="image" href="https://static.capital.com/capital-v1-5-1/apps/cap'
-'    <script nonce="iB6MYNCoHEkNVnI7G2MtSg==">'
+'    <script nonce="tWLSO9/WbG1Sw+wFC1PQ2g==">'
 '      (()=>{let a,b=(a=globalThis,a.__headerHeightInjectionState??={mutationObserver:null,observedHeader:null,previousHeaderHeight:0,resizeObserver:null},a.__headerHeightInjectionState),c=()=>{let a=document.getElementById("header");if(!a)return;let{height:c}=a.getBoundingClientRect();if(c>0){b.prev'
 '    </script>'
-'  </div><div aria-hidden="true" class="ita7Oa_overlay"><div class="_3TN7Vq_wrap"><p class="ita7Oa_copy AL3Niq_h1 AL3Niq_noMargins"><span>N</span><span>o</span><span>t</span><span> </span><span>e</span><span>v</span><span>e</span><span>r</span><span>y</span><span> </span><span>d</span><span>e</span><'
+'  </div><div class="MyiUmG_mainContent"><div class="ibKxCq_mbXl componentsContainer"><div class="fQqZ4a_container"><div class="hBvola_stack"><div class="hBvola_regulationVideoSticky"><section class="aFTfha_container kwzt4G_viewportWrapper"><div class="aFTfha_content kwzt4G_container"><div class="kwz'
 '</div></div></div></div><div class="hBvola_marketLayer"><section class="aFTfha_container aFTfha_bordered crfj1a_viewportWrapper"><picture class="PLDmOa_common ViX1fq_background"><img alt="MarketsFeature background" class="PLDmOa_fillParent" height="1083" loading="lazy" sizes="(min-width: 768px) 1920'
 '</div><div class="TIvQXW_links ibKxCq_showXs"><div class="gHaUCW_grid mBJYLW_root gHaUCW_gXs gHaUCW_inline"><a aria-label="App Store" class="eJGhtW_btnStore js-analyticsClick" data-type="home_platforms_Ios" href="https://capitalcom.onelink.me/700515151" rel="noopener noreferrer nofollow" target="_bl'
 '</div></li><li class="sGznxW_costHighlight"><h3 class="_3rItvW_text _3rItvW_sub _3rItvW_primary">No deposit or withdrawal fees</h3><div class="sGznxW_costHighlightDescription"><p>Trusted payments. Bank transfers, cards, digital wallets.</p>'
 
 url: https://www.cmcmarkets.com/en-au/
-bytes: 294380  starts: b'<!DOCTYP'
+bytes: 294377  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><html lang="en-au"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><meta version="1.5.10 (1796015518)" data-next-head=""/><meta name="color-scheme" content="normal" data-next-head=""/><link rel="alte'
+'<!DOCTYPE html><html lang="en-au"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><meta version="1.5.10 (1796099073)" data-next-head=""/><meta name="color-scheme" content="normal" data-next-head=""/><link rel="alte'
 '          '
 '          "><div class="lg:w-3/12 sm:w-6/12 w-full px-3 pb-6 md:px-6"><div class=" flex h-full flex-col "><div data-type="contentBlock" class="relative w-full"><div class=""><div class="flex flex-col stretch"><div class="mx-auto"><svg width="71" height="30" viewBox="0 0 71 30" fill="none" xmlns="htt'
 '\tc-1,0.3-1.8,1.1-2.1,2.1C0,8.1,0,12.1,0,12.1s0,4,0.5,5.8c0.3,1,1.1,1.9,2.1,2.1c1.9,0.5,9.4,0.5,9.4,0.5s7.5,0,9.4-0.5'

@@ -1,5 +1,5 @@
 url: https://www.bnm.gov.my/regulations/fsp-directory
-bytes: 256718  starts: b'\r\n<!DOCT'
+bytes: 256708  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'Name of Institution', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['No.', 'Name of Institution', 'Type of Institution']
@@ -36,7 +36,7 @@ first lines:
 '(binary)'
 
 url: https://www.bnm.gov.my/regulations/fsp-directory?p_p_id=com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_approved_payment_system_operators
-bytes: 256718  starts: b'\r\n<!DOCT'
+bytes: 256708  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'Name of Institution', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['No.', 'Name of Institution', 'Type of Institution']

@@ -1,10 +1,10 @@
 url: https://anj.fr/offre-de-jeu-et-marche/operateurs-agrees
-bytes: 97020  starts: b' <!DOCTY'
+bytes: 97037  starts: b' <!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': 'type', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'type']
 data rows: 16  kept: 16
-type values: [('Paris sportifs', 8), ('Paris sportifs - Paris hippiques - Jeux de cercle', 4), ('Paris sportifs - Jeux de cercle', 3), ('Paris sportifs - Paris hippiques', 1)]
+type values: [('Paris sportifs', 7), ('Paris sportifs - Jeux de cercle', 4), ('Paris sportifs - Paris hippiques - Jeux de cercle', 4), ('Paris sportifs - Paris hippiques', 1)]
 first lines:
 ' <!DOCTYPE html>'
 '<html lang="fr" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org'

@@ -53,7 +53,7 @@
   "Totality Wealth Limited (formerly Saxo Capital Markets (Australia)) - AFSL 280372": "ok: 1 firms",
   "Trademax Australia Limited - AFSL 436416": "ok: 1 firms",
   "Zero Markets Australia Pty Ltd - AFSL 313016": "ok: 1 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "AW": {
   "CBA institutions under supervision": "read failed: no firms matched",
@@ -68,14 +68,14 @@
  "BM (CFD)": {
   "CMC Markets Bermuda Limited - BMA investment business licence": "ok: 1 firms",
   "IG International Limited - BMA investment business licence": "ok: 1 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "BN": {
   "BDCB list of licensees (banks, finance companies, payment system operators, money changers, remitters)": "ok: 54 firms from 15 pages",
   "date": "2026-12-01"
  },
  "BR (iGaming)": {
-  "Brazil - companies authorised for fixed-odds betting and online games (SPA)": "connection failed",
+  "Brazil - companies authorised for fixed-odds betting and online games (SPA)": "ok: 76 firms",
   "date": "2026-12-01"
  },
  "BS": {
@@ -88,7 +88,7 @@
  },
  "BS (CFD)": {
   "SCB registered securities firms (SIA) - dealing / CFD trading": "ok: 76 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "BT": {
   "RMA licensed institutions": "probe saved earlier this week",
@@ -106,11 +106,11 @@
   "Kahnawake casino software provider authorizations": "ok: 2 firms",
   "Kahnawake client provider authorizations (operators and their sites)": "ok: 52 firms",
   "Ontario registered internet gaming operators (probe)": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "CH (CFD)": {
   "FINMA securities firms": "ok: 77 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "CL": {
   "CMF fintech register (Registro de Prestadores de Servicios Financieros) (probe)": "disabled: discovery probe (current jurisdictions/data only)",
@@ -151,15 +151,15 @@
  },
  "CW (iGaming)": {
   "Curacao - CGA online gaming licence registry (PDF)": "ok: 305 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "CY (CFD)": {
   "Cyprus Investment Firms (CIFs) - ESMA register, as reported by CySEC": "ok: 309 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "DE (iGaming)": {
   "Germany - GGL whitelist (online sports betting, slots, poker, casino)": "ok: 62 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "DJ": {
   "BCD homepage": "probe saved earlier this week",
@@ -167,7 +167,7 @@
  },
  "DK (iGaming)": {
   "Denmark - licensed gambling operators": "ok: 45 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "DO": {
   "SB financial intermediation entities (banks, savings and loan, credit corporations)": "ok: 46 firms from 5 pages",
@@ -191,7 +191,7 @@
  },
  "ES (iGaming)": {
   "Spain - DGOJ licensed gambling operators": "ok: 77 firms from 30 pages",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "ET": {
   "NBE banks": "ok: 33 firms",
@@ -202,7 +202,7 @@
  },
  "EU (CFD)": {
   "ESMA register - investment firms dealing on own account (all EEA)": "ok: 2737 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "FJ": {
   "RBF licensed institutions (banks, credit institutions, FX dealers, PSPs)": "ok: 22 firms",
@@ -211,11 +211,11 @@
  },
  "FR (iGaming)": {
   "France - ANJ licensed online operators": "ok: 16 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "GB (iGaming)": {
   "UKGC register - remote and B2B gambling licences": "ok: 2335 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "GE": {
   "NBG register of payment service providers": "ok: 41 firms",
@@ -236,7 +236,7 @@
   "Alderney core service provider associates": "ok: 3 firms",
   "Alderney eGambling licensees": "ok: 20 firms",
   "Alderney temporary eGambling licensees": "register is empty (the regulator lists no firms of this type)",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "GI (iGaming)": {
   "Gibraltar licence holders (B2C, B2B, support services)": "disconnected",
@@ -275,7 +275,7 @@
  },
  "IE (iGaming)": {
   "Gambling Regulatory Authority of Ireland register": "ok: 40 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "IM": {
   "Bank Recovery and Resolution": "disabled: discovery probe (current jurisdictions/data only)",
@@ -288,7 +288,7 @@
  },
  "IM (iGaming)": {
   "Isle of Man online gambling (OGRA) licence holders": "ok: 49 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "IN": {
   "List of Agency Banks": "disabled: discovery probe (current jurisdictions/data only)",
@@ -302,7 +302,7 @@
  },
  "IT (iGaming)": {
   "Italy - ADM remote gaming concessionaires": "ok: 46 firms from 6 pages",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "JE": {
   "Digital asset funds": "disabled: discovery probe (current jurisdictions/data only)",
@@ -479,13 +479,13 @@
   "JustMarkets (MU) Limited (JustMarkets) - FSC investment dealer licence GB22200881": "ok: 1 firms",
   "KIRA Markets Limited (KIRA Markets) - FSC investment dealer licence GB26206125": "ok: 1 firms",
   "KVB Plus (MU) Ltd (KVB) - FSC investment dealer licence GB26206294": "ok: 1 firms",
-  "Key to Markets International Limited (Key to Markets) - FSC investment dealer licence GB19024503": "ok: 1 firms",
+  "Key to Markets International Limited (Key to Markets) - FSC investment dealer licence GB19024503": "Response ended prematurely",
   "Kohle Capital Markets Limited (KCM Trade) - FSC investment dealer licence C117022600": "ok: 1 firms",
   "Kudo Trade (Mauritius) Ltd (Kudotrade) - FSC investment dealer licence GB24203599": "ok: 1 firms",
   "LIVE GLOBAL CAPITAL Ltd (FX Live Capital) - FSC investment dealer licence GB24203699": "ok: 1 firms",
   "Land Prime Ltd (Land Prime) - FSC investment dealer licence GB24203734": "ok: 1 firms",
   "Lead Capital Global Ltd (TRADE.com) - FSC investment dealer licence C119023948": "ok: 1 firms",
-  "Lirunex Limited (Lirunex) - FSC investment dealer licence GB24203882": "ok: 1 firms",
+  "Lirunex Limited (Lirunex) - FSC investment dealer licence GB24203882": "HTTP 520",
   "LiteFinance Investment Limited (LiteFinance) - FSC investment dealer licence GB20025921": "ok: 1 firms",
   "Longhorn Ltd (LHFX) - FSC investment dealer licence GB23202204": "ok: 1 firms",
   "MY MAA MARKETS LTD (My Maa Markets) - FSC investment dealer licence GB24203320": "ok: 1 firms",
@@ -500,7 +500,7 @@
   "Mitrade International Ltd (Mitrade) - FSC investment dealer licence GB20025791": "ok: 1 firms",
   "Mohicans Markets (Ltd) (MH Markets) - FSC investment dealer licence GB20026131": "ok: 1 firms",
   "Monaxa (Monaxa) - FSC investment dealer licence GB23201577": "ok: 1 firms",
-  "Moneta Markets Trading Limited (Moneta Markets) - FSC investment dealer licence GB24203391": "HTTP 403",
+  "Moneta Markets Trading Limited (Moneta Markets) - FSC investment dealer licence GB24203391": "ok: 1 firms",
   "Monolith Private Wealth Limited (Monolith Market) - FSC investment dealer licence GB22201014": "ok: 1 firms",
   "NEXORA CAPITAL MARKETS LTD (NEXORA) - FSC investment dealer licence GB26206605": "ok: 1 firms",
   "Neex International Limited (Neex) - FSC investment dealer licence GB20025869": "ok: 1 firms",
@@ -509,7 +509,7 @@
   "Nord Premium LTD (NordFX) - FSC investment dealer licence GB24204016": "ok: 1 firms",
   "Novir Markets Ltd (Novir Markets) - FSC investment dealer licence GB21026833": "ok: 1 firms",
   "Nuvesto Markets Ltd (Nuvesto) - FSC investment dealer licence GB25204355": "ok: 1 firms",
-  "PU Prime Ltd (PU Prime) - FSC investment dealer licence GB23202672": "ok: 1 firms",
+  "PU Prime Ltd (PU Prime) - FSC investment dealer licence GB23202672": "HTTP 403",
   "RHC Investments (Metadoro) (METADORO) - FSC investment dealer licence C115015381": "ok: 1 firms",
   "Rahal Global Markets Ltd (RG Markets) - FSC investment dealer licence GB25205288": "ok: 1 firms",
   "Regulus Liquidity (Regulus Liquidity) - FSC investment dealer licence GB23202202": "ok: 1 firms",
@@ -537,9 +537,9 @@
   "Trive Financial Services Ltd (Trive) - FSC investment dealer licence GB21026295": "read failed: licence statement (firm name + licence number) no longer found on the page",
   "UEXO Global Ltd (UEXO Global) - FSC investment dealer licence GB21026300": "ok: 1 firms",
   "UP Global Markets Ltd (UPFOREX) - FSC investment dealer licence GB25204570": "ok: 1 firms",
-  "Ultima Markets (Mauritius) Ltd (Ultima Markets) - FSC investment dealer licence GB23201593": "read failed: licence statement (firm name + licence number) no longer found on the page",
+  "Ultima Markets (Mauritius) Ltd (Ultima Markets) - FSC investment dealer licence GB23201593": "HTTP 403",
   "VCG Markets Ltd (VCG MARKETS) - FSC investment dealer licence GB22200388": "ok: 1 firms",
-  "VT Markets Limited (VT Markets) - FSC investment dealer licence GB23202269": "HTTP 403",
+  "VT Markets Limited (VT Markets) - FSC investment dealer licence GB23202269": "ok: 1 firms",
   "Valetax International Limited (Valetax) - FSC investment dealer licence GB21026312": "ok: 1 firms",
   "Versus Trade (Versus Trade) - FSC investment dealer licence GB25204646": "HTTP 403",
   "Vertex1 Brokers Limited (Vertex1 Brokers) - FSC investment dealer licence GB25205109": "ok: 1 firms",
@@ -549,7 +549,7 @@
   "Yubit Market MU Limited (YUBIT) - FSC investment dealer licence GB26206590": "ok: 1 firms",
   "ZED CAPITAL INTERNATIONAL LIMITED (Zed Capital) - FSC investment dealer licence GB24203133": "ok: 1 firms",
   "Zyvest Capital Prime Ltd (Zyvest Capital) - FSC investment dealer licence GB25204874": "ok: 1 firms",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "iBull Capital (Mauritius) Ltd (iBull Capital) - FSC investment dealer licence GB24203657": "ok: 1 firms",
   "iLimits Invest Limited (ILIMITS) - FSC investment dealer licence GB26205954": "ok: 1 firms"
  },
@@ -576,7 +576,7 @@
   "Stevenhills Ltd - GRA bookmaker licence (football)": "ok: 1 firms",
   "ValuePlus Ltd - GRA bookmaker licence (football)": "ok: 1 firms",
   "ValuePlus Ltd - GRA remote communication licence": "ok: 1 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "MV": {
   "MMA homepage": "probe saved earlier this week",
@@ -639,7 +639,7 @@
   "IG Australia Pty Ltd - NZ derivatives issuer licence (FSP 684191)": "ok: 1 firms",
   "Pacific Financial Derivatives Limited - FSP 28944": "ok: 1 firms",
   "Zero Markets (NZ) Limited - FSP 569807": "ok: 1 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "OM": {
   "CBO licensed banks": "ok: 21 firms",
@@ -688,7 +688,7 @@
  },
  "SC (CFD)": {
   "FSA capital markets - securities dealers": "ok: 234 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "SG": {
   "MAS directory cards": "ok: 4 firms",
@@ -751,7 +751,7 @@
  },
  "US (iGaming)": {
   "New Jersey internet gaming vendors incl. affiliates and payment firms (DGE list dated March 2020)": "ok: 927 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "UY": {
   "BCU banks": "ok: 11 firms",
@@ -768,7 +768,7 @@
   "Insta Service Ltd - SVG company registration IBC22945": "ok: 1 firms",
   "Land Prime (SVG) - SVG company registration 23627 IBC 2016": "ok: 1 firms",
   "LiteFinance Global LLC - SVG company registration 931 LLC 2021": "ok: 1 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "VG (CFD)": {
   "BCR Co Pty Ltd - BVI FSC licence SIBA/L/19/1122": "ok: 1 firms",
@@ -782,7 +782,7 @@
   "Trive International Limited - BVI FSC licence SIBA/L/14/1066": "read failed: licence statement (firm name + licence number) no longer found on the page",
   "Z Trading & Technology Inc - BVI FSC licence SIBA/L/23/1162": "ok: 1 firms",
   "Zooe Global Ltd - BVI FSC licence SIBA/L/21/1139": "ok: 1 firms",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "WS": {
   "CBS Samoa supervision": "probe saved earlier this week",
