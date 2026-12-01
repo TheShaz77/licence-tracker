@@ -1,0 +1,217 @@
+diff --git a/regtracker/sheets.py b/regtracker/sheets.py
+index 5d2923a..1b0a7e5 100644
+--- a/regtracker/sheets.py
++++ b/regtracker/sheets.py
+@@ -15,6 +15,7 @@ import re
+ import json
+ import os
+ from collections import Counter, defaultdict
++from itertools import groupby
+ 
+ from .diff import CHANGE_COLUMNS
+ from .model import CFD_COLUMNS, IGAMING_COLUMNS, SHEET_COLUMNS
+@@ -26,6 +27,14 @@ from .countries import COUNTRY_NAMES  # noqa: E402
+ FIXED_TABS = ["Summary", "Changes", "Digital Assets (all countries)", "FI (all countries)"]
+ FI_ALL_TAB = "FI (all countries)"
+ OTHER_TAB = "Other"
++CANADA_MSB_TAB = "Canada (FI)"
++CANADA_SCREENING_HEADERS = (
++    "Canadian office, active staff and 10+ FTEs",
++    "UK/EEA-licensed group entity (mandatory)",
++    "Group operating history over 2 years",
++    "Clear Canadian-linked model (EEA/UK flows are not predominant)",
++    "Established AML, fraud and governance controls (mandatory compliance call)",
++)
+ 
+ 
+ def enabled() -> bool:
+@@ -161,6 +170,11 @@ def build_tabs(records: list, change_rows: list, run_info: dict, per_country: bo
+                        else f"{OTHER_TAB} ({seg})"].append(record_row(r))
+         for title in sorted(by_tab, key=lambda t: (t.startswith(OTHER_TAB + " ("), t)):
+             tabs[title] = [header] + by_tab[title]
++        if CANADA_MSB_TAB in tabs:
++            rows = tabs[CANADA_MSB_TAB]
++            tabs[CANADA_MSB_TAB] = [header + list(CANADA_SCREENING_HEADERS)] + [
++                row + [""] * len(CANADA_SCREENING_HEADERS) for row in rows[1:]
++            ]
+     for vertical, recs in verticals.items():
+         if not recs:
+             continue
+@@ -328,8 +342,67 @@ def restore_marks(sh, tabs: dict, existing: dict, marks: dict) -> int:
+     return n
+ 
+ 
+-def _a1(title: str, row: int) -> str:
+-    return "'" + title.replace("'", "''") + f"'!A{row}"
++def _a1(title: str, row: int | None = None) -> str:
++    quoted = "'" + title.replace("'", "''") + "'"
++    return quoted if row is None else f"{quoted}!A{row}"
++
++
++def _fintrac_references(rows: list):
++    """Yield the FINTRAC reference or a blank for each Canadian data row."""
++    header = rows[0]
++    source_col, ref_col = header.index("Source"), header.index("Reference no.")
++    for row in rows[1:]:
++        if len(row) > max(source_col, ref_col) and row[source_col] == "fintrac":
++            yield str(row[ref_col]).strip()
++        else:
++            yield ""
++
++
++def _restore_canada_screening(sh, rows: list) -> None:
++    """Read live assessments before rewriting the tab and match by registration number."""
++    old = sh.values_get(_a1(CANADA_MSB_TAB), params={"valueRenderOption": "UNFORMATTED_VALUE"}).get("values", [])
++    if not old or not any(label in old[0] for label in CANADA_SCREENING_HEADERS):
++        return
++    columns = [old[0].index(label) if label in old[0] else None for label in CANADA_SCREENING_HEADERS]
++    saved = {
++        ref: [row[i] if i is not None and i < len(row) else "" for i in columns]
++        for ref, row in zip(_fintrac_references(old), old[1:]) if ref
++    }
++    for ref, row in zip(_fintrac_references(rows), rows[1:]):
++        if ref in saved:
++            row[-len(columns):] = saved[ref]
++
++
++def _canada_screening_requests(sid: int, rows: list, shrink: bool) -> list:
++    end = len(rows[0])
++    start = end - len(CANADA_SCREENING_HEADERS)
++    columns = {"sheetId": sid, "startColumnIndex": start, "endColumnIndex": end}
++    rule = {"condition": {"type": "ONE_OF_LIST", "values": [
++        {"userEnteredValue": value} for value in ("Yes", "No", "Pending review")
++    ]}, "showCustomUi": True, "strict": True}
++    requests = [
++        {"updateDimensionProperties": {
++            "range": {"sheetId": sid, "dimension": "COLUMNS", "startIndex": start, "endIndex": end},
++            "properties": {"pixelSize": 230}, "fields": "pixelSize"}},
++        {"repeatCell": {
++            "range": {**columns, "startRowIndex": 0, "endRowIndex": 1},
++            "cell": {"userEnteredFormat": {"wrapStrategy": "WRAP"}},
++            "fields": "userEnteredFormat.wrapStrategy"}},
++        {"autoResizeDimensions": {
++            "dimensions": {"sheetId": sid, "dimension": "ROWS", "startIndex": 0, "endIndex": 1}}},
++        {"setDataValidation": {"range": {**columns, "startRowIndex": 1, "endRowIndex": len(rows)}}},
++    ]
++    if shrink:
++        requests.insert(0, {"updateSheetProperties": {
++            "properties": {"sheetId": sid, "gridProperties": {"rowCount": len(rows)}},
++            "fields": "gridProperties.rowCount"}})
++    for is_msb, group in groupby(enumerate(_fintrac_references(rows), start=1), key=lambda pair: bool(pair[1])):
++        if is_msb:
++            indices = [index for index, _ in group]
++            requests.append({"setDataValidation": {
++                "range": {**columns, "startRowIndex": indices[0], "endRowIndex": indices[-1] + 1},
++                "rule": rule}})
++    return requests
+ 
+ 
+ def publish(records: list, change_rows: list, run_info: dict, log, per_country: bool = True, sh=None,
+@@ -340,7 +413,12 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country:
+         sh = gc.open_by_key(os.environ["SHEET_ID"].strip())
+ 
+     tabs = build_tabs(records, change_rows, run_info, per_country, extra_tabs)
+-    existing = {ws.title: ws.id for ws in sh.worksheets()}
++    worksheets = {ws.title: ws for ws in sh.worksheets()}
++    existing = {title: ws.id for title, ws in worksheets.items()}
++    canada_row_count = 0
++    if CANADA_MSB_TAB in existing and CANADA_MSB_TAB in tabs:
++        canada_row_count = worksheets[CANADA_MSB_TAB].row_count
++        _restore_canada_screening(sh, tabs[CANADA_MSB_TAB])
+ 
+     # 0. hand-made marks (red / crossed-out rows): read them before anything moves, keep them on file
+     marks = {}
+@@ -384,9 +462,11 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country:
+         sid = existing[title]
+         n_rows = max(len(rows), 2)
+         n_cols = max(max((len(r) for r in rows), default=1), 1)
++        # Keep existing assessments readable until the replacement values have been written.
++        grid_rows = max(n_rows, canada_row_count) if title == CANADA_MSB_TAB else n_rows
+         reqs.append({"updateSheetProperties": {
+             "properties": {"sheetId": sid, "index": index,
+-                           "gridProperties": {"rowCount": n_rows, "columnCount": n_cols,
++                           "gridProperties": {"rowCount": grid_rows, "columnCount": n_cols,
+                                               "frozenRowCount": 0 if title in ("Summary", "Source check") else 1}},
+             "fields": "index,gridProperties(rowCount,columnCount,frozenRowCount)"}})
+         if title not in ("Summary", "Source check"):
+@@ -405,6 +485,13 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country:
+     # 3. write the values, a few thousand rows per request
+     data, size = [], 0
+     for title, rows in tabs.items():
++        if title == CANADA_MSB_TAB:
++            # Publish the registration numbers and assessments together in one request.
++            sh.values_batch_update(body={"valueInputOption": "RAW", "data": [
++                {"range": _a1(title, 1), "values": rows}]})
++            sh.batch_update({"requests": _canada_screening_requests(
++                existing[title], rows, shrink=canada_row_count > len(rows))})
++            continue
+         for i in range(0, max(len(rows), 1), ROWS_PER_REQUEST):
+             part = rows[i:i + ROWS_PER_REQUEST]
+             data.append({"range": _a1(title, i + 1), "values": part})
+diff --git a/tests/test_tracker.py b/tests/test_tracker.py
+index 88d123b..2fb6bfa 100644
+--- a/tests/test_tracker.py
++++ b/tests/test_tracker.py
+@@ -543,6 +543,62 @@ def test_sheet_big_list_is_chunked():
+     assert all(sum(len(d["values"]) for d in w["data"]) <= 8000 for w in sh.writes)
+ 
+ 
++def test_canada_msb_screening_survives_refresh_and_is_filterable():
++    from regtracker import sheets
++
++    title = sheets.CANADA_MSB_TAB
++    headers = list(sheets.CANADA_SCREENING_HEADERS)
++
++    def msb(reference, name):
++        return {**rec(f"fintrac:{reference}", ltype="MSB", name=name), "source": "fintrac",
++                "jurisdiction": "CA", "regulator": "FINTRAC", "reference": reference}
++
++    first = msb("M100001", "A Remit")
++    second = msb("M100002", "B Remit")
++    psp = {**rec("boc:1", ltype="Payment service provider", name="Bank of Canada PSP"), "source": "boc",
++           "jurisdiction": "CA", "reference": first["reference"]}
++    old_rows = sheets.build_tabs([first, second, psp], [], {})[title]
++    review = ["Yes", "No", "Yes", "Pending review", ""]
++    old_rows[1][-5:] = review
++
++    class ScreeningSheet(FakeSheet):
++        def worksheets(self):
++            worksheets = super().worksheets()
++            for ws in worksheets:
++                ws.row_count = 8
++            return worksheets
++
++        def values_get(self, range, params):
++            assert range == "'Canada (FI)'" and params["valueRenderOption"] == "UNFORMATTED_VALUE"
++            assert self.batches == [] and self.writes == []
++            return {"values": old_rows}
++
++    fake = ScreeningSheet([title])
++    sheets.publish([{**first, "name": "Z Remit"}, second, psp], [], {}, logging.getLogger("t"), sh=fake)
++    written = {d["range"]: d["values"] for batch in fake.writes for d in batch["data"]}
++    rows = written["'Canada (FI)'!A1"]
++    assert rows[0][-5:] == headers
++    assert [(row[3], row[-5:]) for row in rows[1:]] == [
++        ("B Remit", [""] * 5), ("Z Remit", review), ("Bank of Canada PSP", [""] * 5)]
++    assert not set(headers).intersection(written["'FI (all countries)'!A1"][0])
++    requests = [req for batch in fake.batches for req in batch["requests"]]
++    filters = [req["setBasicFilter"]["filter"]["range"] for req in requests if "setBasicFilter" in req]
++    assert next(r for r in filters if r["sheetId"] == fake.tabs[title])["endColumnIndex"] == len(rows[0])
++    validation = next(req["setDataValidation"] for req in requests if "rule" in req.get("setDataValidation", {}))
++    assert validation["range"]["startRowIndex"] == 1 and validation["range"]["endRowIndex"] == 3
++    assert [v["userEnteredValue"] for v in validation["rule"]["condition"]["values"]] == [
++        "Yes", "No", "Pending review"]
++
++    def fail_read(*args, **kwargs):
++        raise RuntimeError("sheet unavailable")
++
++    fake = ScreeningSheet([title])
++    fake.values_get = fail_read
++    with pytest.raises(RuntimeError, match="sheet unavailable"):
++        sheets.publish([first, second, psp], [], {}, logging.getLogger("t"), sh=fake)
++    assert fake.batches == [] and fake.writes == []
++
++
+ # ------------------------------------------------ national registers ---
+ 
+ from regtracker.sources import national
