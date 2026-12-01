@@ -1,5 +1,5 @@
-url: https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261127.pdf
-bytes: 157920  starts: b'%PDF-1.4'
+url: https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261130.pdf
+bytes: 157936  starts: b'%PDF-1.4'
 error: None
 columns used: {}
 headers: None
@@ -7,7 +7,7 @@ data rows: 2741  kept: 835
 type values: None
 first lines:
 'Lista de participantes ativos do Pix.'
-'Publicado em: 27/11/2026'
+'Publicado em: 30/11/2026'
 'Para fazer o download do arquivo no formato CSV, clique aqui.'
 'Iniciação de Facilitador'
 'Tipo de Tipo de Modalidade de'
@@ -69,7 +69,7 @@ first lines:
 '...'
 '(applicants table)'
 'Lista de instituições em processo de adesão ao Pix.'
-'Publicado em: 27/11/2026'
+'Publicado em: 30/11/2026'
 'Autorizad Tipo de Tipo de Modalidade de'
 'Status da'
 'Nome Reduzido ISPB CNPJ Tipo de Instituição a pelo Participação Participação Participação'
@@ -120,7 +120,7 @@ first lines:
 '14 SOLVER IP 47377613 47.377.613/0001-06 Instituição de Pagamento Sim Direta Facultativa'
 'Transacional Homologatória'
 'Provedor de Conta Etapa'
-'15 SWILE IP LTDA. 37.374.538/0001-76 Instituição de Pagamento Sim Obrigatória'
+'15 SWILE IP LTDA. 37374538 37.374.538/0001-76 Instituição de Pagamento Sim Indireta Obrigatória'
 'Transacional Homologatória'
 'Provedor de Conta Etapa'
 '16 WNT CAPITAL DTVM 45854066 45.854.066/0001-87 Sociedade Distribuidora de TVM Sim Direta Facultativa'
