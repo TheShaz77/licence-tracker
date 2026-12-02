@@ -35,6 +35,10 @@ sources:
     enabled: true
     min_hours: 168
     max_pages: 10
+  au_remittance: # Australia: AUSTRAC Remittance Sector Register
+    enabled: true
+    min_hours: 168
+    max_pages: 10
   fca:            # UK: EMIs, small EMIs, APIs, SPIs, cryptoasset firms, e-money agents (FCA API)
     timeout_minutes: 80           # safety net only (0 used to mean no limit, and the run hit the job's 3 hours); the FCA step keeps its own time budget below
     enabled: true
@@ -474,7 +478,12 @@ national:
       date_column: AFS_LIC_START_DT
       address_column: AFS_LIC_ADD_LOCAL
       city_column: AFS_LIC_ADD_LOCAL
-      licence_type: Australian financial services licence (ASIC)
+      # ASIC's licence conditions identify firms authorised to issue a
+      # non-cash payment facility; all other AFSL holders remain included.
+      type_column: AFS_LIC_CONDITION
+      type_patterns:
+        non.cash payment: Non-cash payment facility issuer (AFSL, ASIC)
+      default_type: Australian financial services licence (ASIC)
       register_url: https://www.asic.gov.au/online-services/search-asic-s-registers/professional-registers/
     - label: ASIC Australian credit licensees
       regulator: ASIC
