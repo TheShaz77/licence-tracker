@@ -10,8 +10,4 @@ applicant: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list
 status / group values (counted per page): {'registered / Registered': 1891, '- / -': 418}
 detail page patterns: {'registered': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/psp-registry-details/?account_id={id}', 'applicant': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id={id}'}
 firms by status: {'registered': 1891, 'applicant': 418}
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=bd1a31fa-4ddd-f111-84ea-000d3a0c9521: {"v": 2, "email": "", "website": "https://www.stables.money", "seen": "2026-12-02", "phone": "", "city": "Surrey", "address": "", "legal": "1443140 B.C. LTD.", "trade": "Stables Money", "status": ""}
-  json 200      792 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/bd1a31fa-4ddd-f111-84ea-000d3a0c9521
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=16a960ca-d1e4-f111-84ea-3833c5fa6ddd: {"v": 2, "email": "", "website": "", "seen": "2026-12-02", "phone": "", "city": "Mississauga", "address": "", "legal": "ABLE FINANCE INC.", "trade": "", "status": ""}
-  json 200      746 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/16a960ca-d1e4-f111-84ea-3833c5fa6ddd
-detail pages: 26 fetched this run, 0 still to do, 2316 done in total
+detail pages: 0 fetched this run, 0 still to do, 2316 done in total
