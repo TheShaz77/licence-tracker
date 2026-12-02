@@ -1986,6 +1986,13 @@
 "name": "WILLOWBROOK HOSPICE TRADING COMPANY LIMITED",
 "period": "2026-03-31"
 },
+"ch:02853836": {
+"currency": "GBP",
+"employees": 21,
+"name": "ARLINGCLOSE LIMITED",
+"period": "2026-06-30",
+"revenue": 5121370.0
+},
 "ch:02863879": {
 "employees": 1,
 "name": "KNOX D'ARCY INVESTMENT MANAGEMENT LIMITED",
@@ -2847,7 +2854,7 @@
 "ch:03574342": {
 "employees": 0,
 "name": "STARMARK INVESTMENT MANAGEMENT LIMITED",
-"period": "2025-06-30"
+"period": "2026-06-30"
 },
 "ch:03574480": {
 "employees": 1,
@@ -3890,7 +3897,7 @@
 "ch:04143584": {
 "employees": 0,
 "name": "BOLTON HOSPICE LOTTERY LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:04145741": {
 "employees": 0,
@@ -4396,7 +4403,7 @@
 "ch:04359242": {
 "employees": 0,
 "name": "Biddle Leisure Limited",
-"period": "2025-01-31"
+"period": "2026-07-31"
 },
 "ch:04360932": {
 "employees": 1,
@@ -4467,6 +4474,13 @@
 "employees": 21,
 "name": "B &amp; S Superstores Limited",
 "period": "2025-04-29"
+},
+"ch:04373361": {
+"currency": "GBP",
+"employees": 2,
+"name": "WIMBLEDON ASSET MANAGEMENT LIMITED",
+"period": "2026-02-28",
+"revenue": 211326.0
 },
 "ch:04373963": {
 "employees": 2,
@@ -29102,6 +29116,11 @@
 "employees": 3,
 "name": "TERRACE TAVERN FOOD &amp; WINE LIMITED",
 "period": "2026-04-30"
+},
+"ch:09530233": {
+"employees": 0,
+"name": "ACE Union Limited",
+"period": "2025-12-31"
 },
 "ch:09530287": {
 "employees": 5,
@@ -67141,9 +67160,9 @@
 "period": "2025-06-30"
 },
 "ch:14157329": {
-"employees": 1,
+"employees": 0,
 "name": "GROMADA GAMES LIMITED",
-"period": "2025-11-30"
+"period": "2026-11-30"
 },
 "ch:14157549": {
 "employees": 4,
@@ -86851,6 +86870,11 @@
 "name": "MSI UK SERVICE LTD",
 "period": "2026-03-31"
 },
+"ch:16352906": {
+"employees": 0,
+"name": "PCJ Racing Ltd",
+"period": "2026-03-31"
+},
 "ch:16354513": {
 "employees": 0,
 "name": "Asras Private Ltd",
@@ -87425,6 +87449,11 @@
 "name": "DBG MARKETS (UK) LLP",
 "period": "2026-03-31"
 },
+"ch:OC302881": {
+"employees": 12,
+"name": "DG PARTNERS LLP",
+"period": "2026-03-31"
+},
 "ch:OC307036": {
 "employees": 0,
 "name": "KUVERA CAPITAL PARTNERS LLP",
@@ -87746,6 +87775,11 @@
 "name": "Shinfalls Commodities LLP",
 "period": "2025-03-31"
 },
+"ch:OC448742": {
+"employees": 0,
+"name": "INDEPENDENT LEISURE SERVICES LLP",
+"period": "2026-03-31"
+},
 "ch:OC448848": {
 "employees": 0,
 "name": "TOWER PEAK PARTNERS UK LLP",
@@ -87915,6 +87949,11 @@
 "name": "Turnkey Computer Technology Limited",
 "period": "2025-06-30",
 "revenue": 8391935.0
+},
+"ch:SC075515": {
+"employees": 1,
+"name": "ARDGOWAN HOSPICE LIMITED",
+"period": "2026-03-31"
 },
 "ch:SC076867": {
 "employees": 58,
@@ -93276,7 +93315,7 @@
 "period": "2025-03-31",
 "revenue": 3229304.0
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-01.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-02.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -93352,6 +93391,7 @@
 "Accounts_Bulk_Data-2026-11-27.zip",
 "Accounts_Bulk_Data-2026-11-28.zip",
 "Accounts_Bulk_Data-2026-12-01.zip",
+"Accounts_Bulk_Data-2026-12-02.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
