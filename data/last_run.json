@@ -1,7 +1,10 @@
 {
-  "finished": "2026-12-02 10:51",
-  "sources_status": "nat_sg: baseline 691",
+  "finished": "2026-12-02 12:41",
+  "sources_status": "nat_au: DEGRADED baseline 126 (ASIC Australian credit licensees: file link not found: no link matching 'credit_lic_[^\"\\' ]+\\\\.csv' on https://data.gov.au/data/dataset/fa0b0d71-b8b8-4af8-bc59-0b000ce0d5e4 (https://data.gov.au/data/dataset/fa0b0d71; ASIC Australian financial services licensees: file link not found: no link matching 'afs_lic_[^\"\\' ]+\\\\.csv' on https://data.gov.au/d); au_vasp: DEGRADED baseline 200 (AUSTRAC VASP register: legalName/-1/p0: HTTPSConnectionPool(host='online.apps.austrac.gov.au', port=443): Max retries exceeded with url: /vaspr/remitters/?searchTerm=___&page=0&orderBy=legalName&pageSize=20&direction=-1&vasprSearch=true (Caused by ResponseError('too many 500 error responses')); address/-1/p0: 429 Client Error: Too Many Requests for)",
   "changes": 0,
   "problems": [],
-  "warnings": []
+  "warnings": [
+    "AU national register (APRA / ASIC): partial coverage (ASIC Australian credit licensees: file link not found: no link matching 'credit_lic_[^\"\\' ]+\\\\.csv' on https://data.gov.au/data/dataset/fa0b0d71-b8b8-4af8-bc59-0b000ce0d5e4 (https://data.gov.au/data/dataset/fa0b0d71; ASIC Australian financial services licensees: file link not found: no link matching 'afs_lic_[^\"\\' ]+\\\\.csv' on https://data.gov.au/data/dataset/ab7eddce-84df-4098-bc8f-500d0d9776d1 (https://data.gov.au/data/dataset/ab7eddce-84)",
+    "Australia AUSTRAC virtual asset service providers: partial coverage (AUSTRAC VASP register: legalName/-1/p0: HTTPSConnectionPool(host='online.apps.austrac.gov.au', port=443): Max retries exceeded with url: /vaspr/remitters/?searchTerm=___&page=0&orderBy=legalName&pageSize=20&direction=-1&vasprSearch=true (Caused by ResponseError('too many 500 error responses')); address/-1/p0: 429 Client Error: Too Many Requests for url: https://online.apps.austrac.gov.au/vaspr/remitters/?searchTerm=___&page=0&orderBy=address&pageSize=20&direction=-1&vasprSearch=true; acn/1/p1: 429 Client Error: Too Many Requests for url: https://online.apps.austrac.gov.au/vaspr/remitters/?searchTerm=___&page=1&orderBy=acn&pageSize=20&direction=1&vasprSearch=true)"
+  ]
 }
