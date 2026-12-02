@@ -211,7 +211,7 @@ def validate_tabs(records: list, tabs: dict, per_country: bool = True) -> None:
             raise RuntimeError(f"Sheet routing lost {len(recs) - actual} rows from {title}")
 
 
-FLAG_HEADER = "Do not contact / competitor"
+FLAG_HEADER = "Do not touch / competitor"
 
 
 def highlight_flags(sh, tabs: dict, existing: dict) -> None:
@@ -423,7 +423,7 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
     except Exception as e:
         log.warning("Could not re-apply hand-made row marks: %s", e)
 
-    # 4. rows flagged "do not contact" / competitor turn red (one conditional-format rule per tab)
+    # 4. rows flagged "do not touch" / competitor turn red (one conditional-format rule per tab)
     try:
         highlight_flags(sh, tabs, existing)
     except Exception as e:

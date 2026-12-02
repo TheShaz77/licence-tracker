@@ -22,7 +22,7 @@ from pathlib import Path
 
 import yaml
 
-DNC = "DO NOT CONTACT"
+DNC = "DO NOT TOUCH"
 COMP = "COMPETITOR"
 ROOT = Path(__file__).resolve().parent.parent / "flags"
 GLEIF = "https://api.gleif.org/api/v1"
@@ -130,16 +130,41 @@ class Flagger:
 
 
 def annotate(records: list, data_dir: Path) -> int:
-    """Adds 'flag' / 'flag_reason' to each record dict; returns how many were flagged."""
+    """Adds 'flag' / 'flag_reason' to each record dict; returns how many were flagged.
+
+    A regulator can publish a firm's legal name while the protected-company
+    list contains its trading name (or DBA).  Check both, so the red safety
+    flag follows the business rather than only one spelling of its name.
+    """
     try:
-        f = Flagger(data_dir)
+        local_flags = Path(data_dir) / "flags"
+        f = Flagger(data_dir, root=local_flags if local_flags.exists() else ROOT)
     except Exception:
         return 0
     n = 0
     for r in records:
-        hit = f.flag(r.get("name", ""))
+        candidates = [("firm name", r.get("name", ""))]
+        extra = r.get("extra") or {}
+        for field in ("trading_name", "trade_name", "dba", "other_names", "alias", "aliases"):
+            value = extra.get(field)
+            values = value if isinstance(value, (list, tuple, set)) else re.split(r"\s*[;|]\s*", str(value or ""))
+            candidates.extend((field.replace("_", " "), str(v).strip()) for v in values if str(v).strip())
+        seen = set()
+        hit = None
+        matched_field = matched_name = ""
+        for field, candidate in candidates:
+            key = _key(candidate)
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            hit = f.flag(candidate)
+            if hit:
+                matched_field, matched_name = field, candidate
+                break
         if hit:
-            r["flag"], r["flag_reason"] = hit
+            r["flag"], reason = hit
+            r["flag_reason"] = (reason if matched_field == "firm name"
+                                else f"{reason}; matched {matched_field} '{matched_name}'")
             n += 1
     return n
 
