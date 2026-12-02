@@ -31,6 +31,10 @@ allow_new_jurisdictions: false
 run_discovery_probes: false
 
 sources:
+  au_vasp:       # Australia: AUSTRAC public virtual-asset-service-provider register
+    enabled: true
+    min_hours: 168
+    max_pages: 10
   fca:            # UK: EMIs, small EMIs, APIs, SPIs, cryptoasset firms, e-money agents (FCA API)
     timeout_minutes: 80           # safety net only (0 used to mean no limit, and the run hit the job's 3 hours); the FCA step keeps its own time budget below
     enabled: true
@@ -443,24 +447,47 @@ national:
       name_column: Company Name
       licence_type: Payment system operator (BNM approved)
   AU:
-    regulator: APRA
+    regulator: APRA / ASIC
+    # Official APRA and ASIC register downloads. Data.gov.au pages are used instead of dated file
+    # links, so the latest weekly ASIC file is found automatically.
     files:
-      - label: APRA ADIs and payment facilities
-        url: https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions
-        format: html_table
-        all_tables: true
-        table_headers: "entity name"
-        type_column: section
-        type_patterns:
-          "purchased payment": Purchased payment facility provider (e-money)
-          "branch": Bank (branch of foreign bank)
-          "foreign subsidiar": Bank (foreign subsidiary bank)
-          "restricted": Bank (restricted ADI)
-          "australian": Bank / ADI (Australian-owned)
-      - label: AUSTRAC digital currency exchange register
-        regulator: AUSTRAC
-        url: https://www.austrac.gov.au/digital-currency-exchange-register
-        probe: true
+    - label: APRA authorised deposit-taking institutions and purchased payment facilities
+      regulator: APRA
+      url: https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions
+      format: html_table
+      all_tables: true
+      table_headers: "entity name"
+      type_column: section
+      type_patterns:
+        "purchased payment": Purchased payment facility provider (APRA)
+        "branch": Authorised deposit-taking institution - branch of foreign bank (APRA)
+        "foreign subsidiar": Authorised deposit-taking institution - foreign subsidiary bank (APRA)
+        "restricted": Restricted authorised deposit-taking institution (APRA)
+        "australian": Authorised deposit-taking institution - Australian-owned (APRA)
+      register_url: https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions
+    - label: ASIC Australian financial services licensees
+      regulator: ASIC
+      page: https://data.gov.au/data/dataset/ab7eddce-84df-4098-bc8f-500d0d9776d1
+      link_pattern: 'afs_lic_[^"'' ]+\.csv'
+      name_column: AFS_LIC_NAME
+      id_column: AFS_LIC_NUM
+      date_column: AFS_LIC_START_DT
+      address_column: AFS_LIC_ADD_LOCAL
+      city_column: AFS_LIC_ADD_LOCAL
+      licence_type: Australian financial services licence (ASIC)
+      register_url: https://www.asic.gov.au/online-services/search-asic-s-registers/professional-registers/
+    - label: ASIC Australian credit licensees
+      regulator: ASIC
+      page: https://data.gov.au/data/dataset/fa0b0d71-b8b8-4af8-bc59-0b000ce0d5e4
+      link_pattern: 'credit_lic_[^"'' ]+\.csv'
+      name_column: CRED_LIC_NAME
+      id_column: CRED_LIC_NUM
+      date_column: CRED_LIC_START_DT
+      status_column: CRED_LIC_STATUS
+      address_column: CRED_LIC_LOCALITY
+      city_column: CRED_LIC_LOCALITY
+      licence_type: Australian credit licence (ASIC)
+      register_url: https://www.asic.gov.au/online-services/search-asic-s-registers/professional-registers/
 
   MX:
     regulator: CNBV
@@ -1042,37 +1069,31 @@ national:
     - label: SFC establecimientos bancarios
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10916
       keep_all: true
-      name_column: ENTIDAD
       licence_type: Bank (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC compañías de financiamiento
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10911
       keep_all: true
-      name_column: ENTIDAD
       licence_type: Financing company (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC cooperativas financieras
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10912
       keep_all: true
-      name_column: ENTIDAD
       licence_type: Financial cooperative (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC corporaciones financieras
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10913
       keep_all: true
-      name_column: ENTIDAD
       licence_type: Financial corporation (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC SEDPE (e-money / electronic deposits and payments)
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=1028765
       keep_all: true
-      name_column: ENTIDAD
       licence_type: SEDPE - electronic deposits and payments company (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC low-value payment system operators
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10904
       keep_all: true
-      name_column: ENTIDAD
       licence_type: Low-value payment system operator (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
   PE:
@@ -3266,8 +3287,8 @@ cfd:
         dealing: Securities firm - dealing as agent or principal (SCB)
   AU:
     regulator: ASIC
-    # ASIC's licensee list is only published on data.gov.au, whose robots.txt blocks all automated
-    # access. These are brokers that state their AFSL number on their own websites.
+    # The CFD vertical retains brokers' own published AFSL statements alongside the official FI
+    # register in national.AU.
     files:
     - label: 'Eightcap Pty Ltd - AFSL 391441'
       url: 'https://www.eightcap.com/en/traders/about-us/'
