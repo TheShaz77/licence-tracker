@@ -1031,31 +1031,37 @@ national:
     - label: SFC establecimientos bancarios
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10916
       keep_all: true
+      name_column: ENTIDAD
       licence_type: Bank (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC compañías de financiamiento
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10911
       keep_all: true
+      name_column: ENTIDAD
       licence_type: Financing company (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC cooperativas financieras
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10912
       keep_all: true
+      name_column: ENTIDAD
       licence_type: Financial cooperative (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC corporaciones financieras
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10913
       keep_all: true
+      name_column: ENTIDAD
       licence_type: Financial corporation (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC SEDPE (e-money / electronic deposits and payments)
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=1028765
       keep_all: true
+      name_column: ENTIDAD
       licence_type: SEDPE - electronic deposits and payments company (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
     - label: SFC low-value payment system operators
       url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10904
       keep_all: true
+      name_column: ENTIDAD
       licence_type: Low-value payment system operator (SFC)
       register_url: https://www.superfinanciera.gov.co/publicaciones/13067
   PE:
