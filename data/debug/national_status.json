@@ -128,13 +128,13 @@
  "CO": {
   "Entidades vigiladas y controladas": "disabled: discovery probe (current jurisdictions/data only)",
   "Quejas contra entidades vigiladas": "disabled: discovery probe (current jurisdictions/data only)",
-  "SFC SEDPE (e-money / electronic deposits and payments)": "ok: 24 firms",
-  "SFC compañías de financiamiento": "ok: 95 firms",
-  "SFC cooperativas financieras": "ok: 11 firms",
-  "SFC corporaciones financieras": "ok: 31 firms",
-  "SFC establecimientos bancarios": "ok: 550 firms",
+  "SFC SEDPE (e-money / electronic deposits and payments)": "ok: 9 firms",
+  "SFC compañías de financiamiento": "ok: 18 firms",
+  "SFC cooperativas financieras": "ok: 4 firms",
+  "SFC corporaciones financieras": "ok: 6 firms",
+  "SFC establecimientos bancarios": "ok: 31 firms",
   "SFC homepage": "disabled: discovery probe (current jurisdictions/data only)",
-  "SFC low-value payment system operators": "ok: 22 firms",
+  "SFC low-value payment system operators": "ok: 8 firms",
   "date": "2026-12-02"
  },
  "CR": {
@@ -359,9 +359,7 @@
   "date": "2026-11-18"
  },
  "LT": {
-  "date": "2026-12-02",
-  "https://www.lb.lt/en/sfi-financial-market-participants?market=1&type=6&export=csv": "HTTP 403",
-  "https://www.lb.lt/en/sfi-financial-market-participants?market=1&type=7&export=csv": "HTTP 403"
+  "date": "2026-12-02"
  },
  "MC": {
   "AMAF members (Monaco banks)": "ok: 70 firms",

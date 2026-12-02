@@ -1,10 +1,10 @@
 url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10916
 bytes: 210432  starts: b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1'
 error: None
-columns used: {'name': 'NOMBRE', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+columns used: {'name': 'ENTIDAD', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['TIPO', 'COD', 'ENTIDAD', 'NOMBRE', 'TIPO', 'IDENTIFICACIÓN', 'CARGO', 'FECHA INICIO DEL CARGO', 'RENUNCIA / REMOCIÓN DEL CARGO SENT. 621 DEL 2003 CORTE CONS.']
-data rows: 556  kept: 550
-type values: [('', 556)]
+data rows: 556  kept: 31
+type values: [('', 31)]
 first lines:
 '쿐\ue011놡\ue11a\x00\x00\x00\x00\x00\x00\x00\x00>\x03\ufffe\t\x06\x00\x00\x00\x00\x00\x04\x00ƙ\x00\x00\x00က\x00\ufffe\uffff\x00\x00\ufffe\uffff\x00\x00ƕ\x00Ɩ\x00Ɨ\x00Ƙ\x00\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffffࠉ\x10\u0600\x05佚ߍӉ\x02ࠆ\x00á\x02ҰÁ\x02\x00â\x00\\p"䨀桯湡慮䌠牡汯湩\u2061慍瑲湩穥䜠湯慺敬⁺†††††'
 'ʼ\x00Ȁ\x00ąArial1\x1aÈ\x01\tʼ\x00Ȁ\x00ąArial1\x1aÈ\x00'
@@ -18,10 +18,10 @@ first lines:
 url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10911
 bytes: 98304  starts: b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1'
 error: None
-columns used: {'name': 'NOMBRE', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+columns used: {'name': 'ENTIDAD', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['TIPO', 'COD', 'ENTIDAD', 'NOMBRE', 'TIPO', 'IDENTIFICACIÓN', 'CARGO', 'FECHA INICIO DEL CARGO', 'RENUNCIA / REMOCIÓN SENT. 621 DEL 2003 CORTE CONS.']
-data rows: 95  kept: 95
-type values: [('', 95)]
+data rows: 95  kept: 18
+type values: [('', 18)]
 first lines:
 '쿐\ue011놡\ue11a\x00\x00\x00\x00\x00\x00\x00\x00>\x03\ufffe\t\x06\x00\x00\x00\x00\x00\x02\x00¾\x00\x00\x00က\x00\ufffe\uffff\x00\x00\ufffe\uffff\x00\x00¼\x00½\x00\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffffࠉ\x10\u0600\x05佚ߍӉ\x02ࠆ\x00á\x02ҰÁ\x02\x00â\x00\\p"䨀桯湡慮䌠牡汯湩\u2061慍瑲湩穥䜠湯慺敬⁺†††††'
 'ʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x01\tʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x00'
@@ -35,10 +35,10 @@ first lines:
 url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10912
 bytes: 97280  starts: b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1'
 error: None
-columns used: {'name': 'NOMBRE', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+columns used: {'name': 'ENTIDAD', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['TIPO', 'COD', 'ENTIDAD', 'NOMBRE', 'TIPO', 'IDENTIFICACIÓN', 'CARGO', 'FECHA INICIO DEL CARGO', 'RENUNCIA / REMOCIÓN SENT. 621 DEL 2003 CORTE CONS.']
-data rows: 11  kept: 11
-type values: [('', 11)]
+data rows: 11  kept: 4
+type values: [('', 4)]
 first lines:
 '쿐\ue011놡\ue11a\x00\x00\x00\x00\x00\x00\x00\x00>\x03\ufffe\t\x06\x00\x00\x00\x00\x00\x02\x00¼\x00\x00\x00က\x00\ufffe\uffff\x00\x00\ufffe\uffff\x00\x00º\x00»\x00\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffffࠉ\x10\u0600\x05佚ߍӉ\x02ࠆ\x00á\x02ҰÁ\x02\x00â\x00\\p"䨀桯湡慮䌠牡汯湩\u2061慍瑲湩穥䜠湯慺敬⁺†††††'
 'ʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x01\tʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x00'
@@ -52,10 +52,10 @@ first lines:
 url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10913
 bytes: 90112  starts: b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1'
 error: None
-columns used: {'name': 'NOMBRE', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+columns used: {'name': 'ENTIDAD', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['TIPO', 'COD', 'ENTIDAD', 'NOMBRE', 'TIPO', 'IDENTIFICACIÓN', 'CARGO', 'FECHA INICIO DEL CARGO', 'RENUNCIA / REMOCIÓN SENT. 621 DEL 2003 CORTE CONS.']
-data rows: 32  kept: 31
-type values: [('', 32)]
+data rows: 32  kept: 6
+type values: [('', 6)]
 first lines:
 '쿐\ue011놡\ue11a\x00\x00\x00\x00\x00\x00\x00\x00>\x03\ufffe\t\x06\x00\x00\x00\x00\x00\x02\x00®\x00\x00\x00က\x00\ufffe\uffff\x00\x00\ufffe\uffff\x00\x00¬\x00\xad\x00\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffffࠉ\x10\u0600\x05佚ߍӉ\x02ࠆ\x00á\x02ҰÁ\x02\x00â\x00\\p"䨀桯湡慮䌠牡汯湩\u2061慍瑲湩穥䜠湯慺敬⁺†††††'
 'ʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x01\tʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x00'
@@ -69,9 +69,9 @@ first lines:
 url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=1028765
 bytes: 141312  starts: b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1'
 error: None
-columns used: {'name': 'NOMBRE', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+columns used: {'name': 'ENTIDAD', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['TIPO', 'COD', 'ENTIDAD', 'NOMBRE', 'TIPO', 'IDENTIFICACIÓN', 'CARGO', 'FECHA INICIO DEL CARGO', 'RENUNCIA / REMOCIÓN SENT. 621 DEL 2003 CORTE CONS.']
-data rows: 24  kept: 24
+data rows: 24  kept: 9
 type values: [('', 24)]
 first lines:
 '쿐\ue011놡\ue11a\x00\x00\x00\x00\x00\x00\x00\x00>\x03\ufffe\t\x06\x00\x00\x00\x00\x00\x03\x00Ē\x00\x00\x00က\x00\ufffe\uffff\x00\x00\ufffe\uffff\x00\x00ď\x00Đ\x00đ\x00\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffffࠉ\x10\u0600\x05佚ߍӉ\x02ࠆ\x00á\x02ҰÁ\x02\x00â\x00\\p"䨀桯湡慮䌠牡汯湩\u2061慍瑲湩穥䜠湯慺敬⁺†††††'
@@ -86,10 +86,10 @@ first lines:
 url: https://www.superfinanciera.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=10904
 bytes: 95744  starts: b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1'
 error: None
-columns used: {'name': 'NOMBRE', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+columns used: {'name': 'ENTIDAD', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['TIPO', 'COD', 'ENTIDAD', 'NOMBRE', 'TIPO', 'IDENTIFICACIÓN', 'CARGO', 'FECHA INICIO DEL CARGO', 'RENUNCIA / REMOCIÓN SENT. 621 DEL 2003 CORTE CONS.']
-data rows: 22  kept: 22
-type values: [('', 22)]
+data rows: 22  kept: 8
+type values: [('', 8)]
 first lines:
 '쿐\ue011놡\ue11a\x00\x00\x00\x00\x00\x00\x00\x00>\x03\ufffe\t\x06\x00\x00\x00\x00\x00\x02\x00¹\x00\x00\x00က\x00\ufffe\uffff\x00\x00\ufffe\uffff\x00\x00·\x00¸\x00\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffff\uffffࠉ\x10\u0600\x05佚ߍӉ\x02ࠆ\x00á\x02ҰÁ\x02\x00â\x00\\p"䨀桯湡慮䌠牡汯湩\u2061慍瑲湩穥䜠湯慺敬⁺†††††'
 'ʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x01\tʼ\x00Ȁ\x00ćCalibri1\x1eÜ\x00'
