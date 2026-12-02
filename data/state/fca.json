@@ -4437,6 +4437,35 @@
 "status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
 "website": "www.tgwintrinsic.com"
 },
+"1059583": {
+"_enriched": true,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "OC460769",
+"phone": "",
+"postcode": "W1K 3JR",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1059583",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "DYMON ASIA CAPITAL (UK) LLP",
+"passports": "",
+"reference": "1059583",
+"register_url": "https://register.fca.org.uk/s/search?q=1059583&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "01/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs, spread bets, rolling spot forex (professional clients only)",
+"website": "www.dymonasia.com"
+},
 "106054": {
 "_enriched": true,
 "active": true,
@@ -88872,7 +88901,7 @@
 },
 "last_cfd_recheck": "2026-11-29",
 "last_full_recheck": "",
-"last_wide_frontier": "2026-11-25",
+"last_wide_frontier": "2026-12-02",
 "max_frn_seen": 1067744,
 "seed": {
 "checked": 1151401,
@@ -91184,7 +91213,7 @@
 "website": "www.photonpay.com/uk"
 },
 "1043609": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91211,7 +91240,7 @@
 "website": "www.odola.com"
 },
 "1044552": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91238,7 +91267,7 @@
 "website": ""
 },
 "1045688": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91265,7 +91294,7 @@
 "website": ""
 },
 "1047222": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91292,7 +91321,7 @@
 "website": "www.remitly.com"
 },
 "1047531": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91319,7 +91348,7 @@
 "website": "www.nsave.com"
 },
 "1050385": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91346,7 +91375,7 @@
 "website": "www.computershare.com"
 },
 "1051568": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91373,7 +91402,7 @@
 "website": "www.aspireapp.com"
 },
 "1052174": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91400,7 +91429,7 @@
 "website": "www.marex.com"
 },
 "1052569": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "Marlow",
@@ -91427,7 +91456,7 @@
 "website": "www.zovel.com"
 },
 "1055683": {
-"_checked": "2026-12-01",
+"_checked": "2026-12-02",
 "_enriched": 2,
 "active": true,
 "city": "",

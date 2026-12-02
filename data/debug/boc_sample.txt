@@ -1,1 +1,17 @@
-
+  json 200    26618 bytes  https://www.bankofcanada.ca/rps-api/cif2/registry-decisions/enforcement/list/
+registered: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/
+  json 200  1214208 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
+  entries: 1891 from matching data, 1891 in the table -> using data
+  first entry raw: {"main_trade_name": "Khiza Financial", "en_legal_name": "", "fr_legal_name": "Villard Kiza", "head_office_country": "Canada", "status": "Registered", "created_on": "2024-11-01 14:19:44", "registration_date": "2026-04-13", "has_violations": 0, "id": "e72fdf53-5c98-ef11-8a69-6045bd5e516b", "group_label": "registered"}
+applicant: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/
+  json 200  1214208 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
+  entries: 0 from matching data, 418 in the table -> using table
+  first entry raw: {"Legal name": "100 Exchange Inc.", "Main trade name": "100 Exchange", "Head office country": "Canada", "Date of application": "2026-08-07", "detail_link": "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=79c0381b-9192-f111-b8dc-70a8a50df491"}
+status / group values (counted per page): {'registered / Registered': 1891, '- / -': 418}
+detail page patterns: {'registered': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/psp-registry-details/?account_id={id}', 'applicant': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id={id}'}
+firms by status: {'registered': 1891, 'applicant': 418}
+detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=bd1a31fa-4ddd-f111-84ea-000d3a0c9521: {"v": 2, "email": "", "website": "https://www.stables.money", "seen": "2026-12-02", "phone": "", "city": "Surrey", "address": "", "legal": "1443140 B.C. LTD.", "trade": "Stables Money", "status": ""}
+  json 200      792 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/bd1a31fa-4ddd-f111-84ea-000d3a0c9521
+detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=16a960ca-d1e4-f111-84ea-3833c5fa6ddd: {"v": 2, "email": "", "website": "", "seen": "2026-12-02", "phone": "", "city": "Mississauga", "address": "", "legal": "ABLE FINANCE INC.", "trade": "", "status": ""}
+  json 200      746 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/16a960ca-d1e4-f111-84ea-3833c5fa6ddd
+detail pages: 26 fetched this run, 0 still to do, 2316 done in total
