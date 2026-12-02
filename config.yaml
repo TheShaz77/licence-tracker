@@ -331,6 +331,17 @@ national:
       raw_html: true
       row_regex: header-inner-2">(?P<name>[^<]+)</h3>.*?FilterCategory"[^>]*>(?P<type>[^<]+)</a>
       type_patterns: *id001
+    - label: MAS digital payment token service providers
+      # MAS's filtered Financial Institutions Directory view: firms authorised
+      # to provide Digital Payment Token (DPT) services in Singapore.
+      url: https://eservices.mas.gov.sg/fid/custom/printpartial?activity=Digital+Payment+Token+Service&category=Major+Payment+Institution
+      format: html_table
+      name_column: Organisation Name
+      address_column: Address
+      phone_column: Phone Number
+      website_column: Website
+      licence_type: Digital payment token service provider (MAS)
+      register_url: https://eservices.mas.gov.sg/fid/institution?activity=Digital+Payment+Token+Service
     - label: Print/Download List
       url: https://eservices.mas.gov.sg/fid/institution/print?count=0
       probe: true
