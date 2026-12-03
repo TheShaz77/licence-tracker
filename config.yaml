@@ -31,6 +31,9 @@ allow_new_jurisdictions: false
 run_discovery_probes: false
 
 sources:
+  igm_acceptance_affiliates: # Manual customer-acceptance list; entries need not have a gambling licence
+    enabled: true
+    file: manual/igaming_affiliates.csv
   au_vasp:       # Australia: AUSTRAC public virtual-asset-service-provider register
     enabled: true
     min_hours: 168
