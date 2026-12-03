@@ -72,7 +72,11 @@ def test_mixed_virtual_currency_msb_is_on_both_segments():
 
 def test_igaming_type_guess_and_tabs():
     from regtracker.model import guess_business_type as g
-    assert g("Affiliate Media Ltd", "associate", "iGaming") == "Affiliate"
+    # Names are not evidence: a company called "Affiliate Media" can still
+    # be an operator or B2B supplier according to its regulator record.
+    assert g("Affiliate Media Ltd", "Remote casino", "iGaming") == "Operator"
+    assert g("Affiliate Media Ltd", "B2B gambling software supplier", "iGaming") == "Service Provider"
+    assert g("Affiliate Media Ltd", "Affiliate marketing / referral services", "iGaming") == "Affiliate"
     assert g("Paysafe Payment Solutions", "", "iGaming") == "Service Provider"
     assert g("Spin Ltd", "Remote casino", "iGaming", "bitcoincasino.io") == "Operator"
     assert g("Relax Gaming Ltd", "Casino Software Provider Authorization - B2B", "iGaming") == "Service Provider"
@@ -135,6 +139,32 @@ def test_igaming_supplier_and_affiliate_licences():
     from regtracker.model import guess_business_type as g
     assert g("Tipico Services Limited", "Marketing / affiliate services licence", "iGaming") == "Affiliate"
     assert g("Geocomply Inc.", "Internet gaming vendor registration", "iGaming") == "Service Provider"
+
+
+def test_igaming_acceptance_policy_affiliates_need_no_gambling_licence(tmp_path):
+    import logging
+    from regtracker.sources.acceptance_affiliates import AcceptanceAffiliatesSource
+    from regtracker.sources.base import Context
+    from regtracker.store import igaming_row
+
+    manual = tmp_path / "manual"
+    manual.mkdir()
+    (manual / "igaming_affiliates.csv").write_text(
+        "Firm name,Jurisdiction,Website,Customer acceptance status,Affiliate evidence,Notes\n"
+        "Referral Media Ltd,GB,https://referral.example,Approved,Revenue-share player referrals,Reviewed by Compliance\n",
+        encoding="utf-8",
+    )
+    ctx = Context(config={"sources": {"igm_acceptance_affiliates": {}}}, session=None,
+                  today="2026-12-03", data_dir=tmp_path, excluded_countries=set(),
+                  log=logging.getLogger("t"))
+    rows = AcceptanceAffiliatesSource().fetch(ctx)
+    assert len(rows) == 1
+    row = rows[0]
+    assert row.jurisdiction == "GB"
+    assert "no gambling licence recorded" in row.licence_type
+    assert row.extra["igaming_category"] == "Affiliate"
+    rendered = igaming_row(row.to_dict())
+    assert rendered[5:7] == ["Affiliate", "Approved"]
 
 
 def test_wiki_banks_parsing_and_fetch(tmp_path):
@@ -238,11 +268,50 @@ def test_flag_rows_turn_red():
             return {"sheets": [{"properties": {"sheetId": 1, "title": "Licences"}, "conditionalFormats": [{}, {}]}]}
         def batch_update(self, body):
             calls.append(body)
-    tabs = {"Licences": [["Jurisdiction", "Country", "Regulator", "Firm name", "Do not contact / competitor"], ["GB"] * 5]}
+    tabs = {"Licences": [["Jurisdiction", "Country", "Regulator", "Firm name", "Do not touch / competitor"], ["GB"] * 5]}
     sheets.highlight_flags(Sh(), tabs, {"Licences": 1})
     reqs = calls[0]["requests"]
     assert [list(r)[0] for r in reqs] == ["deleteConditionalFormatRule", "deleteConditionalFormatRule", "addConditionalFormatRule"]
     assert reqs[2]["addConditionalFormatRule"]["rule"]["booleanRule"]["condition"]["values"][0]["userEnteredValue"] == '=$E2<>""'
+
+
+def test_trading_names_and_dbas_receive_do_not_touch_flag(tmp_path):
+    from regtracker.flags import annotate
+    (tmp_path / "flags").mkdir()
+    (tmp_path / "flags" / "do_not_contact.txt").write_text("Protected Brand\n")
+    (tmp_path / "flags" / "groups.yaml").write_text("{}\n")
+    records = [
+        {"name": "Unrelated Legal Entity Ltd", "extra": {"trading_name": "Protected Brand"}},
+        {"name": "Another Legal Entity Ltd", "extra": {"dba": "Unrelated; Protected Brand"}},
+    ]
+    assert annotate(records, tmp_path) == 2
+    assert all(r["flag"] == "DO NOT TOUCH" for r in records)
+    assert "matched trading name" in records[0]["flag_reason"]
+    assert "matched dba" in records[1]["flag_reason"]
+
+
+def test_austrac_vasp_source_reads_legal_and_trading_names(tmp_path):
+    import logging
+    from regtracker.sources.austrac_vasp import AUSTRACVASPSource
+    from regtracker.sources.base import Context
+
+    class Response:
+        def raise_for_status(self):
+            return None
+        def json(self):
+            return {"content": {"data": [
+                {"id": 7, "legalName": "Example Exchange Pty Ltd", "tradingNames": ["ExampleX"],
+                 "acn": "123", "abn": "", "address": "Sydney", "conditions": []},
+            ]}}
+    class Session:
+        def get(self, *args, **kwargs):
+            return Response()
+    ctx = Context(config={"sources": {"au_vasp": {"order_fields": ["legalName"], "max_pages": 1}}},
+                  session=Session(), today="2026-12-02", data_dir=tmp_path, excluded_countries=set(),
+                  log=logging.getLogger("t"))
+    rows = AUSTRACVASPSource().fetch(ctx)
+    assert [(r.name, r.reference, r.extra["trading_name"]) for r in rows] == [
+        ("Example Exchange Pty Ltd", "123", "ExampleX")]
 
 
 def test_cfd_search_skips_failing_word(tmp_path):
