@@ -1,9 +1,4 @@
-"""Manual iGaming affiliate list maintained under the customer-acceptance policy.
-
-This is intentionally separate from regulator registers.  A row means the
-firm has been assessed as an affiliate that refers players to operators for
-commission; it must not be presented as evidence of a gambling licence.
-"""
+"""Verified affiliate disclosures and curated iGaming service-provider evidence."""
 from __future__ import annotations
 
 import csv
@@ -15,7 +10,7 @@ from .national import country_code
 
 class AcceptanceAffiliatesSource(Source):
     name = "igm_acceptance_affiliates"
-    label = "iGaming customer-acceptance affiliates (manual list)"
+    label = "iGaming affiliate and B2B business evidence"
     removal_is_event = False
     suppress_change_alerts = True
     fingerprint = "igaming-acceptance-affiliates-v1"
@@ -31,39 +26,107 @@ class AcceptanceAffiliatesSource(Source):
 
     def fetch(self, ctx: Context) -> list:
         cfg = ctx.source_config(self.name)
-        path = ctx.data_dir / str(cfg.get("file") or "manual/igaming_affiliates.csv")
-        if not path.exists():
-            raise RuntimeError(f"Customer-acceptance affiliate list is missing: data/{path.relative_to(ctx.data_dir)}")
+        policy = ctx.data_dir / str(cfg.get("file") or "manual/igaming_affiliates.csv")
+        public = ctx.data_dir / str(cfg.get("business_file") or "manual/igaming_businesses.csv")
+        records = self._read(public, policy_list=False) if public.exists() else {}
+        for filename in cfg.get("affiliate_files", []):
+            records.update(self._read(ctx.data_dir / filename, policy_list=False, affiliates_only=True))
+        if cfg.get("pgcb_discovery") and "US" not in ctx.excluded_countries and (
+            ctx.allowed_jurisdictions is None or "US" in ctx.allowed_jurisdictions
+        ):
+            from .affiliate_register import pgcb_affiliates
+            for key, reported in pgcb_affiliates(ctx, self.name).items():
+                existing = records.setdefault(key, reported)
+                existing.licence_type = reported.licence_type
+                existing.register_url = reported.register_url
+        for key, decision in self._read(policy, policy_list=True).items():
+            if key in records and decision.extra["igaming_category"] == records[key].extra["igaming_category"]:
+                records[key].extra["acceptance_status"] = decision.extra["acceptance_status"]
+            else:
+                records[key] = decision
+        if cfg.get("directory_discovery"):
+            from .affiliate_search import discover_directory_leads
+            discover_directory_leads(ctx)
+        ctx.log.info("%s: %d entries", self.label, len(records))
+        return list(records.values())
 
-        records, rejected = [], []
+    def _read(self, path, *, policy_list: bool, affiliates_only: bool = False) -> dict:
+        records = {}
         with path.open(newline="", encoding="utf-8-sig") as fh:
-            for number, row in enumerate(csv.DictReader(fh), start=2):
+            reader = csv.DictReader(fh)
+            if not reader.fieldnames or "Firm name" not in reader.fieldnames:
+                raise ValueError(f"{path.name}: missing Firm name header")
+            for number, row in enumerate(reader, start=2):
+                if not any(str(value or "").strip() for value in row.values()):
+                    continue
                 name = self._value(row, "Firm name", "Name", "Company")
                 jurisdiction = country_code(self._value(row, "Jurisdiction", "Country"))
-                if not name and not jurisdiction:
-                    continue  # empty line
-                if not name or not jurisdiction:
-                    rejected.append(f"line {number}: needs Firm name and Jurisdiction")
-                    continue
-                evidence = self._value(row, "Affiliate evidence", "Evidence")
-                if not evidence:
-                    rejected.append(f"line {number}: needs Affiliate evidence")
-                    continue
-                policy_status = self._value(row, "Customer acceptance status", "Acceptance status", "Policy status")
-                reference = self._value(row, "Reference", "Policy reference") or f"CAP-AFF-{norm_key(name)[:48]}"
-                notes = self._value(row, "Notes")
-                records.append(Record(
-                    key=f"{self.name}:{norm_key(name)}:{jurisdiction}", source=self.name,
-                    jurisdiction=jurisdiction, regulator="Customer acceptance policy (manual)", name=name,
-                    licence_type="Affiliate referral business — no gambling licence recorded (customer acceptance policy)",
-                    active=True,
-                    status_detail="Customer acceptance policy" + (f": {policy_status}" if policy_status else ""),
-                    reference=reference, website=self._value(row, "Website", "URL"),
-                    extra={"vertical": "iGaming", "igaming_category": "Affiliate",
-                           "acceptance_status": policy_status or "Listed in customer acceptance policy",
-                           "affiliate_evidence": evidence, "notes": notes},
-                ))
-        if rejected:
-            ctx.source_warnings.append(f"{self.label}: skipped " + "; ".join(rejected[:5]))
-        ctx.log.info("%s: %d policy affiliates", self.label, len(records))
+                role = self._value(row, "Category") or ("Affiliate" if policy_list or affiliates_only else "")
+                evidence = self._value(row, "Role evidence", "Affiliate evidence", "Evidence")
+                evidence_url = self._value(row, "Role evidence link", "Evidence URL")
+                compensation = self._value(row, "Compensation model")
+                brand = self._value(row, "Trading name / channel")
+                if (None in row or not norm_key(name) or not jurisdiction or not evidence
+                        or role not in {"Affiliate", "Service Provider"}
+                        or (affiliates_only and (role != "Affiliate" or not compensation))
+                        or (not policy_list and not evidence_url.startswith("https://"))):
+                    raise ValueError(f"{path.name}:{number}: invalid name, jurisdiction, category or role evidence")
+                key = f"{self.name}:{norm_key(name)}:{jurisdiction}"
+                if key in records:
+                    raise ValueError(f"{path.name}:{number}: duplicate firm and jurisdiction")
+                records[key] = Record(
+                    key=key, source=self.name, jurisdiction=jurisdiction, regulator="", name=name,
+                    licence_type="No gambling licence recorded", active=True,
+                    status_detail="Business activity documented",
+                    website=self._value(row, "Website", "URL"),
+                    extra={"vertical": "Affiliates" if role == "Affiliate" else "iGaming",
+                           "igaming_category": role, "compensation": compensation,
+                           "brand": brand, "trading_name": brand,
+                           "jurisdiction_basis": self._value(row, "Jurisdiction basis"),
+                           "acceptance_status": self._value(row, "Customer acceptance status",
+                                                            "Acceptance status", "Policy status") if policy_list else "",
+                           "role_evidence": evidence, "role_evidence_link": evidence_url,
+                           "igaming_register_key": self._value(row, "Register record key"),
+                           "igaming_evidence_only": True},
+                )
         return records
+
+
+def apply_business_roles(records: list[dict]) -> list[dict]:
+    """Route verified affiliates separately and keep matched register permissions visible."""
+    register = [r for r in records if r.get("source") != AcceptanceAffiliatesSource.name]
+    by_key = {}
+    by_name = {}
+    for row in register:
+        if (row.get("extra") or {}).get("vertical") == "iGaming":
+            by_key[row.get("key")] = row
+            by_name.setdefault((row["jurisdiction"], norm_key(row["name"])), []).append(row)
+    for evidence in records:
+        if evidence.get("source") != AcceptanceAffiliatesSource.name:
+            continue
+        extra = evidence.get("extra") or {}
+        identity = (evidence["jurisdiction"], norm_key(evidence["name"]))
+        key = extra.get("igaming_register_key")
+        matches = ([by_key[key]] if key in by_key else []) if key else by_name.get(identity, [])
+        matches = [row for row in matches if (row["jurisdiction"], norm_key(row["name"])) == identity]
+        if extra.get("igaming_category") == "Affiliate":
+            evidence = {**evidence, "extra": {**extra, "vertical": "Affiliates"}}
+            if matches:
+                permissions = sorted({r["licence_type"] for r in matches if r.get("licence_type")})
+                if permissions:
+                    evidence["licence_type"] = " + ".join(permissions)
+                evidence["register_url"] = next((r["register_url"] for r in matches if r.get("register_url")), "")
+            register.append(evidence)
+            continue
+        if not matches:
+            if not key:
+                register.append(evidence)
+            continue
+        for row in matches:
+            for field in ("igaming_category", "acceptance_status", "role_evidence", "role_evidence_link"):
+                value = extra.get(field)
+                if value:
+                    row.setdefault("extra", {})[field] = value
+            if not row.get("website"):
+                row["website"] = evidence.get("website", "")
+    return register
