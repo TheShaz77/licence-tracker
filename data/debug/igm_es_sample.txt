@@ -1,5 +1,5 @@
 url: https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores?title=&licences=All&order=title&sort=asc&page={page}
-bytes: 61972  starts: b'\n<!DOCTY'
+bytes: 63331  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'Operador Sort descending', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': 'Lista de dominios', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['Operador Sort descending', 'Lista de dominios']

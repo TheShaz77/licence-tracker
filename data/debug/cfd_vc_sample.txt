@@ -1,5 +1,5 @@
 url: https://www.landprime.com/en-GB
-bytes: 226143  starts: b'<!DOCTYP'
+bytes: 226003  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -9,7 +9,7 @@ first lines:
 '<!DOCTYPE html><html lang="en-GB"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/_next/static/chunks/3ggu-nuj4gqmp.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chu'
 
 url: https://deriv.com/regulatory
-bytes: 130275  starts: b'<!DOCTYP'
+bytes: 129415  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -26,7 +26,7 @@ first lines:
 '    gap: 14px;'
 
 url: https://www.instaforex.com/
-bytes: 365044  starts: b'<!DOCTYP'
+bytes: 365945  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -41,20 +41,3 @@ first lines:
 '        <script src="https://browser.sentry-cdn.com/8.47.0/bundle.tracing.min.js"></script>'
 ''
 '        <script>'
-
-url: https://www.litefinance.org/
-bytes: 155682  starts: b'<!DOCTYP'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'id', 'website', 'status']
-data rows: 1  kept: 1
-type values: [('', 1)]
-first lines:
-'<!DOCTYPE html>'
-'<!--[if lt IE 7 ]>'
-'<html class="ie ie6" lang="en"> <![endif]-->'
-'<!--[if IE 7 ]>'
-'<html class="ie ie7" lang="en"> <![endif]-->'
-'<!--[if IE 8 ]>'
-'<html class="ie ie8" lang="en"> <![endif]-->'
-'<!--[if (gte IE 9)|!(IE)]><!-->'
