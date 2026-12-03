@@ -21,10 +21,12 @@ HEADERS = {
 }
 
 
-class AUSTRACVASPSource(Source):
-    name = "au_vasp"
-    label = "Australia AUSTRAC virtual asset service providers"
-    fingerprint = "au-vap-register-v1"
+class _AUSTRACRegisterSource(Source):
+    """Shared reader for AUSTRAC's VASP and Remittance Sector Registers."""
+
+    vaspr_search = True
+    licence_type = ""
+    status_label = "Registered"
 
     def fetch(self, ctx: Context) -> list:
         cfg = ctx.source_config(self.name)
@@ -38,7 +40,7 @@ class AUSTRACVASPSource(Source):
             for direction in (1, -1):
                 for page in range(max_pages):
                     url = (f"{BASE}?searchTerm=%5F%5F%5F&page={page}&orderBy={field}"
-                           f"&pageSize={per_page}&direction={direction}&vasprSearch=true")
+                           f"&pageSize={per_page}&direction={direction}&vasprSearch={str(self.vaspr_search).lower()}")
                     try:
                         response = ctx.session.get(url, headers=HEADERS, timeout=(15, 60))
                         response.raise_for_status()
@@ -57,9 +59,9 @@ class AUSTRACVASPSource(Source):
                         break
                     time.sleep(0.25)
         if not rows:
-            raise SourceNotReady("AUSTRAC VASP register returned no entries")
+            raise SourceNotReady(f"{self.label} returned no entries")
         if failures:
-            ctx.source_warnings.append("AUSTRAC VASP register: " + "; ".join(failures[:3]))
+            ctx.source_warnings.append(f"{self.label}: " + "; ".join(failures[:3]))
         records = []
         for ident, item in rows.items():
             name = str(item.get("legalName") or "").strip()
@@ -69,11 +71,26 @@ class AUSTRACVASPSource(Source):
             abn = str(item.get("abn") or "").strip()
             conditions = item.get("conditions")
             records.append(Record(
-                key=f"au_vasp:{ident}", source=self.name, jurisdiction="AU", regulator="AUSTRAC",
-                name=name, licence_type="Virtual asset service provider registration (AUSTRAC)", active=True,
-                status_detail="Registration conditions apply" if conditions else "Registered",
+                key=f"{self.name}:{ident}", source=self.name, jurisdiction="AU", regulator="AUSTRAC",
+                name=name, licence_type=self.licence_type, active=True,
+                status_detail="Registration conditions apply" if conditions else self.status_label,
                 reference=acn or abn or ident, register_url=REGISTER,
-                extra={"address": address, "trading_name": trading, "au_vasp_id": ident},
+                extra={"address": address, "trading_name": trading, f"{self.name}_id": ident},
             ))
-        ctx.log.info("AUSTRAC VASP register: %d unique providers from %d search orderings", len(records), len(fields) * 2)
+        ctx.log.info("%s: %d unique providers from %d search orderings", self.label, len(records), len(fields) * 2)
         return records
+
+
+class AUSTRACVASPSource(_AUSTRACRegisterSource):
+    name = "au_vasp"
+    label = "Australia AUSTRAC virtual asset service providers"
+    fingerprint = "au-vap-register-v1"
+    licence_type = "Virtual asset service provider registration (AUSTRAC)"
+
+
+class AUSTRACRemittanceSource(_AUSTRACRegisterSource):
+    name = "au_remittance"
+    label = "Australia AUSTRAC remittance service providers"
+    fingerprint = "au-remittance-sector-register-v1"
+    vaspr_search = False
+    licence_type = "Remittance service provider registration (AUSTRAC)"

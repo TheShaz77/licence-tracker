@@ -775,6 +775,9 @@ def parse_file(raw: bytes, spec: dict, country: str, regulator: str) -> tuple:
         if patterns:
             hay = " ".join(row) if spec.get("type_from_row") else (raw_type or " ".join(row))
             ltype = next((t for p, t in patterns if p.search(hay)), None) if not fixed_type else fixed_type
+            # A mapping can promote particular permissions while retaining all
+            # other rows from the same official register.
+            ltype = ltype or spec.get("default_type")
         if not fixed_type and not patterns:
             # a mixed list with no mapping given: keep the regulator's own type, minus clearly
             # out-of-scope sectors (insurance, pensions, funds, securities, leasing, credit unions)
