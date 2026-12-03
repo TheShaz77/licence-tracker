@@ -68,9 +68,12 @@ def igaming_row(r: dict) -> list:
     """iGaming row with one of the three standard categories on every record."""
     from .model import IGAMING_COLUMNS, guess_igaming_type
     r = dict(r)
-    r["business_type"] = guess_igaming_type(r.get("name", ""), r.get("licence_type", ""), r.get("website", ""))
-    r["status"] = "Active" if r.get("active") else "Inactive"
     extra = r.get("extra") or {}
+    override = extra.get("igaming_category")
+    r["business_type"] = (override if override in {"Operator", "Service Provider", "Affiliate"}
+                          else guess_igaming_type(r.get("name", ""), r.get("licence_type", ""), r.get("website", "")))
+    r["acceptance_status"] = extra.get("acceptance_status", "")
+    r["status"] = "Active" if r.get("active") else "Inactive"
     for k in ("phone", "email", "address"):
         if not r.get(k) and extra.get(k):
             r[k] = extra[k]

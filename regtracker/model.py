@@ -75,10 +75,13 @@ CFD_COLUMNS = [
 
 # iGaming uses the same row shape as CFD, but exposes a stable, filterable
 # three-way category instead of the more granular CFD business-type wording.
-IGAMING_COLUMNS = [
-    (key, "Category" if key == "business_type" else header)
-    for key, header in CFD_COLUMNS
-]
+# Manual affiliates also show the acceptance-policy decision explicitly.  That
+# column is deliberately blank for regulator-register rows.
+IGAMING_COLUMNS = []
+for _key, _header in CFD_COLUMNS:
+    IGAMING_COLUMNS.append((_key, "Category" if _key == "business_type" else _header))
+    if _key == "business_type":
+        IGAMING_COLUMNS.append(("acceptance_status", "Customer acceptance status"))
 
 
 @dataclass
@@ -166,10 +169,17 @@ def guess_business_type(name: str, licence: str = "", vertical: str = "CFD", web
     return "Retail broker (guess)"
 
 
-_IG_AFF = re.compile(r"affiliat|\bmedia\b|marketing|\bleads?\b|traffic|\bads\b|advertis|\bseo\b|"
-                     r"publishing|comparison|reviews?\b|tipster", re.I)
-_IG_PSP = re.compile(r"\bpay|payment|processing|merchant|e-?wallet|\bpsp\b|acquir|skrill|neteller|trustly|"
-                     r"paysafe|nuvei|worldpay|ecommpay|muchbetter|astropay|jeton", re.I)
+# A firm's name is not evidence of its iGaming role.  In particular, an
+# operator or software supplier may use "media", "marketing" or "affiliate"
+# in a trading name.  Affiliate classification is therefore based only on the
+# regulator's activity wording, or on the separately maintained acceptance
+# policy list (which supplies an explicit category override).
+_IG_AFF = re.compile(r"\baffiliate\b|\breferr(?:al|er)\b|\bplayer acquisition\b|"
+                     r"\baffiliate marketing\b|\baffiliate services\b", re.I)
+# A short list of distinctive payment-provider brands is retained as a
+# high-confidence fallback for sparse registers.  Do not use generic words
+# such as "pay" or "payment" here: operators often use them in brand names.
+_IG_PSP = re.compile(r"\b(?:skrill|neteller|trustly|paysafe|nuvei|worldpay|ecommpay|muchbetter|astropay|jeton)\b", re.I)
 _IG_B2B = re.compile(r"software|supply|supplier|\bb2b\b|gaming machine technical|host(ing)?\b|network services|"
                      r"critical|associate|core service|casino software provider|category 2\b|\(2\)|"
                      r"\bstudios?\b|\bgames\b|technolog|platform|solutions|\btech\b|systems|"
@@ -178,29 +188,29 @@ _IG_CRYPTO = re.compile(r"crypto|\bcoin|bitcoin|\bbtc|\beth\b|stake\.|bc\.game|b
                         r"usdt|tether|\btoken|web3|defi\b", re.I)
 
 
-_IG_B2C = re.compile(r"casino(?! software)|\bbet|betting|bingo|lotter|category 1|licence - full|client provider|\bb2c\b|"
-                     r"sportsbook|poker", re.I)
+_IG_B2C = re.compile(r"\boperator\b|\bb2c\b|remote\s+(?:casino|betting|bingo|lottery|poker)|"
+                     r"casino(?!\s+software)|\bsportsbook\b|\bclient provider\b|"
+                     r"\bcategory 1\b|\blicen[cs]e\s*-?\s*full\b", re.I)
 
 
 def guess_igaming_type(name: str, licence: str = "", website: str = "") -> str:
     """Return the stable iGaming category used on every country sheet.
 
-    Regulator wording wins where it identifies affiliate, B2C or B2B/vendor
-    activity. Names and websites fill gaps in registers with generic licences.
+    Regulator wording wins where it identifies B2C, affiliate/referral or
+    B2B/vendor activity.  Names and websites are deliberately not used: they
+    are not reliable evidence of the firm's actual role.
     """
     lic = re.sub(r"\(guess\)", "", licence or "")
-    if _IG_AFF.search(name or "") or re.search(r"affiliate|marketing", lic, re.I):
-        return "Affiliate"
-    if re.search(r"vendor|support services|supplier|service provider", lic, re.I) and not _IG_B2C.search(lic):
-        return "Service Provider"
     if _IG_B2C.search(lic):
         return "Operator"
-    if _IG_PSP.search(name or "") or _IG_B2B.search(f"{name} {lic}"):
+    if _IG_AFF.search(lic):
+        return "Affiliate"
+    if re.search(r"vendor|support services|supplier|service provider", lic, re.I) or _IG_B2B.search(lic):
         return "Service Provider"
-    # Crypto describes how an operator accepts value, not a fourth business
-    # category. Generic gambling licences also default to operator.
-    if _IG_CRYPTO.search(f"{name} {website}"):
-        return "Operator"
+    if _IG_PSP.search(name or ""):
+        return "Service Provider"
+    # A generic gambling authorisation normally concerns the B2C business.
+    # Crypto describes how value is accepted, not a fourth iGaming category.
     return "Operator"
 
 

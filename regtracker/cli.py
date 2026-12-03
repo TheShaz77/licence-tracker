@@ -393,6 +393,11 @@ def cmd_run(args, cfg, data_dir) -> int:
             continue
         track_services = bool((cfg.get("sources", {}).get(src.name) or {}).get("track_services", True))
         events, merged = diff(prev, curr, ctx.now, src.removal_is_event, track_services)
+        if getattr(src, "suppress_change_alerts", False):
+            # A customer-acceptance list is not a regulator register. Its
+            # additions must never be announced as new gambling licences.
+            log.info("%s: policy list updated; licence-style alerts suppressed", src.name)
+            events = []
         friendly_labels(events)
         save_snapshot(data_dir, src.name, merged)
         if src.name.startswith("nat_") and getattr(src, "country", "") in EEA_COUNTRIES:
