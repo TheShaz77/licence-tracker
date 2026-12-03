@@ -22,7 +22,7 @@ HEADERS = {
 
 
 class _AUSTRACRegisterSource(Source):
-    """Shared reader for AUSTRAC's VASP and Remittance Sector Registers."""
+    """Reader for the VASP Register's public search."""
 
     vaspr_search = True
     licence_type = ""
@@ -88,9 +88,54 @@ class AUSTRACVASPSource(_AUSTRACRegisterSource):
     licence_type = "Virtual asset service provider registration (AUSTRAC)"
 
 
-class AUSTRACRemittanceSource(_AUSTRACRegisterSource):
+class AUSTRACRemittanceSource(Source):
+    """Import the complete, publicly listed network-provider category."""
     name = "au_remittance"
-    label = "Australia AUSTRAC remittance service providers"
-    fingerprint = "au-remittance-sector-register-v1"
-    vaspr_search = False
-    licence_type = "Remittance service provider registration (AUSTRAC)"
+    label = "Australia AUSTRAC registered remittance network providers"
+    fingerprint = "au-remittance-network-providers-v2"
+    licence_type = "Remittance network provider registration (AUSTRAC)"
+    register_url = "https://online.apps.austrac.gov.au/rsr/rnp-list"
+    list_url = "https://online.apps.austrac.gov.au/rsr/remitters/rrnp"
+
+    def fetch(self, ctx: Context) -> list:
+        from ..http import robots_allowed
+
+        if not robots_allowed(ctx.session, self.list_url):
+            raise SourceNotReady("AUSTRAC remittance provider list is disallowed by robots.txt")
+
+        names = {}
+        page_size = 70  # Largest page offered by the public network-provider list.
+        total = None
+        for page in range(20):
+            response = ctx.session.get(
+                self.list_url, params={"page": page, "orderBy": "legalName",
+                                       "pageSize": page_size, "direction": 1},
+                headers=HEADERS, timeout=(15, 60),
+            )
+            response.raise_for_status()
+            result = response.json().get("content") or {}
+            batch = result.get("data") or []
+            reported_total = result.get("totalCount")
+            if not isinstance(reported_total, int) or reported_total <= 0 or not batch:
+                raise SourceNotReady("AUSTRAC remittance list returned no entries or no total")
+            if total is not None and total != reported_total:
+                raise SourceNotReady("AUSTRAC remittance total changed while reading the list")
+            total = reported_total
+            for row in batch:
+                ident = str(row.get("id") or "").strip()
+                name = str(row.get("legalName") or "").strip()
+                if not ident or not name or ident in names:
+                    raise SourceNotReady("AUSTRAC remittance list returned missing or duplicate entries")
+                names[ident] = name
+            if len(names) == total:
+                break
+            if len(batch) < page_size:
+                raise SourceNotReady("AUSTRAC remittance list ended before its reported total")
+        if len(names) != total:
+            raise SourceNotReady("AUSTRAC remittance list exceeded its page limit")
+        ctx.log.info("%s: imported %d of %d listed providers", self.label, len(names), total)
+        return [Record(
+            key=f"{self.name}:{ident}", source=self.name, jurisdiction="AU", regulator="AUSTRAC",
+            name=name, licence_type=self.licence_type, active=True, status_detail="Registered",
+            register_url=self.register_url,
+        ) for ident, name in names.items()]

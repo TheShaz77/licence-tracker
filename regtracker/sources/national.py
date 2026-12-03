@@ -804,7 +804,7 @@ def parse_file(raw: bytes, spec: dict, country: str, regulator: str) -> tuple:
         name = re.sub(r"(\s*([\^#*]+|※\d*|\(\d\)|\[\d+\]))+$", "", name).strip()   # footnote marks: "^", "#", "※1"
         if re.fullmatch(r'["“„«].*["”»]', name):      # a name given in quotes: "eMoney Georgia"
             name = name[1:-1].strip()
-        key = f"{prefix}_{country.lower()}:{ref or norm_key(name) or hkey(name)}"
+        key = f"{prefix}_{country.lower()}:{spec.get('id_namespace', '')}{ref or norm_key(name) or hkey(name)}"
         status = get(row, "status")
         inactive_rx = re.compile(spec["inactive_pattern"], re.I) if spec.get("inactive_pattern") else INACTIVE_RE
         active = not (status and inactive_rx.search(status))
@@ -832,7 +832,9 @@ def parse_file(raw: bytes, spec: dict, country: str, regulator: str) -> tuple:
             key=key, source=f"{prefix}_{country.lower()}", jurisdiction=jur,
             regulator=get(row, "regulator") or spec.get("regulator") or regulator,
             name=name, licence_type=ltype, active=active,
-            status_detail=" / ".join(x for x in (raw_type, get(row, "exclude"), status) if x) or f"{regulator} register",
+            status_detail=" / ".join(x for x in (
+                raw_type if spec.get("type_in_status", True) else "", get(row, "exclude"), status
+            ) if x) or f"{spec.get('regulator') or regulator} register",
             status_date=_iso(get(row, "date")) or get(row, "date")[:10], reference=ref, lei=get(row, "lei"),
             city=get(row, "city"), register_url=spec.get("register_url") or spec["url"],
             website=_first_site(get(row, "website")), email=get(row, "email").lower(),
@@ -1081,15 +1083,23 @@ class NationalSource(Source):
                     notes.append((spec["url"], raw or b"", info, err))
                     continue
             else:
-                if not robots_allowed(ctx.session, spec["url"]):
+                try:
+                    raw = ckan_datastore_file(ctx, spec) if spec.get("ckan_package") else None
+                except Exception as e:
+                    problems.append(f"{label}: {e}")
+                    status[label] = _short_error(e)
+                    failed.add(label)
+                    continue
+                if raw is None and not robots_allowed(ctx.session, spec["url"]):
                     problems.append(f"{label}: disallowed by the site's robots.txt")
                     status[label] = "blocked by robots.txt"
                     failed.add(label)
                     continue
                 try:
-                    raw = (self._post(ctx, spec["url"], spec["post_json"]) if spec.get("post_json")
-                           else self._apex_irr(ctx, spec) if spec.get("apex_irr")
-                           else self._get(ctx, spec["url"], _accept(spec)))
+                    if raw is None:
+                        raw = (self._post(ctx, spec["url"], spec["post_json"]) if spec.get("post_json")
+                               else self._apex_irr(ctx, spec) if spec.get("apex_irr")
+                               else self._get(ctx, spec["url"], _accept(spec)))
                     if spec.get("join"):
                         j = spec["join"]
                         jh, jrows = read_table(self._get(ctx, j["url"]))
@@ -1124,7 +1134,7 @@ class NationalSource(Source):
                     failed.add(label)
                     save_raw(ctx, self.name, label, raw, spec.get("url", ""))
                     status[label] = "read failed: " + str(e)[:200]
-            notes.append((spec["url"], raw, info, err))
+            notes.append((spec.get("url") or spec.get("register_url", ""), raw, info, err))
             if got:
                 status.setdefault(label, f"ok: {len(got)} firms")
             for rec in got:
@@ -1274,6 +1284,77 @@ def find_link(ctx: Context, spec: dict) -> str:
     if spec.get("link_pick") == "first":
         return found[0][0]
     return max(found, key=lambda f: max(_date_key(f[0]), _date_key(f[1])))[0]
+
+
+def ckan_datastore_file(ctx: Context, spec: dict) -> bytes:
+    """Read an official CKAN resource through its permitted data API.
+
+    Some catalogues quite properly disallow crawling their presentation and
+    download paths, while explicitly allowing ``/data/api/`` in robots.txt.
+    The ASIC datasets are one such catalogue.  Asking CKAN for its current
+    resource, then reading the public DataStore records, is both stable across
+    weekly file-name changes and respects that published access policy.
+    """
+    import json
+    from urllib.parse import quote_plus
+    from ..http import robots_allowed
+
+    package = str(spec.get("ckan_package") or "").strip()
+    if not package:
+        raise RuntimeError("CKAN package id is missing")
+    api_base = str(spec.get("ckan_api_base") or "https://data.gov.au/data/api/3/action").rstrip("/")
+    package_url = f"{api_base}/package_show?id={quote_plus(package)}"
+    if not robots_allowed(ctx.session, package_url):
+        raise RuntimeError(f"{package_url} is disallowed by robots.txt")
+    response = ctx.session.get(package_url, timeout=(15, 90))
+    response.raise_for_status()
+    payload = response.json()
+    if not payload.get("success"):
+        raise RuntimeError("CKAN package metadata request was unsuccessful")
+
+    wanted_format = str(spec.get("ckan_format") or "CSV").upper()
+    wanted_name = str(spec.get("ckan_resource_name") or "current").lower()
+    resources = (payload.get("result") or {}).get("resources") or []
+    matches = [r for r in resources if r.get("state", "active") == "active"
+               and r.get("datastore_active")
+               and str(r.get("format") or "").upper() == wanted_format
+               and wanted_name in str(r.get("name") or "").lower()]
+    if not matches:
+        raise RuntimeError(f"no active CKAN {wanted_format} resource matching {wanted_name!r}")
+    resource = min(matches, key=lambda r: int(r.get("position") or 0))
+    resource_id = str(resource.get("id") or "")
+    if not resource_id:
+        raise RuntimeError("CKAN resource has no id")
+
+    page_size = min(max(int(spec.get("ckan_page_size", 10_000)), 1), 10_000)
+    records, offset = [], 0
+    seen = set()
+    while True:
+        data_url = (f"{api_base}/datastore_search?resource_id={quote_plus(resource_id)}"
+                    f"&limit={page_size}&offset={offset}&sort=_id")
+        if not robots_allowed(ctx.session, data_url):
+            raise RuntimeError(f"{data_url} is disallowed by robots.txt")
+        page = ctx.session.get(data_url, timeout=(15, 90))
+        page.raise_for_status()
+        result = page.json()
+        if not result.get("success"):
+            raise RuntimeError("CKAN DataStore request was unsuccessful")
+        data = result.get("result") or {}
+        batch = data.get("records") or []
+        total = data.get("total")
+        ids = {row.get("_id") for row in batch}
+        if not isinstance(total, int) or None in ids or len(ids) != len(batch) or seen.intersection(ids):
+            raise RuntimeError("CKAN DataStore returned inconsistent pagination")
+        seen.update(ids)
+        records.extend(batch)
+        if len(records) == total:
+            break
+        if not batch or len(records) > total:
+            raise RuntimeError("CKAN DataStore returned incomplete data")
+        offset += len(batch)
+    if not records:
+        raise RuntimeError("CKAN DataStore returned no records")
+    return json.dumps(records, ensure_ascii=False).encode("utf-8")
 
 
 def fetch_codes(ctx: Context, url: str) -> dict:
