@@ -15,30 +15,56 @@ upload a fresh copy whenever the register updates.
 | `za_pchso.pdf` | same page → public register of PCH system operators | every few months |
 | `za_banks_locally.pdf`, `za_banks_foreign.pdf`, `za_banks_branches.pdf`, `za_banks_mutual.pdf` | resbank.co.za → Prudential regulation → SA registered banks and representative offices (Locally controlled banks, Foreign controlled banks, Branches of foreign banks, Mutual banks) | a few times a year |
 | `za_casp.pdf` (or .xlsx) | fsca.co.za → news item "list of currently approved crypto asset service providers" → the list | only needed if the automatic link stops working |
-| `igaming_affiliates.csv` | Your customer-acceptance policy list of affiliate businesses | whenever your policy list changes |
+| `affiliate_disclosures.csv` | Paid player-referral evidence for the separate Affiliates vertical | as evidence is reviewed |
+| `affiliate_market_disclosures.csv` | Direct publisher disclosures found by searching individual iGaming markets | as evidence is reviewed |
+| `igaming_affiliates.csv` | Optional customer-acceptance entries for affiliates and service providers | whenever your policy list changes |
 
 The South African Reserve Bank's robots.txt asks automated tools not to download
 its PDFs, so those lists only update when you upload a new copy here.
 
-## iGaming customer-acceptance affiliates
+## iGaming business roles and customer acceptance
 
-`igaming_affiliates.csv` is a deliberate manual list. It is **not** a gambling
-licence register: firms on it appear on the iGaming tabs as `Affiliate`, with
-the licence field stating that no gambling licence is recorded.  This lets the
-tracker include affiliate businesses that refer players to operators for
-commission (revenue share, CPA or hybrid), even where they hold no gambling
-licence.
+Use `affiliate_disclosures.csv` for the `Affiliates (all countries)` and
+`Country (Affiliates)` tabs. An **Affiliate**
+refers players to an iGaming operator for commission, such as revenue share,
+CPA or a hybrid. SEO, influencer campaigns, PPC and content can all support
+referrals, but on their own do not establish an affiliate relationship. A
+**Service Provider** supplies B2B products or services to the iGaming industry.
+**Operators** take bets or offer gambling to players directly.
 
-Keep the header row and add one firm per row:
+Each affiliate row records the public evidence, compensation description and
+an evidenced jurisdiction. Use a legal name where verified or the public
+business name when it is the only evidenced identity. List known trading names
+and channels together so a publisher is not counted once per brand. Add more
+reviewed files to `affiliate_files` in the source configuration to import
+whole batches on the normal tracker run. Review primary-source disclosures
+before adding leads found in industry award shortlists, association lists or
+vendor registers. Those lists describe candidate businesses and their scope
+varies by source.
 
-```csv
-Firm name,Jurisdiction,Website,Customer acceptance status,Affiliate evidence,Notes
-Example Affiliate Ltd,GB,https://example.com,Approved,Referral traffic / revenue-share agreement,Optional internal note
-```
+For market-led searches see [Affiliate search coverage](affiliate_search.md).
+Use `Jurisdiction basis` to distinguish a confirmed incorporation or business
+address from an evidenced consumer market. A market-only row leaves legal
+domicile unresolved and does not record an acceptance decision.
 
-Use an ISO-2 jurisdiction code (for example `GB`) or the country name. Rows
-must use a country already present in the tracker; this preserves the current
-no-new-jurisdictions setting. The `Affiliate evidence` field should record the
-reason it meets the policy definition (player referral for commission), rather
-than merely a marketing-sounding company name. Changes to this manual policy
-list never create gambling-licence alerts.
+The Pennsylvania vendor report is refreshed with the tracker. Its explicit
+commission or CPA affiliate descriptions can populate the vertical. Entries
+whose descriptions only identify a potential affiliate or whose U.S. location
+cannot be confirmed go to
+`data/debug/pa_affiliate_candidates.json` for review. Pennsylvania-derived
+rows with a published U.S. address appear under the United States.
+
+Provide the evidence, its public URL and the jurisdiction. Use the optional
+`Register record key` to copy a known permission onto the affiliate row. The
+affiliate remains visible with `No gambling licence recorded` when a licence
+is unavailable.
+
+Use `igaming_affiliates.csv` for policy decisions. The original headers still
+work and default to Affiliate. Add a `Category` column to enter Service
+Providers and a `Role evidence link` column for source links. Public evidence
+entries leave customer acceptance blank. Keep confidential decisions and
+supporting material out of a public repository.
+
+Use an ISO-2 jurisdiction code (for example `GB`) or the country name. Both
+lists follow the tracker's existing jurisdiction rules and produce no
+gambling-licence alerts.
