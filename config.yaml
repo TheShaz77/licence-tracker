@@ -34,13 +34,14 @@ sources:
   igm_acceptance_affiliates: # Manual customer-acceptance list; entries need not have a gambling licence
     enabled: true
     file: manual/igaming_affiliates.csv
+  au_remittance: # Australia: AUSTRAC Remittance Sector Register
+    enabled: true
+    min_hours: 168
+  # Check the smaller remittance list first so VASP searches do not exhaust the shared limit.
   au_vasp:       # Australia: AUSTRAC public virtual-asset-service-provider register
     enabled: true
     min_hours: 168
     max_pages: 10
-  au_remittance: # Australia: AUSTRAC Remittance Sector Register
-    enabled: true
-    min_hours: 168
   fca:            # UK: EMIs, small EMIs, APIs, SPIs, cryptoasset firms, e-money agents (FCA API)
     timeout_minutes: 80           # safety net only (0 used to mean no limit, and the run hit the job's 3 hours); the FCA step keeps its own time budget below
     enabled: true
