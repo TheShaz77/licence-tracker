@@ -31,9 +31,14 @@ allow_new_jurisdictions: false
 run_discovery_probes: false
 
 sources:
-  igm_acceptance_affiliates: # Manual customer-acceptance list; entries need not have a gambling licence
+  igm_acceptance_affiliates: # Public paid-referral evidence and optional customer-acceptance entries
     enabled: true
     file: manual/igaming_affiliates.csv
+    affiliate_files:
+    - manual/affiliate_disclosures.csv
+    - manual/affiliate_market_disclosures.csv
+    directory_discovery: true
+    pgcb_discovery: true
   au_remittance: # Australia: AUSTRAC Remittance Sector Register
     enabled: true
     min_hours: 168

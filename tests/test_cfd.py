@@ -145,7 +145,8 @@ def test_igaming_acceptance_policy_affiliates_need_no_gambling_licence(tmp_path)
     import logging
     from regtracker.sources.acceptance_affiliates import AcceptanceAffiliatesSource
     from regtracker.sources.base import Context
-    from regtracker.store import igaming_row
+    from regtracker.store import affiliate_row
+    from regtracker.model import AFFILIATE_COLUMNS
 
     manual = tmp_path / "manual"
     manual.mkdir()
@@ -161,10 +162,90 @@ def test_igaming_acceptance_policy_affiliates_need_no_gambling_licence(tmp_path)
     assert len(rows) == 1
     row = rows[0]
     assert row.jurisdiction == "GB"
-    assert "no gambling licence recorded" in row.licence_type
+    assert row.licence_type == "No gambling licence recorded"
     assert row.extra["igaming_category"] == "Affiliate"
-    rendered = igaming_row(row.to_dict())
-    assert rendered[5:7] == ["Affiliate", "Approved"]
+    rendered = dict(zip((key for key, _ in AFFILIATE_COLUMNS), affiliate_row(row.to_dict())))
+    assert rendered["acceptance_status"] == "Approved"
+
+
+def test_igaming_business_evidence_enriches_registers_and_lists_standalone_firms(tmp_path):
+    import logging
+    from regtracker.cli import enabled_sources
+    from regtracker.sources.acceptance_affiliates import AcceptanceAffiliatesSource, apply_business_roles
+    from regtracker.sources.base import Context
+    from regtracker.sheets import build_tabs
+
+    manual = tmp_path / "manual"
+    manual.mkdir()
+    (manual / "igaming_affiliates.csv").write_text("Firm name,Jurisdiction,Affiliate evidence\n")
+    (manual / "igaming_businesses.csv").write_text(
+        "Firm name,Jurisdiction,Category,Role evidence,Role evidence link,Register record key\n"
+        "Referrals Ltd,US,Affiliate,Refers casino players for CPA,https://referrals.example,igm_us:102\n"
+        "Testing Ltd,GB,Service Provider,Tests gaming software for operators,https://testing.example,\n"
+        "Unmatched Ltd,GB,Affiliate,Refers players for commission,https://referrals.example,igm_gb:missing\n"
+    )
+    cfg = {"sources": {"igm_acceptance_affiliates": {"enabled": True}}}
+    ctx = Context(cfg, None, "2026-12-03", tmp_path, set(), logging.getLogger("t"),
+                  allowed_jurisdictions={"US", "GB"})
+    assert [source.name for source in enabled_sources(cfg, None, ctx.allowed_jurisdictions)] == [
+        "igm_acceptance_affiliates"
+    ]
+    evidence = [r.to_dict() for r in AcceptanceAffiliatesSource().fetch(ctx)]
+    reg = {"name": "Referrals Ltd", "source": "igm_us", "key": "igm_us:102", "jurisdiction": "US",
+           "licence_type": "Internet gaming vendor registration", "active": True, "regulator": "DGE",
+           "extra": {"vertical": "iGaming"}}
+    tabs = build_tabs(apply_business_roles([reg] + evidence), [], {})
+    header, referral, unmatched = tabs["Affiliates (all countries)"]
+    _, testing = tabs["United Kingdom (iGaming)"]
+    assert len(tabs["iGaming (all countries)"]) == 3
+    assert "United States (Affiliates)" in tabs and "United Kingdom (Affiliates)" in tabs
+    referral = next(r for r in (referral, unmatched) if r[header.index("Affiliate")] == "Referrals Ltd")
+    assert referral[header.index("Customer acceptance status")] == ""
+    assert referral[header.index("Known licensing / registration")] == "Internet gaming vendor registration"
+    assert referral[header.index("Evidence link")] == "https://referrals.example"
+    iheader = tabs["United Kingdom (iGaming)"][0]
+    assert testing[iheader.index("Category")] == "Service Provider"
+    assert testing[iheader.index("Licence / permission")] == "No gambling licence recorded"
+    assert testing[iheader.index("Status")] == "Listed"
+
+
+def test_affiliate_register_separates_referral_evidence_from_candidates(tmp_path, monkeypatch):
+    import json
+    import logging
+    from unittest.mock import Mock
+    from regtracker.sources import affiliate_register as feed
+    from regtracker.sources.base import Context
+
+    monkeypatch.setattr(feed, "robots_allowed", lambda *args: True)
+    monkeypatch.setattr(feed, "report_rows", lambda raw: [
+        ("Paid Referrals Inc., DBA: A Brand", "CPA affiliate marketing.", "Registered", 2, True),
+        ("Possible Affiliate Inc.", "Affiliate marketing.", "Registered", 3, True),
+        ("Vendor Inc.", "Affiliate tracking platform with commissions.", "Registered", 4, True),
+        ("Events Inc.", "Event catering.", "Registered", 5, True),
+        ("Unknown Location", "CPA affiliate marketing.", "Registered", 6, False),
+    ])
+    context = Context({}, Mock(), "2026-12-03", tmp_path, set(), logging.getLogger("t"))
+    matches = list(feed.pgcb_affiliates(context, "igm_acceptance_affiliates").values())
+    assert [r.name for r in matches] == ["Paid Referrals Inc."]
+    assert matches[0].extra["trading_name"] == "A Brand"
+    assert matches[0].extra["compensation"] == "CPA"
+    assert matches[0].register_url.endswith("#page=2")
+    review = json.loads((tmp_path / "debug" / "pa_affiliate_candidates.json").read_text())
+    assert [row["name"] for row in review] == ["Possible Affiliate Inc.", "Unknown Location"]
+
+
+def test_affiliate_directory_links_are_candidates_only():
+    from regtracker.sources.affiliate_search import candidate_links
+
+    page = "https://qmra.eu/members/affiliates/"
+    result = candidate_links(
+        '<a href="/certificate/"><span>View QMRA Certificate</span></a>'
+        '<a href="/certificate/">View QMRA Certificate</a>'
+        '<a href="https://other.example/certificate/">View QMRA Certificate</a>'
+        '<a href="/members/operators/">Operators</a>',
+        page, "View QMRA Certificate",
+    )
+    assert result == ["https://qmra.eu/certificate/"]
 
 
 def test_wiki_banks_parsing_and_fetch(tmp_path):
