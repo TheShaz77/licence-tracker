@@ -4059,7 +4059,7 @@
 "ch:04213443": {
 "employees": 4,
 "name": "George Cooper Swindon Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:04214183": {
 "employees": 9,
@@ -9506,6 +9506,11 @@
 "name": "Best One - Black Bull Ltd",
 "period": "2025-06-30"
 },
+"ch:05833131": {
+"employees": 17,
+"name": "Altras International Limited",
+"period": "2026-05-31"
+},
 "ch:05834457": {
 "employees": 4,
 "name": "Max Food Limited",
@@ -11568,6 +11573,13 @@
 "name": "FIRST TECH SOLUTIONS LIMITED",
 "period": "2025-01-31"
 },
+"ch:06485053": {
+"currency": "GBP",
+"employees": 2,
+"name": "MAGNA CAPITAL LIMITED",
+"period": "2024-12-31",
+"revenue": 1869190.0
+},
 "ch:06485169": {
 "employees": 0,
 "name": "TOUCHSTONE GAMES LIMITED",
@@ -11582,6 +11594,11 @@
 "employees": 2,
 "name": "M AND D Outsourcing Limited",
 "period": "2026-01-31"
+},
+"ch:06491464": {
+"employees": 5,
+"name": "Infinity Capital Partners Limited",
+"period": "2026-03-31"
 },
 "ch:06495240": {
 "employees": 0,
@@ -19113,6 +19130,11 @@
 "name": "BEAUTY ELEMENTS LONDON LTD",
 "period": "2025-02-28"
 },
+"ch:07972844": {
+"employees": 0,
+"name": "JDB LIFE LTD",
+"period": "2026-03-31"
+},
 "ch:07973344": {
 "currency": "GBP",
 "employees": 5,
@@ -21041,6 +21063,13 @@
 "name": "Des Direct (MCT) Ltd",
 "period": "2025-10-31"
 },
+"ch:08260823": {
+"currency": "GBP",
+"employees": 10,
+"name": "PARUS FINANCE (UK) LTD",
+"period": "2026-01-31",
+"revenue": 14784835.0
+},
 "ch:08261086": {
 "employees": 7,
 "name": "I-OMAN LIMITED",
@@ -21824,6 +21853,11 @@
 "employees": 0,
 "name": "TEAM AB SERVICES LIMITED",
 "period": "2025-01-31"
+},
+"ch:08382487": {
+"employees": 0,
+"name": "ARISE VENTURES LTD",
+"period": "2025-12-31"
 },
 "ch:08382565": {
 "employees": 4,
@@ -23450,6 +23484,13 @@
 "employees": 7,
 "name": "Metro Mart Retail Limited",
 "period": "2025-09-30"
+},
+"ch:08692727": {
+"currency": "GBP",
+"employees": 1,
+"name": "Vinco Wealth Management Limited",
+"period": "2026-01-31",
+"revenue": 1776524.0
 },
 "ch:08694993": {
 "employees": 21,
@@ -28031,6 +28072,11 @@
 "name": "SAMUEL BLACK LIMITED",
 "period": "2025-12-31"
 },
+"ch:09323265": {
+"employees": 0,
+"name": "CULLIMORE DUTTON SOLICITORS LIMITED",
+"period": "2026-03-31"
+},
 "ch:09323443": {
 "employees": 6,
 "name": "HILLCREST INGOL SERVICES LIMITED",
@@ -28470,6 +28516,11 @@
 "employees": 8,
 "name": "EXPENSEPLUS LTD",
 "period": "2026-03-31"
+},
+"ch:09417356": {
+"employees": 1,
+"name": "UNIQUE B LIMITED",
+"period": "2026-02-28"
 },
 "ch:09423824": {
 "employees": 2,
@@ -87466,6 +87517,11 @@
 "period": "2025-04-30",
 "revenue": 10268727.0
 },
+"ch:OC307522": {
+"employees": 0,
+"name": "Global Leisure Partners LLP",
+"period": "2026-03-31"
+},
 "ch:OC308319": {
 "currency": "GBP",
 "employees": 11,
@@ -87565,6 +87621,11 @@
 "name": "INTEGRAL FX LLP",
 "period": "2025-03-31"
 },
+"ch:OC345770": {
+"employees": 10,
+"name": "QUARTET CAPITAL PARTNERS LLP",
+"period": "2026-05-31"
+},
 "ch:OC346399": {
 "currency": "GBP",
 "employees": 2,
@@ -87576,6 +87637,11 @@
 "employees": 0,
 "name": "HIGGINS FAIRBAIRN ADVISORY LLP",
 "period": "2025-03-31"
+},
+"ch:OC347481": {
+"employees": 0,
+"name": "FINEX LLP",
+"period": "2026-03-31"
 },
 "ch:OC351100": {
 "currency": "GBP",
@@ -87672,6 +87738,13 @@
 "employees": 0,
 "name": "CF SUSTAINABLE INVESTMENTS LLP",
 "period": "2026-03-31"
+},
+"ch:OC394307": {
+"currency": "GBP",
+"employees": 3,
+"name": "MONTERONE PARTNERS LLP",
+"period": "2026-03-31",
+"revenue": 1493662.0
 },
 "ch:OC401960": {
 "currency": "GBP",
@@ -88743,6 +88816,13 @@
 "employees": 16,
 "name": "G C STORES LIMITED",
 "period": "2025-08-31"
+},
+"ch:SC366565": {
+"currency": "GBP",
+"employees": 37,
+"name": "JUNIPER PARTNERS LIMITED",
+"period": "2026-04-30",
+"revenue": 5023211.0
 },
 "ch:SC366906": {
 "employees": 10,
@@ -93315,7 +93395,7 @@
 "period": "2025-03-31",
 "revenue": 3229304.0
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-02.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-03.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -93392,6 +93472,7 @@
 "Accounts_Bulk_Data-2026-11-28.zip",
 "Accounts_Bulk_Data-2026-12-01.zip",
 "Accounts_Bulk_Data-2026-12-02.zip",
+"Accounts_Bulk_Data-2026-12-03.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -93402,6 +93483,7 @@
 "Accounts_Monthly_Data-March2026.zip",
 "Accounts_Monthly_Data-May2026.zip",
 "Accounts_Monthly_Data-November2025.zip",
+"Accounts_Monthly_Data-November2026.zip",
 "Accounts_Monthly_Data-October2025.zip",
 "Accounts_Monthly_Data-October2026.zip",
 "Accounts_Monthly_Data-September2026.zip"
@@ -93455,6 +93537,10 @@
 "fca_cfd:977430": "FC040034",
 "fca_cfd:989193": "FC007432",
 "fca_cfd:989397": "OC363748",
+"igm_acceptance_affiliates:betupmedialtd:GB": "09003066",
+"igm_acceptance_affiliates:digitaldivisionltd:GB": "09574591",
+"igm_acceptance_affiliates:invendiumltd:GB": "04490764",
+"igm_acceptance_affiliates:monetacommunications:GB": "05208625",
 "igm_gb:100010": "16040813",
 "igm_gb:100094": "16650332",
 "igm_gb:1001": "03475669",
@@ -93553,6 +93639,7 @@
 "igm_gb:102635": "17525766",
 "igm_gb:102636": "17552202",
 "igm_gb:102711": "17138611",
+"igm_gb:102769": "16846421",
 "igm_gb:1034": "03822566",
 "igm_gb:104": "15987929",
 "igm_gb:10508": "05031615",
@@ -94529,7 +94616,6 @@
 "igm_gb:61786": "14286286",
 "igm_gb:61838": "12737495",
 "igm_gb:61839": "06717939",
-"igm_gb:61892": "14574176",
 "igm_gb:61919": "13301485",
 "igm_gb:61997": "12976148",
 "igm_gb:62038": "13461791",
@@ -95160,6 +95246,13 @@
 "parent_linkedin": "",
 "sites": []
 },
+"q:Q109627053": {
+"checked": "2026-12-03",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": []
+},
 "q:Q109824499": {
 "checked": "2026-11-12",
 "linkedin": "https://www.linkedin.com/company/bitcoin-depot",
@@ -95363,6 +95456,15 @@
 "https://www.ceb.cz"
 ]
 },
+"q:Q111914575": {
+"checked": "2026-12-03",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.australianretirementtrust.com.au"
+]
+},
 "q:Q112049927": {
 "checked": "2026-11-12",
 "linkedin": "",
@@ -95470,6 +95572,17 @@
 "parent_linkedin": "",
 "sites": [
 "https://green-got.com"
+]
+},
+"q:Q113380166": {
+"checked": "2026-12-03",
+"employees": 1700.0,
+"employees_year": "2024",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.youi.com.au"
 ]
 },
 "q:Q113464357": {
@@ -95810,6 +95923,15 @@
 "parent": "",
 "parent_linkedin": "",
 "sites": []
+},
+"q:Q113466794": {
+"checked": "2026-12-03",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.originenergy.com.au"
+]
 },
 "q:Q113549489": {
 "checked": "2026-11-12",
@@ -98813,6 +98935,15 @@
 "https://www.bytefederal.com"
 ]
 },
+"q:Q135284926": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/bytefederal-australia",
+"parent": "ByteFederal",
+"parent_linkedin": "https://www.linkedin.com/company/bytefederal",
+"sites": [
+"https://www.bytefederal.au"
+]
+},
 "q:Q13538661": {
 "checked": "2026-11-12",
 "linkedin": "https://www.linkedin.com/company/prima-banka-slovensko-a-s-",
@@ -99223,6 +99354,46 @@
 "parent": "",
 "parent_linkedin": "",
 "sites": []
+},
+"q:Q136717334": {
+"checked": "2026-12-03",
+"currency": "AUD",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"revenue": 81198729.0,
+"revenue_year": "2024",
+"sites": [
+"https://www.unitingfinancial.com.au"
+]
+},
+"q:Q136717498": {
+"checked": "2026-12-03",
+"currency": "AUD",
+"employees": 45.0,
+"employees_year": "2024",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"revenue": 59981649.0,
+"revenue_year": "2024",
+"sites": [
+"https://www.lll.org.au"
+]
+},
+"q:Q136717617": {
+"checked": "2026-12-03",
+"currency": "AUD",
+"employees": 53.0,
+"employees_year": "2024",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"revenue": 145092860.0,
+"revenue_year": "2024",
+"sites": [
+"https://www.ccinsurance.org.au"
+]
 },
 "q:Q13674094": {
 "checked": "2026-11-12",
@@ -100268,6 +100439,15 @@
 "https://oig-gaming.com"
 ]
 },
+"q:Q138774935": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/bellrockadvisory",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://bellrockadvisory.com"
+]
+},
 "q:Q1388589": {
 "checked": "2026-11-12",
 "linkedin": "",
@@ -100346,6 +100526,15 @@
 "parent_linkedin": "",
 "sites": [
 "https://monei.com"
+]
+},
+"q:Q139717831": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/avenuebank",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.avenuebank.com.au"
 ]
 },
 "q:Q139780510": {
@@ -100576,6 +100765,25 @@
 "https://www.charitiestrust.org"
 ]
 },
+"q:Q141201822": {
+"checked": "2026-12-03",
+"currency": "AUD",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"revenue": 69590000.0,
+"revenue_year": "2024",
+"sites": []
+},
+"q:Q141260006": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/consolidated-insurance-brokers",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://cib.com.au"
+]
+},
 "q:Q141409609": {
 "checked": "2026-11-12",
 "linkedin": "https://www.linkedin.com/company/monemon",
@@ -100727,6 +100935,15 @@
 "https://vezmo.com"
 ]
 },
+"q:Q141867395": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/buddii-finance",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://buddii.com.au"
+]
+},
 "q:Q141877666": {
 "checked": "2026-11-17",
 "linkedin": "https://www.linkedin.com/company/ark-fiduciaire",
@@ -100752,6 +100969,15 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.nofrixion.com"
+]
+},
+"q:Q141959223": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/Black Mountain Financial Linkedin",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://blackmountainfinancial.com.au"
 ]
 },
 "q:Q141961926": {
@@ -105117,6 +105343,15 @@
 "http://www.vr-bank-wismar.de"
 ]
 },
+"q:Q18357355": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/bell-potter-securities",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://bellpotter.com.au"
+]
+},
 "q:Q18377348": {
 "checked": "2026-11-12",
 "employees": 141.0,
@@ -105970,6 +106205,15 @@
 "https://www.iata.org"
 ]
 },
+"q:Q19874629": {
+"checked": "2026-12-03",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"http://iml.com.au"
+]
+},
 "q:Q19882235": {
 "checked": "2026-11-12",
 "linkedin": "https://www.linkedin.com/company/bandhanbank",
@@ -106378,6 +106622,15 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.degroofpetercam.be"
+]
+},
+"q:Q20311412": {
+"checked": "2026-12-03",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"http://www.apa.com.au"
 ]
 },
 "q:Q2031726": {
@@ -107059,6 +107312,15 @@
 "revenue_year": "2026",
 "sites": [
 "https://www.idfcfirst.bank.in"
+]
+},
+"q:Q22031704": {
+"checked": "2026-12-03",
+"linkedin": "",
+"parent": "ING Group",
+"parent_linkedin": "https://www.linkedin.com/company/ing",
+"sites": [
+"https://www.ing.com.au"
 ]
 },
 "q:Q2204437": {
@@ -111912,6 +112174,17 @@
 "https://www.ig.com"
 ]
 },
+"q:Q4822520": {
+"checked": "2026-12-03",
+"employees": 286.0,
+"employees_year": "2020",
+"linkedin": "https://www.linkedin.com/company/62294",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.auroraenergy.com.au"
+]
+},
 "q:Q4827724": {
 "checked": "2026-11-12",
 "linkedin": "",
@@ -112701,6 +112974,20 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.edwardjones.com"
+]
+},
+"q:Q5376876": {
+"checked": "2026-12-03",
+"currency": "AUD",
+"employees": 2300.0,
+"employees_year": "",
+"linkedin": "",
+"parent": "CLP Group",
+"parent_linkedin": "https://www.linkedin.com/company/clp-power-hong-kong-ltd",
+"revenue": 6889300000.0,
+"revenue_year": "",
+"sites": [
+"https://www.energyaustralia.com.au"
 ]
 },
 "q:Q537886": {
@@ -114631,6 +114918,17 @@
 "https://centra.co.uk"
 ]
 },
+"q:Q7494326": {
+"checked": "2026-12-03",
+"employees": 265.7,
+"employees_year": "2024",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.shenton.wa.edu.au"
+]
+},
 "q:Q7500594": {
 "checked": "2026-11-11",
 "currency": "GBP",
@@ -114706,6 +115004,15 @@
 "parent_linkedin": "",
 "sites": [
 "https://www.connectgroupplc.com"
+]
+},
+"q:Q7548740": {
+"checked": "2026-12-03",
+"linkedin": "https://www.linkedin.com/company/snowy-hydro-limited",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.snowyhydro.com.au"
 ]
 },
 "q:Q7573553": {
@@ -116043,6 +116350,17 @@
 "https://www.spk-mecklenburg-strelitz.de"
 ]
 },
+"site:-": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://-"
+},
 "site:1000islandstower.com": {
 "checked": "2026-11-12",
 "email": "info@1000islandstower.com",
@@ -116090,6 +116408,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.118118money.com"
+},
+"site:1572768.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://1572768.com"
 },
 "site:1608innovations.com": {
 "checked": "2026-11-11",
@@ -116823,6 +117154,19 @@
 "v": 2,
 "website": "http://www.8percent.kr"
 },
+"site:911money.ca": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.911money.ca"
+},
 "site:911money.info": {
 "checked": "2026-11-12",
 "email": "info@911money.info",
@@ -117082,6 +117426,19 @@
 "v": 2,
 "website": "http://www.abansglobal.co.uk/index.html"
 },
+"site:abaxx.exchange": {
+"checked": "2026-12-03",
+"email": "media@abaxx.exchange",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/abaxx-exchange",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.abaxx.exchange"
+},
 "site:abbeycross.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -117170,6 +117527,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://abcfitness.com"
+},
+"site:abento.io": {
+"checked": "2026-12-03",
+"email": "info@abento.io",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://abento.io"
 },
 "site:aberdeenadviser.com": {
 "checked": "2026-11-12",
@@ -118195,6 +118565,19 @@
 "v": 2,
 "website": "https://www.adp.ca"
 },
+"site:adquidata.com": {
+"checked": "2026-12-03",
+"email": "info@adquidata.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.adquidata.com"
+},
 "site:adriaticbank.com": {
 "checked": "2026-11-14",
 "email": "contactcentar@adriaticbank.com",
@@ -119204,6 +119587,19 @@
 "v": 2,
 "website": "https://www.aikya.co.uk"
 },
+"site:aimsnorthafrica.org": {
+"checked": "2026-12-03",
+"email": "aims@aimsnorthafrica.org",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://aimsnorthafrica.org"
+},
 "site:aio-finance.com": {
 "checked": "2026-11-12",
 "email": "info@aio-finance.com",
@@ -119317,6 +119713,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://WWW.AIRPLUS.COM"
+},
+"site:airship.com": {
+"checked": "2026-12-03",
+"email": "press@airship.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/airship-social",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.airship.com"
 },
 "site:airtm.ar": {
 "checked": "2026-11-14",
@@ -119771,6 +120180,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.albertesharp.com"
+},
+"site:albertsonscompanies.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.albertsonscompanies.com"
 },
 "site:alborzpayment.com": {
 "checked": "2026-11-12",
@@ -121251,6 +121671,17 @@
 "v": 2,
 "website": "https://www.alynapp.com"
 },
+"site:alyus.co": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://alyus.co"
+},
 "site:alzheimers.org.uk": {
 "checked": "2026-11-13",
 "email": "enquiries@alzheimers.org.uk",
@@ -121667,6 +122098,17 @@
 "v": 2,
 "website": "https://www.amiacapital.com"
 },
+"site:amigos.org": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.amigos.org"
+},
 "site:amilia.com": {
 "checked": "2026-11-11",
 "email": "support@amilia.com",
@@ -121679,6 +122121,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.amilia.com"
+},
+"site:amillex.com": {
+"checked": "2026-12-03",
+"email": "support@amillex.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/amillexglobal",
+"note": "",
+"pages": 2,
+"phone": "+230 490 7500",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.amillex.com"
 },
 "site:amiriinc.ca": {
 "checked": "2026-11-12",
@@ -122137,6 +122592,19 @@
 "v": 2,
 "website": "https://angrafx.com"
 },
+"site:anicainc.com": {
+"checked": "2026-12-03",
+"email": "team@latofonts.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "206-767-0333",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://anicainc.com"
+},
 "site:ankura.com": {
 "checked": "2026-11-14",
 "email": "spencer.jones@ankura.com",
@@ -122350,6 +122818,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.aon.com"
+},
+"site:apa.com.au": {
+"checked": "2026-12-03",
+"email": "ir@apa.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/apa-group",
+"note": "",
+"pages": 2,
+"phone": "1800992312",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.apa.com.au"
 },
 "site:apax.com": {
 "checked": "2026-11-11",
@@ -122565,6 +123046,19 @@
 "v": 2,
 "website": "https://apocryphapay.com"
 },
+"site:apollo-advisors.ca": {
+"checked": "2026-12-03",
+"email": "jpinto@apollo-advisors.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://apollo-advisors.ca"
+},
 "site:apollo.com": {
 "checked": "2026-11-13",
 "email": "ir@apollo.com",
@@ -122657,6 +123151,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://app.bullbitcoin.com"
+},
+"site:app.canicanada.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://app.canicanada.com"
 },
 "site:app.condorotc.com.ar": {
 "checked": "2026-11-14",
@@ -123436,6 +123943,19 @@
 "v": 2,
 "website": "https://argentavantis.com"
 },
+"site:argentiq.xyz": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://argentiq.xyz"
+},
 "site:argentpartners.com": {
 "checked": "2026-11-12",
 "email": "argent@argentpartners.com",
@@ -123943,6 +124463,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.artisanpartners.com"
+},
+"site:artismpay.com": {
+"checked": "2026-12-03",
+"email": "contact@artismpay.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://artismpay.com"
 },
 "site:artorius.com": {
 "checked": "2026-11-11",
@@ -124531,6 +125064,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://astatineip.com"
+},
+"site:asteriatechnology.ca": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://asteriatechnology.ca"
 },
 "site:astoncurrencymanagement.com": {
 "checked": "2026-11-11",
@@ -125243,6 +125789,19 @@
 "v": 2,
 "website": "http://aurora.tech"
 },
+"site:auroraenergy.com.au": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/aurora-energy",
+"note": "",
+"pages": 4,
+"phone": "1300132003",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.auroraenergy.com.au"
+},
 "site:aurorapay.ai": {
 "checked": "2026-11-12",
 "email": "",
@@ -125264,6 +125823,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.aurorapay.net"
+},
+"site:aurramarketsmu.com": {
+"checked": "2026-12-03",
+"email": "support@aurramarketsmu.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/aurramarkets",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://aurramarketsmu.com"
 },
 "site:aurumxau.com": {
 "checked": "2026-11-12",
@@ -125303,6 +125875,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.ausglobaluk.com"
+},
+"site:australianretirementtrust.com.au": {
+"checked": "2026-12-03",
+"email": "info@australianretirementtrust.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/australian-retirement-trust",
+"note": "",
+"pages": 2,
+"phone": "+61735161009",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.australianretirementtrust.com.au"
 },
 "site:australiansuper.com": {
 "checked": "2026-11-14",
@@ -125379,6 +125964,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.auto-star.com"
+},
+"site:automaticsystemsltd.mu": {
+"checked": "2026-12-03",
+"email": "help@tote.mu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/automatic-systems-limited",
+"note": "",
+"pages": 2,
+"phone": "+2302127223",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.automaticsystemsltd.mu"
 },
 "site:autonomycapital.com": {
 "checked": "2026-11-12",
@@ -125483,6 +126081,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://WWW.AVECAI.CA"
+},
+"site:avenuebank.com.au": {
+"checked": "2026-12-03",
+"email": "media@avenuebank.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/avenuebank",
+"note": "",
+"pages": 2,
+"phone": "1300283265",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.avenuebank.com.au"
 },
 "site:avenuecapital.com": {
 "checked": "2026-11-13",
@@ -125821,6 +126432,19 @@
 "v": 2,
 "website": "https://axepay.com"
 },
+"site:axfxpay.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.axfxpay.com"
+},
 "site:axi.com": {
 "checked": "2026-11-11",
 "email": "success@axi.com",
@@ -125998,6 +126622,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.axs.com.sg"
+},
+"site:axstron.com": {
+"checked": "2026-12-03",
+"email": "partners@axstron.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.axstron.com"
 },
 "site:ayacare.com": {
 "checked": "2026-11-12",
@@ -126332,6 +126969,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://b7casino.com"
+},
+"site:b7finpay.com": {
+"checked": "2026-12-03",
+"email": "contact@b7finpay.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/xprowire",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.b7finpay.com"
 },
 "site:baaderbank.de": {
 "checked": "2026-11-12",
@@ -128438,6 +129088,19 @@
 "v": 2,
 "website": "https://WWW.BANRISUL.COM.BR"
 },
+"site:banso.solutions": {
+"checked": "2026-12-03",
+"email": "office@banso.solutions",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "+16728001505",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://banso.solutions"
+},
 "site:banxa.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -129669,6 +130332,19 @@
 "v": 2,
 "website": "https://www.bellofx.com"
 },
+"site:bellpotter.com.au": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bell-potter-securities",
+"note": "",
+"pages": 4,
+"phone": "1300023557",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bellpotter.com.au"
+},
 "site:bellremit.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -129682,6 +130358,19 @@
 "v": 2,
 "website": "https://Bellremit.com"
 },
+"site:bellrockadvisory.com": {
+"checked": "2026-12-03",
+"email": "contact@bellrockadvisory.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bellrockaustralia",
+"note": "",
+"pages": 1,
+"phone": "+61291882460",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bellrockadvisory.com"
+},
 "site:bellrocksecurities.com": {
 "checked": "2026-11-14",
 "email": "contact@bellrocksecurities.com",
@@ -129694,6 +130383,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.bellrocksecurities.com"
+},
+"site:bellsrestaurant.com": {
+"checked": "2026-12-03",
+"email": "info@bellsrestaurant.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bellsrestaurant.com"
 },
 "site:bellunopag.com.br": {
 "checked": "2026-11-11",
@@ -132223,6 +132925,19 @@
 "v": 2,
 "website": "https://blackmoorip.com"
 },
+"site:blackmountainfinancial.com.au": {
+"checked": "2026-12-03",
+"email": "info@blackmountainfinancial.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/black-mountain-financial",
+"note": "",
+"pages": 1,
+"phone": "+61413626191",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://blackmountainfinancial.com.au"
+},
 "site:blackrock.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -132453,6 +133168,19 @@
 "v": 2,
 "website": "https://blinkpay.com"
 },
+"site:blisspay.global": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.blisspay.global"
+},
 "site:blithehouse.co.uk": {
 "checked": "2026-11-11",
 "email": "info@blithehouse.co.uk",
@@ -132491,6 +133219,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.blme.com"
+},
+"site:block.xyz": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/joinblock",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://block.xyz"
 },
 "site:blockben.com": {
 "checked": "2026-11-12",
@@ -133156,6 +133897,20 @@
 "v": 2,
 "website": "https://WWW.BNB.GOV.BR"
 },
+"site:bnb.plus": {
+"checked": "2026-12-03",
+"email": "bnb@icrinc.com",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://www.bnbx.io",
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bnb.plus"
+},
 "site:bnbcash.app": {
 "checked": "2026-11-12",
 "email": "support@bnbmoney.com",
@@ -133391,6 +134146,19 @@
 "v": 2,
 "website": "HTTPS://WWW.BOFABRASIL.COM.BR"
 },
+"site:bogactwo.xyz": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bogactwo.xyz"
+},
 "site:boi.com.sg": {
 "checked": "2026-11-12",
 "email": "",
@@ -133550,6 +134318,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://bookfolio.net"
+},
+"site:booksystem.mu": {
+"checked": "2026-12-03",
+"email": "info@booksystem.mu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://booksystem.mu"
 },
 "site:boomfi.xyz": {
 "checked": "2026-11-12",
@@ -135498,6 +136279,19 @@
 "v": 2,
 "website": "https://buchipay.io"
 },
+"site:buckaroo.nl": {
+"checked": "2026-12-03",
+"email": "sales@buckaroo.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/buckaroo-online-payment-services",
+"note": "",
+"pages": 1,
+"phone": "231307115010",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.buckaroo.nl"
+},
 "site:bucksbs.co.uk": {
 "checked": "2026-11-12",
 "email": "info@bucksbs.co.uk",
@@ -135523,6 +136317,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.buckzy.net"
+},
+"site:buddii.com.au": {
+"checked": "2026-12-03",
+"email": "enquiries@buddii.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/buddii-finance",
+"note": "",
+"pages": 2,
+"phone": "1300283344",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://buddii.com.au"
 },
 "site:bugamoney.com": {
 "checked": "2026-11-11",
@@ -135843,6 +136650,19 @@
 "v": 2,
 "website": "http://www.butterfly-conservation.org"
 },
+"site:buttertech.io": {
+"checked": "2026-12-03",
+"email": "franz@buttertech.io",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.buttertech.io"
+},
 "site:buyeasy.app": {
 "checked": "2026-11-11",
 "email": "info@buyeasy.it.com",
@@ -135981,6 +136801,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.bymadigitalassets.com.ar"
+},
+"site:bytefederal.au": {
+"checked": "2026-12-03",
+"email": "support@bytefederal.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bytefederal-australia",
+"note": "",
+"pages": 1,
+"phone": "+611300298328",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bytefederal.au"
 },
 "site:bytefederal.com": {
 "checked": "2026-11-12",
@@ -138530,6 +139363,19 @@
 "v": 2,
 "website": "https://www.casinomarca.eshttps://www.casinomarbella.eshttps://www.marcacasino.eshttps://marcaapuestas.eshttps://apuestas.marca.es"
 },
+"site:casinosofmauritius.mu": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casinosofmauritius.mu"
+},
 "site:casinoveneziaonline.it": {
 "checked": "2026-11-14",
 "email": "",
@@ -139098,6 +139944,19 @@
 "phone_from": "firm website",
 "website": "https://ccf.fr"
 },
+"site:ccinsurance.org.au": {
+"checked": "2026-12-03",
+"email": "hr@ccinsurance.org.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "61432493467",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ccinsurance.org.au"
+},
 "site:ccla.co.uk": {
 "checked": "2026-11-11",
 "email": "clientservices@ccla.co.uk",
@@ -139253,6 +140112,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.cederbergcap.com"
+},
+"site:ceifx.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/currency-exchange-international",
+"note": "",
+"pages": 4,
+"phone": "18888398298",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ceifx.com"
 },
 "site:celaremit.com": {
 "checked": "2026-11-11",
@@ -139421,6 +140293,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.centralfx.co.uk"
+},
+"site:centralpay.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/centralpay-com",
+"note": "",
+"pages": 3,
+"phone": "+33 (0)2 47 68 48 69",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.centralpay.com"
 },
 "site:centrava.co.uk": {
 "checked": "2026-11-11",
@@ -139768,6 +140653,19 @@
 "v": 2,
 "website": "https://www.ceyronpartners.com"
 },
+"site:cfds.thebcr.com": {
+"checked": "2026-12-03",
+"email": "info@thebcr.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/thebcr",
+"note": "",
+"pages": 2,
+"phone": "+1 284 346 2897",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://cfds.thebcr.com"
+},
 "site:cfi.trade": {
 "checked": "2026-11-11",
 "email": "",
@@ -139990,6 +140888,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://WWW.CHAMELEONCAP.COM"
+},
+"site:changeexpress.webs.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.changeexpress.webs.com"
 },
 "site:changeinvest.com": {
 "checked": "2026-11-12",
@@ -140810,6 +141719,33 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.chubb.com/uk-en"
+},
+"site:ci.crystal.mn.us": {
+"checked": "2026-12-03",
+"email": "customerservice@crystalmn.gov",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://www.crystalmn.gov/home",
+"linkedin": "https://www.linkedin.com/company/city-of-crystal",
+"note": "",
+"pages": 5,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.ci.crystal.mn.us"
+},
+"site:cib.com.au": {
+"checked": "2026-12-03",
+"email": "contact@cib.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/consolidated-insurance-brokers",
+"note": "",
+"pages": 1,
+"phone": "+61732921100",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://cib.com.au"
 },
 "site:cibc.com": {
 "checked": "2026-11-12",
@@ -143169,6 +144105,19 @@
 "v": 2,
 "website": "http://www.combatstress.org.uk"
 },
+"site:combsandco.com": {
+"checked": "2026-12-03",
+"email": "info@combsandco.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/combs",
+"note": "",
+"pages": 1,
+"phone": "6467363737",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.combsandco.com"
+},
 "site:comdata.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -143940,6 +144889,19 @@
 "v": 2,
 "website": "http://www.convexin.com"
 },
+"site:coolpay.digital": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.coolpay.digital"
+},
 "site:coopbank.dk": {
 "checked": "2026-11-07",
 "email": "",
@@ -144231,6 +145193,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.corpbank.com"
+},
+"site:corporate.publix.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://corporate.publix.com"
 },
 "site:corporateavenue.co.uk": {
 "checked": "2026-11-11",
@@ -148971,6 +149946,19 @@
 "v": 2,
 "website": "https://dolphinze.com"
 },
+"site:domo.com": {
+"checked": "2026-12-03",
+"email": "info@domo.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/domo-inc",
+"note": "",
+"pages": 2,
+"phone": "835+8008991000",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.domo.com"
+},
 "site:domusbet.it": {
 "checked": "2026-11-14",
 "email": "",
@@ -149033,6 +150021,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.done.com"
+},
+"site:doneotc.com": {
+"checked": "2026-12-03",
+"email": "info@doneotc.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "5872092869",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://doneotc.com"
 },
 "site:donner-reuschel.de": {
 "checked": "2026-11-12",
@@ -149764,6 +150765,19 @@
 "v": 2,
 "website": "https://dyedurham.com"
 },
+"site:dymonasia.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/dymon-asia-capital",
+"note": "",
+"pages": 2,
+"phone": "+6567051666",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.dymonasia.com"
+},
 "site:dynabet.com": {
 "checked": "2026-11-13",
 "email": "",
@@ -150346,6 +151360,19 @@
 "v": 2,
 "website": "https://www.ecomm365.com"
 },
+"site:ecommission.com": {
+"checked": "2026-12-03",
+"email": "support@ecommission.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "18778824368",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://ecommission.com"
+},
 "site:ecommpay.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -150419,6 +151446,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.edekabank.de"
+},
+"site:edelman.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.edelman.com"
 },
 "site:edenredmobilidade.com.br": {
 "checked": "2026-11-11",
@@ -152894,6 +153932,17 @@
 "v": 2,
 "website": "https://ETHERANOX.COM"
 },
+"site:ethicalmarketplace.co.uk": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ethicalmarketplace.co.uk"
+},
 "site:eto.group": {
 "checked": "2026-11-11",
 "email": "",
@@ -153203,6 +154252,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.euwax-ag.de"
+},
+"site:evaultpay.digital": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.evaultpay.digital"
 },
 "site:evelyn.com": {
 "checked": "2026-11-11",
@@ -153601,6 +154663,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.exchangepulse.digital"
+},
+"site:exchangerose.ca": {
+"checked": "2026-12-03",
+"email": "exchangerose@gmail.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "+15149148719",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.exchangerose.ca"
 },
 "site:exclusivemarkets.com": {
 "checked": "2026-11-11",
@@ -154029,6 +155104,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.ezcash.me.uk"
+},
+"site:ezeebit.com": {
+"checked": "2026-12-03",
+"email": "support@ezeebit.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/ezeebit",
+"note": "",
+"pages": 1,
+"phone": "+27218795074",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://ezeebit.com"
 },
 "site:ezerfinance.com": {
 "checked": "2026-11-11",
@@ -154640,6 +155728,19 @@
 "v": 2,
 "website": "https://www.fastpayltd.co.uk"
 },
+"site:fastrxchange.com": {
+"checked": "2026-12-03",
+"email": "info@fastrxchange.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://fastrxchange.com"
+},
 "site:fastvault.digital": {
 "checked": "2026-11-12",
 "email": "",
@@ -154809,6 +155910,19 @@
 "v": 2,
 "website": "https://WWW.FCT.CA"
 },
+"site:fearless.solutions": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://fearless.solutions"
+},
 "site:featbank.com.br": {
 "checked": "2026-11-11",
 "email": "",
@@ -154932,6 +156046,19 @@
 "phone": "",
 "phone_from": "firm website",
 "website": "https://www.fellowbank.com"
+},
+"site:fellowshipfnd.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.fellowshipfnd.com"
 },
 "site:fena.co": {
 "checked": "2026-11-11",
@@ -155122,6 +156249,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.fibabanka.com.tr"
+},
+"site:fibogroup.com": {
+"checked": "2026-12-03",
+"email": "service@fibogroup.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/fibo-group-ltd",
+"note": "",
+"pages": 3,
+"phone": "+448450950118",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.fibogroup.com"
 },
 "site:fibonatix.com": {
 "checked": "2026-11-11",
@@ -156301,6 +157441,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.fintana.com"
+},
+"site:fintavo.ca": {
+"checked": "2026-12-03",
+"email": "info@fintavo.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://fintavo.ca"
 },
 "site:fintechpay.cash": {
 "checked": "2026-11-12",
@@ -158578,6 +159731,19 @@
 "v": 2,
 "website": "https://www.fstech.net"
 },
+"site:ftdsystem.com": {
+"checked": "2026-12-03",
+"email": "support@ftdsystem.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/financial-trading-dimensions",
+"note": "",
+"pages": 2,
+"phone": "+4402070600383",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ftdsystem.com"
+},
 "site:ftftpay.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -158749,6 +159915,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://funderer.com"
+},
+"site:fundfox.ca": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.fundfox.ca"
 },
 "site:fundingalternative.co.uk": {
 "checked": "2026-11-11",
@@ -160675,6 +161854,19 @@
 "v": 2,
 "website": "https://getrolla.com"
 },
+"site:getryvera.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.getryvera.com"
+},
 "site:getshout.co.uk": {
 "checked": "2026-11-11",
 "email": "info@getshout.co.uk",
@@ -160851,6 +162043,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://giafinance.com"
+},
+"site:gianteagle.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gianteagle.com"
 },
 "site:giantfood.com": {
 "checked": "2026-11-12",
@@ -161084,6 +162289,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.giraffemarkets.com"
+},
+"site:girin.app": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.girin.app"
 },
 "site:girlguiding.org.uk": {
 "checked": "2026-11-11",
@@ -161547,6 +162765,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.globalexchange.co.uk"
+},
+"site:globalexchange.org": {
+"checked": "2026-12-03",
+"email": "action@globalexchange.org",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "4152557296",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.globalexchange.org"
 },
 "site:globalfin.uk": {
 "checked": "2026-11-11",
@@ -162156,6 +163387,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.godaddy.com"
+},
+"site:gofundme.com": {
+"checked": "2026-12-03",
+"email": "privacy-requests@gofundme.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gofundme.com"
 },
 "site:goilele.com": {
 "checked": "2026-11-12",
@@ -162826,6 +164070,17 @@
 "v": 2,
 "website": "https://gratapayments.com"
 },
+"site:gratogana.eshttps:": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gratogana.eshttps://www.tuzoca.es"
+},
 "site:gratowin.com": {
 "checked": "2026-11-13",
 "email": "",
@@ -162936,6 +164191,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.greatnorthairambulance.co.uk"
+},
+"site:greatpay.digital": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.greatpay.digital"
 },
 "site:gredoex.com": {
 "checked": "2026-11-12",
@@ -164128,6 +165396,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.hanseaticbank.de"
+},
+"site:hansen-heinrich.de": {
+"checked": "2026-12-03",
+"email": "info@hansen-heinrich.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/hansen",
+"note": "",
+"pages": 1,
+"phone": "+4930767585530",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.hansen-heinrich.de"
 },
 "site:hansepay.de": {
 "checked": "2026-11-12",
@@ -166256,6 +167537,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.hollyportcapital.com"
+},
+"site:home.neustar": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://home.neustar"
 },
 "site:home.saxo": {
 "checked": "2026-11-11",
@@ -168565,6 +169857,19 @@
 "v": 2,
 "website": "http://www.imibank.com.br"
 },
+"site:iml.com.au": {
+"checked": "2026-12-03",
+"email": "trading@iml.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/investors-mutual-limited",
+"note": "",
+"pages": 2,
+"phone": "1300551132",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://iml.com.au"
+},
 "site:impactcubed.com": {
 "checked": "2026-11-13",
 "email": "info@impactcubed.com",
@@ -169078,6 +170383,19 @@
 "v": 2,
 "website": "https://www.ing.com"
 },
+"site:ing.com.au": {
+"checked": "2026-12-03",
+"email": "commericalpropertyfinance@ing.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/ing-australia",
+"note": "",
+"pages": 2,
+"phone": "+61272421974",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ing.com.au"
+},
 "site:ing.de": {
 "checked": "2026-11-12",
 "email": "",
@@ -169355,6 +170673,19 @@
 "v": 2,
 "website": "https://instaflow.ca"
 },
+"site:instaforex.com": {
+"checked": "2026-12-03",
+"email": "support@instaforex.eu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.instaforex.com"
+},
 "site:instaglobalpay.digital": {
 "checked": "2026-11-12",
 "email": "",
@@ -169469,6 +170800,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://integra-advt.com"
+},
+"site:integrity.one": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://integrity.one"
 },
 "site:intelliflo.com": {
 "checked": "2026-11-08",
@@ -169649,6 +170991,20 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://intercom.help"
+},
+"site:intercontinentalexchange.com": {
+"checked": "2026-12-03",
+"email": "sales-icedataservices-usinsidesales@ice.com",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://www.ice.com/index",
+"linkedin": "https://www.linkedin.com/company/icemarkets",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.intercontinentalexchange.com"
 },
 "site:intergo.app": {
 "checked": "2026-11-11",
@@ -173608,6 +174964,17 @@
 "v": 2,
 "website": "https://www.kingandshaxson.com"
 },
+"site:kingandshaxsonethical.co.uk": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectTimeout",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.kingandshaxsonethical.co.uk/home.aspx"
+},
 "site:kingdom.bank": {
 "checked": "2026-11-07",
 "email": "info@kingdom.bank",
@@ -173953,6 +175320,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.kiyanexchange.ca"
+},
+"site:kkpoker.dk": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 401",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.kkpoker.dk"
 },
 "site:kkr.com": {
 "checked": "2026-11-11",
@@ -175648,6 +177026,19 @@
 "v": 2,
 "website": "https://www.kuberawealth.co.uk"
 },
+"site:kuberjiglobal.com": {
+"checked": "2026-12-03",
+"email": "info@kuberjiglobal.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "416-213-2222",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.kuberjiglobal.com"
+},
 "site:kuberpays.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -175768,6 +177159,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.kulipa.ar"
+},
+"site:kun.global": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.kun.global/en"
 },
 "site:kunyefinancial.com": {
 "checked": "2026-11-11",
@@ -176165,6 +177569,19 @@
 "v": 2,
 "website": "https://WWW.LABORCAMBIO.COM.BR"
 },
+"site:lacity.gov": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://lacity.gov"
+},
 "site:lacmglobal.com": {
 "checked": "2026-11-14",
 "email": "eacheson@lacapm.com",
@@ -176465,6 +177882,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.lapinpay.com"
+},
+"site:larchgate.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "robots.txt",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://larchgate.com"
 },
 "site:larixinc.net": {
 "checked": "2026-11-12",
@@ -177286,6 +178714,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.letadmin.com"
+},
+"site:letrade.ca": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.letrade.ca"
 },
 "site:levexpress.co.uk": {
 "checked": "2026-11-11",
@@ -178196,6 +179635,19 @@
 "v": 2,
 "website": "https://www.liveflow.io"
 },
+"site:liveperson.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/liveperson",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.liveperson.com"
+},
 "site:livingbridge.com": {
 "checked": "2026-11-13",
 "email": "",
@@ -178247,6 +179699,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://lkbank.scu.org.tw"
+},
+"site:lll.org.au": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.lll.org.au"
 },
 "site:lloyds.com": {
 "checked": "2026-11-12",
@@ -178869,6 +180332,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.lotto24.de"
+},
+"site:lottotech.mu": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/lottotech",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.lottotech.mu"
 },
 "site:lotusmao.com": {
 "checked": "2026-11-11",
@@ -179569,6 +181045,19 @@
 "v": 2,
 "website": "https://www.lzo.com"
 },
+"site:m-daq.com": {
+"checked": "2026-12-03",
+"email": "sales@m-daq.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/m-daq",
+"note": "",
+"pages": 1,
+"phone": "+6562258991",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.m-daq.com"
+},
 "site:m-pay.io": {
 "checked": "2026-11-12",
 "email": "support@m-pay.io",
@@ -179645,6 +181134,17 @@
 "v": 2,
 "website": "https://m8card.com"
 },
+"site:maaarpay.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "robots.txt",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://maaarpay.com"
+},
 "site:maayanpayments.co.uk": {
 "checked": "2026-11-11",
 "email": "support@maayanpayments.co.uk",
@@ -179670,6 +181170,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://mac-am.co.uk"
+},
+"site:macc.edu": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.macc.edu"
 },
 "site:macdoch.co.uk": {
 "checked": "2026-11-13",
@@ -180013,6 +181524,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.make-a-wish.org.uk"
+},
+"site:makeahabitt.com": {
+"checked": "2026-12-03",
+"email": "karan@makeahabitt.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.makeahabitt.com"
 },
 "site:mako.com": {
 "checked": "2026-11-11",
@@ -181270,6 +182794,19 @@
 "v": 2,
 "website": "https://www.maxmind.com/en/home"
 },
+"site:maxnam.com": {
+"checked": "2026-12-03",
+"email": "support@maxnam.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://maxnam.com"
+},
 "site:maxpay.com": {
 "checked": "2026-11-12",
 "email": "support@maxpay.com",
@@ -181747,6 +183284,19 @@
 "v": 2,
 "website": "https://www.meetcleo.com"
 },
+"site:meetvelo.co": {
+"checked": "2026-12-03",
+"email": "axel.abulafia@meetvelo.co",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/meet-velo",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://meetvelo.co"
+},
 "site:meezopay.com": {
 "checked": "2026-11-11",
 "email": "support@meezopay.co.uk",
@@ -181811,6 +183361,17 @@
 "v": 2,
 "website": "https://megaposta.bet.br"
 },
+"site:meijer.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://meijer.com"
+},
 "site:meine-bank-no.de": {
 "checked": "2026-11-12",
 "email": "info@meine-bank-no.de",
@@ -181862,6 +183423,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.meine-vvb.de"
+},
+"site:meinevrbank.de": {
+"checked": "2026-12-03",
+"email": "kontakt@meinevrbank.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/raiffeisenbank-ried",
+"note": "",
+"pages": 2,
+"phone": "49620670650",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.meinevrbank.de"
 },
 "site:mekskymoney.com": {
 "checked": "2026-11-11",
@@ -182011,6 +183585,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "HTTPS://MENTORESONHEEREALIZE.COM.BR"
+},
+"site:mentraumyrddin.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://mentraumyrddin.com"
 },
 "site:mercadobitcoin.com.br": {
 "checked": "2026-11-11",
@@ -184062,6 +185649,19 @@
 "v": 2,
 "website": "https://www.monetamarkets.co.uk"
 },
+"site:monetamarkets.com": {
+"checked": "2026-12-03",
+"email": "support@monetamarkets.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/monetamarkets",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.monetamarkets.com"
+},
 "site:monetamarkets.sc": {
 "checked": "2026-11-11",
 "email": "support@monetamarkets.sc",
@@ -184752,6 +186352,19 @@
 "v": 2,
 "website": "https://monisfer.com"
 },
+"site:monitiva.com": {
+"checked": "2026-12-03",
+"email": "legal@monitiva.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/110100339",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://monitiva.com"
+},
 "site:monitox.com": {
 "checked": "2026-11-11",
 "email": "support@monitox.com",
@@ -184957,6 +186570,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.monument.co"
+},
+"site:monvex.eu": {
+"checked": "2026-12-03",
+"email": "info@monvex.eu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "+37126213635",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://monvex.eu"
 },
 "site:monzo.com": {
 "checked": "2026-11-14",
@@ -185653,6 +187279,19 @@
 "v": 2,
 "website": "https://www.mtglobal.co.uk"
 },
+"site:mtpagamentos.com.br": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/mt-pagamentos",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://WWW.MTPAGAMENTOS.COM.BR"
+},
 "site:mtqxchange.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -185842,6 +187481,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://multi.bet.br"
+},
+"site:multibank.exchange": {
+"checked": "2026-12-03",
+"email": "team@multibank.exchange",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "+97148751329",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://multibank.exchange"
 },
 "site:multigate.io": {
 "checked": "2026-11-12",
@@ -186979,6 +188631,19 @@
 "v": 2,
 "website": "https://www.nala.com"
 },
+"site:nanhuafinancial.co.uk": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.nanhuafinancial.co.uk"
+},
 "site:nanookadvisors.com": {
 "checked": "2026-11-14",
 "email": "",
@@ -187554,6 +189219,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.necmoney.com"
+},
+"site:neco.edu": {
+"checked": "2026-12-03",
+"email": "info@neco.edu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/school/new-england-college-of-optometry",
+"note": "",
+"pages": 1,
+"phone": "6172662030",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.neco.edu"
 },
 "site:nectarcapital.com": {
 "checked": "2026-11-17",
@@ -188331,6 +190009,19 @@
 "v": 2,
 "website": "https://www.newtonim.com"
 },
+"site:nexbitpay.com": {
+"checked": "2026-12-03",
+"email": "hello@nexbitpay.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.nexbitpay.com"
+},
 "site:nexdesk.io": {
 "checked": "2026-11-12",
 "email": "support@nexdesk.io",
@@ -188769,6 +190460,33 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.nickel.digital"
+},
+"site:nielsen.com": {
+"checked": "2026-12-03",
+"email": "ben.gold@nielsen.com",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://www.nielsen.com:443",
+"linkedin": "https://www.linkedin.com/company/nielsen",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.nielsen.com"
+},
+"site:nig.sc": {
+"checked": "2026-12-03",
+"email": "info@nig.sc",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "+2482630460",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://nig.sc"
 },
 "site:nigeljbarker.com": {
 "checked": "2026-11-14",
@@ -189303,6 +191021,19 @@
 "v": 2,
 "website": "https://nolimit.money"
 },
+"site:nomadglobal.com": {
+"checked": "2026-12-03",
+"email": "support@nomadglobal.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/nomadglobalapp",
+"note": "",
+"pages": 2,
+"phone": "+551142000204",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.nomadglobal.com"
+},
 "site:nomafinancial.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -189775,6 +191506,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.northlight.co.uk"
+},
+"site:northlinepay.ca": {
+"checked": "2026-12-03",
+"email": "support@northlinepay.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "+15145702970",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://northlinepay.ca"
 },
 "site:northlinepayment.com": {
 "checked": "2026-11-12",
@@ -190249,6 +191993,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://novobill.net"
+},
+"site:novolut.com": {
+"checked": "2026-12-03",
+"email": "legal@novolut.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://novolut.com"
 },
 "site:novoville.com": {
 "checked": "2026-11-11",
@@ -191062,6 +192819,19 @@
 "v": 2,
 "website": "https://www.occasia.com"
 },
+"site:oceanpayment.com": {
+"checked": "2026-12-03",
+"email": "cssupport@oceanpayment.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/oceanpayment",
+"note": "",
+"pages": 1,
+"phone": "+85227717310",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.oceanpayment.com"
+},
 "site:octaviva.com": {
 "checked": "2026-11-12",
 "email": "hello@octaviva.com",
@@ -191342,6 +193112,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.ofx.com/en-ca"
+},
+"site:ogilvy.com": {
+"checked": "2026-12-03",
+"email": "hirol.gandhi@ogilvy.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/ogilvy",
+"note": "",
+"pages": 2,
+"phone": "297126797657",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ogilvy.com"
 },
 "site:ogl.co.uk": {
 "checked": "2026-11-11",
@@ -192585,6 +194368,19 @@
 "v": 2,
 "website": "https://www.openbank.es"
 },
+"site:opendue.ar": {
+"checked": "2026-12-03",
+"email": "support+argentina@due.network",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/due-network",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://Opendue.ar"
+},
 "site:opendue.com": {
 "checked": "2026-11-12",
 "email": "support@due.network",
@@ -192952,6 +194748,19 @@
 "v": 2,
 "website": "https://WWW.ORIGINAL.COM.BR"
 },
+"site:originenergy.com.au": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/origin-energy",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.originenergy.com.au"
+},
 "site:orioncapitalmanagers.com": {
 "checked": "2026-11-14",
 "email": "info@orioncapman.com",
@@ -193027,6 +194836,32 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://ororemit.ca"
+},
+"site:ororemit.com": {
+"checked": "2026-12-03",
+"email": "info@ororemit.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/ororemit",
+"note": "",
+"pages": 1,
+"phone": "+16475588470",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ororemit.com"
+},
+"site:orplus.ca": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://orplus.ca"
 },
 "site:ortix.com": {
 "checked": "2026-11-12",
@@ -193680,6 +195515,19 @@
 "v": 2,
 "website": "HTTPS://OZCAMBIO.COM.BR"
 },
+"site:p-cord.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://p-cord.com"
+},
 "site:p3wealth.co": {
 "checked": "2026-11-14",
 "email": "investorrelations@p3wealth.co",
@@ -193703,6 +195551,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://WWW.P4F.COM"
+},
+"site:paacapital.com": {
+"checked": "2026-12-03",
+"email": "info@paacapital.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/paacapital",
+"note": "",
+"pages": 3,
+"phone": "+1 305 850 6564",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://paacapital.com"
 },
 "site:paccarfinancial.com.br": {
 "checked": "2026-11-11",
@@ -194254,6 +196115,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.pandle.com"
+},
+"site:pangea-builders.com": {
+"checked": "2026-12-03",
+"email": "lorenzo.a@pangea-builders.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.pangea-builders.com"
 },
 "site:pangea.builders": {
 "checked": "2026-11-12",
@@ -195817,6 +197691,19 @@
 "v": 2,
 "website": "https://www.payhound.com"
 },
+"site:payhr.ca": {
+"checked": "2026-12-03",
+"email": "support@payhr.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "+12892210402",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://payhr.ca"
+},
 "site:payine.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -196045,6 +197932,19 @@
 "v": 2,
 "website": "https://paymentevolution.com"
 },
+"site:paymentloaded.digital": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.paymentloaded.digital"
+},
 "site:payments.apriva.com": {
 "checked": "2026-11-11",
 "email": "pos@apriva.com",
@@ -196224,6 +198124,19 @@
 "v": 2,
 "website": "https://paymora.net"
 },
+"site:paymrx.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://paymrx.com"
+},
 "site:paynetworx.co.uk": {
 "checked": "2026-11-11",
 "email": "hello@paynetworx.co.uk",
@@ -196377,6 +198290,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://payonet.ca"
+},
+"site:payonus.com": {
+"checked": "2026-12-03",
+"email": "support@payonus.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/payonus",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.payonus.com"
 },
 "site:payop.com": {
 "checked": "2026-11-12",
@@ -197256,6 +199182,19 @@
 "v": 2,
 "website": "https://www.payzio.com"
 },
+"site:pbbexchange.com": {
+"checked": "2026-12-03",
+"email": "info@pbbexchange.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "+16042834817",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.pbbexchange.com"
+},
 "site:pbz.hr": {
 "checked": "2026-11-12",
 "email": "pbz365@pbz.hr",
@@ -197368,6 +199307,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.peerfx.online"
+},
+"site:peexit.com": {
+"checked": "2026-12-03",
+"email": "contact@peexit.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "+237650100300",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.peexit.com"
 },
 "site:pegasuscap.co.uk": {
 "checked": "2026-11-14",
@@ -200162,6 +202114,30 @@
 "v": 2,
 "website": "https://primal.net"
 },
+"site:primedelta.io": {
+"checked": "2026-12-03",
+"email": "info@primedelta.io",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/primedelta",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://primedelta.io"
+},
+"site:primedeltacorp.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://primedeltacorp.com"
+},
 "site:primefinancials.com": {
 "checked": "2026-11-12",
 "email": "developer@wztechno.com",
@@ -201419,6 +203395,19 @@
 "v": 2,
 "website": "http://pylonpay.ca"
 },
+"site:pymienta.com.ar": {
+"checked": "2026-12-03",
+"email": "admin@cajacrypto.com.ar",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://pymienta.com.ar"
+},
 "site:pype.africa": {
 "checked": "2026-11-11",
 "email": "bd@pype.africa",
@@ -201457,6 +203446,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://qapupay.com"
+},
+"site:qash.global": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://qash.global"
 },
 "site:qatalyst.com": {
 "checked": "2026-11-14",
@@ -202587,6 +204589,32 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.radicalpay.ca"
+},
+"site:radilink.io": {
+"checked": "2026-12-03",
+"email": "open@radilink.io",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://radilink.io"
+},
+"site:radom.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/radomnetwork",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://radom.com"
 },
 "site:raeburns.co.uk": {
 "checked": "2026-11-11",
@@ -205154,6 +207182,19 @@
 "v": 2,
 "website": "https://regentsgatecapital.com"
 },
+"site:regions.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "18004722265",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.regions.com"
+},
 "site:regisbentley.com": {
 "checked": "2026-11-11",
 "email": "info@regisbentley.com",
@@ -205573,6 +207614,19 @@
 "v": 2,
 "website": "https://remitedge.tech"
 },
+"site:remitg.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://remitg.com"
+},
 "site:remitjunction.co.uk": {
 "checked": "2026-11-11",
 "email": "hello@remitjunction.co.uk",
@@ -205611,6 +207665,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.remitly.com"
+},
+"site:remitora.digital": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.remitora.digital"
 },
 "site:remitpe.com": {
 "checked": "2026-11-12",
@@ -205813,6 +207880,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://rempic.com"
+},
+"site:remyum.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://remyum.com"
 },
 "site:rencap.com": {
 "checked": "2026-11-12",
@@ -206339,6 +208419,19 @@
 "v": 2,
 "website": "https://www.richsmartsy.com"
 },
+"site:ridgepay.com": {
+"checked": "2026-12-03",
+"email": "sales@ridgepay.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/ridgepay",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ridgepay.com"
+},
 "site:rietumu.lv": {
 "checked": "2026-11-13",
 "email": "info@rietumu.lv",
@@ -206352,6 +208445,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.rietumu.lv"
+},
+"site:rigetti.com": {
+"checked": "2026-12-03",
+"email": "support@rigetti.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/rigetti-computing",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.rigetti.com"
 },
 "site:rigohq.com": {
 "checked": "2026-11-12",
@@ -207075,6 +209181,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.rokoscapital.com"
+},
+"site:rolla.xyz": {
+"checked": "2026-12-03",
+"email": "hello@rolla.xyz",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/rollafi",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.rolla.xyz"
 },
 "site:roller-pay.com": {
 "checked": "2026-11-12",
@@ -208140,6 +210259,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://safetyambassador.ca"
+},
+"site:safeway.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.safeway.com"
 },
 "site:saffronbs.co.uk": {
 "checked": "2026-11-11",
@@ -210355,6 +212487,19 @@
 "v": 2,
 "website": "https://sendeenero.com"
 },
+"site:sendfund.app": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.sendfund.app"
+},
 "site:sendlibra.com": {
 "checked": "2026-11-11",
 "email": "info@sendlibra.com",
@@ -211100,6 +213245,19 @@
 "v": 2,
 "website": "https://shanchie.ca"
 },
+"site:shanti.org": {
+"checked": "2026-12-03",
+"email": "info@shanti.org",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "(415) 674-4700",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.shanti.org"
+},
 "site:shardcapital.com": {
 "checked": "2026-11-11",
 "email": "info@shardcapital.com",
@@ -211242,6 +213400,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.shenkmancapital.com"
+},
+"site:shenton.wa.edu.au": {
+"checked": "2026-12-03",
+"email": "shenton.college@education.wa.edu.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "(08) 9366 9100",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.shenton.wa.edu.au"
 },
 "site:shepherdsfriendly.co.uk": {
 "checked": "2026-11-11",
@@ -211970,6 +214141,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.silverpointcapital.com"
+},
+"site:silversportsltd.mu": {
+"checked": "2026-12-03",
+"email": "support@ccresponse.mu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://silversportsltd.mu"
 },
 "site:silverstreetcapital.com": {
 "checked": "2026-11-13",
@@ -213057,6 +215241,19 @@
 "v": 2,
 "website": "http://www.sms-hm.de"
 },
+"site:smspariaz.com": {
+"checked": "2026-12-03",
+"email": "support@smspariaz.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://smspariaz.com"
+},
 "site:smtb.jp": {
 "checked": "2026-11-11",
 "email": "",
@@ -213157,6 +215354,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.snowcapital.group"
+},
+"site:snowyhydro.com.au": {
+"checked": "2026-12-03",
+"email": "info@snowyhydro.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/snowy-hydro-limited",
+"note": "",
+"pages": 2,
+"phone": "+61 3 5173 9300",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.snowyhydro.com.au"
 },
 "site:sob-bank.de": {
 "checked": "2026-11-12",
@@ -213806,6 +216016,19 @@
 "v": 2,
 "website": "https://www.soundpointcap.com"
 },
+"site:soundypay.ca": {
+"checked": "2026-12-03",
+"email": "soundypay@northmail.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "+17788193274",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://soundypay.ca"
+},
 "site:southafrica.accessbankplc.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -214140,6 +216363,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.sparebank1.no/nn/sogn-fjordane/privat.html"
+},
+"site:spark.ngo": {
+"checked": "2026-12-03",
+"email": "leanne@bunchmark.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/spark",
+"note": "",
+"pages": 2,
+"phone": "+31207530311",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://spark.ngo"
 },
 "site:sparkadvisorypartners.com": {
 "checked": "2026-11-12",
@@ -217676,6 +219912,19 @@
 "v": 2,
 "website": "https://splitit.com"
 },
+"site:sponsorlink.ca": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://sponsorlink.ca"
+},
 "site:sportbet.it": {
 "checked": "2026-11-14",
 "email": "",
@@ -218243,6 +220492,19 @@
 "v": 2,
 "website": "https://www.stableam.com"
 },
+"site:stablecorp.ca": {
+"checked": "2026-12-03",
+"email": "info@stablecorp.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/stablecorp",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.stablecorp.ca"
+},
 "site:stablelabs.co": {
 "checked": "2026-11-12",
 "email": "",
@@ -218268,6 +220530,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://stablemint.io"
+},
+"site:stables.money": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/stables-money",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.stables.money"
 },
 "site:stables.vip": {
 "checked": "2026-11-12",
@@ -218295,6 +220570,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.stablr.com"
+},
+"site:stabo.io": {
+"checked": "2026-12-03",
+"email": "info@stabo.io",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/stabo",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.stabo.io"
 },
 "site:stabyl.com": {
 "checked": "2026-11-12",
@@ -219280,6 +221568,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://STOP4CASH.CA"
+},
+"site:stopandshop.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://stopandshop.com"
 },
 "site:storspay.com": {
 "checked": "2026-11-12",
@@ -221216,6 +223515,19 @@
 "v": 2,
 "website": "http://www.tamworth.coop"
 },
+"site:tanda.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/tandahq",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://tanda.com/ca"
+},
 "site:tandem.co.uk": {
 "checked": "2026-11-12",
 "email": "hello@tandem.co.uk",
@@ -221634,6 +223946,19 @@
 "v": 2,
 "website": "https://www.tbpay66.com"
 },
+"site:tbxpay.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "+10000000000",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.tbxpay.com"
+},
 "site:tc.scotiabank.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -221851,6 +224176,17 @@
 "v": 2,
 "website": "https://www.teambank.de"
 },
+"site:teamorca.org": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 404",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.teamorca.org/orca/index.cfm"
+},
 "site:teb.com.tr": {
 "checked": "2026-11-12",
 "email": "",
@@ -221903,6 +224239,19 @@
 "v": 2,
 "website": "https://www.technicost.com"
 },
+"site:techstars.com": {
+"checked": "2026-12-03",
+"email": "privacy@techstars.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/techstars",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://techstars.com"
+},
 "site:techventures.bank": {
 "checked": "2026-11-12",
 "email": "contact@techventures.bank",
@@ -221915,6 +224264,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.techventures.bank"
+},
+"site:teddoh.com": {
+"checked": "2026-12-03",
+"email": "hello@teddoh.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "+14382561758",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.teddoh.com"
 },
 "site:teeparamexchange.ca": {
 "checked": "2026-11-12",
@@ -222700,6 +225062,19 @@
 "v": 2,
 "website": "https://www.tggbroker.com"
 },
+"site:tgwintrinsic.com": {
+"checked": "2026-12-03",
+"email": "contact@tgwintrinsic.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.tgwintrinsic.com"
+},
 "site:thameshospice.org.uk": {
 "checked": "2026-11-11",
 "email": "supportercare@thameshospice.org.uk",
@@ -222749,6 +225124,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://thaurus.com"
+},
+"site:the-best-payment.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "robots.txt",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://the-best-payment.com"
 },
 "site:the-exeter.com": {
 "checked": "2026-11-12",
@@ -222813,6 +225199,19 @@
 "v": 2,
 "website": "https://theairambulanceservice.org.uk"
 },
+"site:theamanati.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://theamanati.com"
+},
 "site:thebalanceapp.com": {
 "checked": "2026-11-11",
 "email": "support@balanceapp.com",
@@ -222849,6 +225248,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.thebraintumourcharity.org/home"
+},
+"site:thecashboxpawn.ca": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://thecashboxpawn.ca"
 },
 "site:thecashsource.ca": {
 "checked": "2026-11-12",
@@ -223570,6 +225980,19 @@
 "v": 2,
 "website": "https://www.thornbridge.com"
 },
+"site:thoughtmachine.net": {
+"checked": "2026-12-03",
+"email": "press@thoughtmachine.net",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/thought-machine",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.thoughtmachine.net"
+},
 "site:thrivestate.ca": {
 "checked": "2026-11-12",
 "email": "",
@@ -223660,6 +226083,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.tide.co"
+},
+"site:tides.org": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/tides",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.tides.org"
 },
 "site:tidewayinvestment.co.uk": {
 "checked": "2026-11-13",
@@ -224590,6 +227026,19 @@
 "phone_from": "firm website",
 "website": "https://www.totalkredit.dk"
 },
+"site:totelepep.mu": {
+"checked": "2026-12-03",
+"email": "info@totelepep.mu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://totelepep.mu"
+},
 "site:tothemoon.com": {
 "checked": "2026-11-12",
 "email": "support@tothemoon.com",
@@ -224889,6 +227338,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://tradershub.sc"
+},
+"site:tradershubseychelles.com": {
+"checked": "2026-12-03",
+"email": "ops@tradershubseychelles.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/tradershub-ae",
+"note": "",
+"pages": 3,
+"phone": "+2484374952",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.tradershubseychelles.com"
 },
 "site:tradersplace.de": {
 "checked": "2026-11-12",
@@ -225622,6 +228084,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://transfertchapchap.com"
+},
+"site:transfi.ca": {
+"checked": "2026-12-03",
+"email": "contact@transfi.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/trans-fi",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.transfi.ca"
 },
 "site:translinkpay.ca": {
 "checked": "2026-11-12",
@@ -226483,6 +228958,19 @@
 "v": 2,
 "website": "https://WWW.TRUESAVER.NET"
 },
+"site:truist.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/truistfinancialcorporation",
+"note": "",
+"pages": 4,
+"phone": "8004230948",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.truist.com"
+},
 "site:trulyfinancial.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -226659,6 +229147,19 @@
 "v": 2,
 "website": "https://www.truzy.app"
 },
+"site:tryclea.com": {
+"checked": "2026-12-03",
+"email": "support@tryclea.com",
+"email_from": "firm website",
+"employees": 15,
+"linkedin": "https://www.linkedin.com/company/tryclea",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.tryclea.com"
+},
 "site:tryduplo.com": {
 "checked": "2026-11-12",
 "email": "marketing@tryduplo.com",
@@ -226697,6 +229198,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.trykeep.com"
+},
+"site:trykeychain.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://trykeychain.com"
 },
 "site:trymisi.com": {
 "checked": "2026-11-11",
@@ -226910,6 +229422,20 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.tu.bk.mufg.jp/index-tr.html"
+},
+"site:tubemogul.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://advertising.adobe.com/auth/login",
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://tubemogul.com"
 },
 "site:tudorfunds.com": {
 "checked": "2026-11-13",
@@ -228303,6 +230829,19 @@
 "v": 2,
 "website": "https://www.uniteller.com"
 },
+"site:unitingfinancial.com.au": {
+"checked": "2026-12-03",
+"email": "emailcontactus@unitingfinancial.com.auwe",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/uniting-financial-services-australia",
+"note": "",
+"pages": 1,
+"phone": "+61282674300",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.unitingfinancial.com.au"
+},
 "site:unity.bank.in": {
 "checked": "2026-11-11",
 "email": "care@unitybank.co.in",
@@ -228575,6 +231114,19 @@
 "v": 2,
 "website": "https://up.bet.br"
 },
+"site:upayservices.digital": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.upayservices.digital"
+},
 "site:updraft.co.uk": {
 "checked": "2026-11-11",
 "email": "support@updraft.com",
@@ -228640,6 +231192,19 @@
 "v": 2,
 "website": "https://www.uplift.com"
 },
+"site:uppaylinks.com": {
+"checked": "2026-12-03",
+"email": "service@uppaylinks.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "+852 6978 9022",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://uppaylinks.com"
+},
 "site:upperbee.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -228652,6 +231217,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "HTTPS://UPPERBEE.COM"
+},
+"site:upside.re": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.upside.re"
 },
 "site:uptex.com": {
 "checked": "2026-11-11",
@@ -228770,6 +231348,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://usa.visa.com/legal/visa-global-services-licenses.html"
+},
+"site:usbank.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "8448724724",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.usbank.com/about-us-bank.html"
 },
 "site:usbank.eu": {
 "checked": "2026-11-12",
@@ -228963,6 +231554,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.usemax.ai"
+},
+"site:useonebridge.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"note": "robots.txt",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.useonebridge.com"
 },
 "site:user-portal.fortifyportal.ca": {
 "checked": "2026-11-12",
@@ -229441,6 +232043,19 @@
 "v": 2,
 "website": "https://www.valpay.com"
 },
+"site:valpo.edu": {
+"checked": "2026-12-03",
+"email": "preguntas@valpo.edu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/school/valparaiso-university",
+"note": "",
+"pages": 2,
+"phone": "219.464.5011",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.valpo.edu"
+},
 "site:valu-trac.com": {
 "checked": "2026-11-12",
 "email": "info@valu-trac.com",
@@ -229466,6 +232081,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.valuanalysis.com"
+},
+"site:valueplus.mu": {
+"checked": "2026-12-03",
+"email": "info@valueplus.mu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://valueplus.mu"
 },
 "site:valuerex.ca": {
 "checked": "2026-11-12",
@@ -229505,6 +232133,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.valutrades.com"
+},
+"site:valvesoftware.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.valvesoftware.com"
 },
 "site:vamllp.com": {
 "checked": "2026-11-14",
@@ -231214,6 +233855,19 @@
 "v": 2,
 "website": "https://VELTAPAY.CA"
 },
+"site:veltropay.ca": {
+"checked": "2026-12-03",
+"email": "hello@veltropay.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://veltropay.ca"
+},
 "site:vencap.com": {
 "checked": "2026-11-11",
 "email": "info@vencap.com",
@@ -231226,6 +233880,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.vencap.com"
+},
+"site:venga.com": {
+"checked": "2026-12-03",
+"email": "support@venga.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/vengaapplication",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.venga.com"
 },
 "site:venmarltd.com": {
 "checked": "2026-11-11",
@@ -232147,6 +234814,19 @@
 "v": 2,
 "website": "https://VIRCHANGE.COM"
 },
+"site:virepay.ca": {
+"checked": "2026-12-03",
+"email": "info@virepay.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://virepay.ca"
+},
 "site:virginmoneyukplc.com": {
 "checked": "2026-11-07",
 "email": "nationwide.treasury@nationwide.co.uk",
@@ -232232,6 +234912,20 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.virtuecap.com"
+},
+"site:virtus.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://corporate.virtus.com",
+"linkedin": "https://www.linkedin.com/company/virtus-investment-partners",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.virtus.com"
 },
 "site:visa.co.uk": {
 "checked": "2026-11-11",
@@ -233582,6 +236276,32 @@
 "v": 2,
 "website": "https://www.volksbank-pfullendorf.de"
 },
+"site:volksbank-plochingen.de": {
+"checked": "2026-12-03",
+"email": "email@volksbank-plochingen.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/volksbank-plochingen",
+"note": "",
+"pages": 2,
+"phone": "07153 706",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.volksbank-plochingen.de"
+},
+"site:volksbank-raiffeisenbank-regensburg-schwandorf.de": {
+"checked": "2026-12-03",
+"email": "info@vr-rs.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/volksbank-raiffeisenbank-regensburg-schwandorf-eg",
+"note": "",
+"pages": 2,
+"phone": "+4994158470",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.volksbank-raiffeisenbank-regensburg-schwandorf.de"
+},
 "site:volksbank-raiffeisenbank-rhoen-grabfeld.de": {
 "checked": "2026-11-12",
 "email": "info@vr-bank-mr.de",
@@ -234136,6 +236856,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.voxmedia.com"
+},
+"site:voya.com": {
+"checked": "2026-12-03",
+"email": "zach.stokes@voya.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/voya",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.voya.com"
 },
 "site:vr-amberg.de": {
 "checked": "2026-11-12",
@@ -235302,6 +238035,19 @@
 "v": 2,
 "website": "https://www.vtac.ca"
 },
+"site:vtmarkets.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/vt-markets",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.vtmarkets.com"
+},
 "site:vtrust.money": {
 "checked": "2026-11-12",
 "email": "hello@trust.example",
@@ -235647,6 +238393,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.walleytrade.com"
+},
+"site:walmart.com": {
+"checked": "2026-12-03",
+"email": "marie.wu@walmart.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.walmart.com"
 },
 "site:walterscott.com": {
 "checked": "2026-11-11",
@@ -238065,6 +240824,20 @@
 "v": 2,
 "website": "https://WWW2.LOSANGO.COM.BR"
 },
+"site:www3.mtb.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://www.mtb.com",
+"linkedin": "https://www.linkedin.com/company/m",
+"note": "",
+"pages": 4,
+"phone": "18007242440",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www3.mtb.com"
+},
 "site:www:": {
 "checked": "2026-11-11",
 "email": "",
@@ -238537,6 +241310,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://xmgremit.com"
+},
+"site:xmmprocessing.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://xmmprocessing.com"
 },
 "site:xmtrading.com": {
 "checked": "2026-11-11",
@@ -239294,6 +242080,19 @@
 "v": 2,
 "website": "https://www.yorkfx.com"
 },
+"site:yougo.money": {
+"checked": "2026-12-03",
+"email": "info@yougo.money",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/yougo",
+"note": "",
+"pages": 2,
+"phone": "+381611633554",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://yougo.money"
+},
 "site:youhodler.ar": {
 "checked": "2026-11-14",
 "email": "support@youhodler.com",
@@ -239319,6 +242118,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.youhodler.eu"
+},
+"site:youi.com.au": {
+"checked": "2026-12-03",
+"email": "info@youi.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/youi-insurance",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.youi.com.au"
 },
 "site:youlend.com": {
 "checked": "2026-11-11",
@@ -239575,6 +242387,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "HTTPS://ZASHX.COM"
+},
+"site:zaxapay.com": {
+"checked": "2026-12-03",
+"email": "admin@zaxapay.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://zaxapay.com"
 },
 "site:zaydel.com": {
 "checked": "2026-11-12",
@@ -240160,6 +242985,19 @@
 "v": 2,
 "website": "http://www.ziraatkatilim.com.tr"
 },
+"site:zitaplus.com": {
+"checked": "2026-12-03",
+"email": "support@zitaplus.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/zitaplus",
+"note": "",
+"pages": 2,
+"phone": "+97143374006",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://zitaplus.com"
+},
 "site:zkb.ch.": {
 "checked": "2026-11-12",
 "email": "",
@@ -240273,6 +243111,19 @@
 "v": 2,
 "website": "https://zooberpay.com"
 },
+"site:zooe.com": {
+"checked": "2026-12-03",
+"email": "service@zooe.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/zooeglobal",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://zooe.com"
+},
 "site:zoompay.co.ke": {
 "checked": "2026-11-12",
 "email": "",
@@ -240374,6 +243225,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://zothpayments.com."
+},
+"site:zovel.com": {
+"checked": "2026-12-03",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.zovel.com"
 },
 "site:zpayd.com": {
 "checked": "2026-11-12",
@@ -246855,6 +249719,10 @@
 "wd:lei:529900O4UD74PVZ3UN92": {
 "checked": "2026-11-11",
 "q": "Q15133376"
+},
+"wd:lei:529900O4UGETQ9Q3AA63": {
+"checked": "2026-12-03",
+"q": ""
 },
 "wd:lei:529900O69726X9LT9896": {
 "checked": "2026-11-11",
@@ -255610,10 +258478,49 @@
 "nat_ad:crditandorrsa": "Q132795665",
 "nat_ar:30659863789": "Q122274886",
 "nat_ar:30703088534": "Q950419",
+"nat_au:afsl:228975": "Q111914575",
+"nat_au:afsl:229823": "Q22031704",
+"nat_au:afsl:229988": "Q19874629",
+"nat_au:afsl:230686": "Q1430985",
+"nat_au:afsl:233714": "Q2031726",
+"nat_au:afsl:234517": "Q295261",
+"nat_au:afsl:234945": "Q285328",
+"nat_au:afsl:235415": "Q136717617",
+"nat_au:afsl:237502": "Q1200904",
+"nat_au:afsl:237879": "Q4887077",
+"nat_au:afsl:238262": "Q113466794",
+"nat_au:afsl:239782": "Q7548740",
+"nat_au:afsl:239927": "Q20311412",
+"nat_au:afsl:243480": "Q18357355",
+"nat_au:afsl:244616": "Q4856173",
+"nat_au:afsl:246250": "Q4822520",
+"nat_au:afsl:284426": "Q5376876",
+"nat_au:afsl:292186": "Q136717334",
+"nat_au:afsl:299054": "Q109627053",
+"nat_au:afsl:316511": "Q113380166",
+"nat_au:afsl:318062": "Q1200904",
+"nat_au:afsl:318232": "Q137162596",
+"nat_au:afsl:329339": "Q136717498",
+"nat_au:afsl:342895": "Q7494326",
+"nat_au:afsl:344121": "Q141260006",
+"nat_au:afsl:502165": "Q141201822",
+"nat_au:afsl:520239": "Q139717831",
+"nat_au:afsl:520281": "Q138774935",
+"nat_au:afsl:700103": "Q135284926",
 "nat_au:ampbankltd": "Q295261",
 "nat_au:bankofqueenslandlimited": "Q4856173",
 "nat_au:bendigoandadelaidebanklimited": "Q4887077",
 "nat_au:commonwealthbankofaustralia": "Q285328",
+"nat_au:credit:229823": "Q22031704",
+"nat_au:credit:230686": "Q1430985",
+"nat_au:credit:233714": "Q2031726",
+"nat_au:credit:234517": "Q295261",
+"nat_au:credit:234945": "Q285328",
+"nat_au:credit:237502": "Q1200904",
+"nat_au:credit:237879": "Q4887077",
+"nat_au:credit:244616": "Q4856173",
+"nat_au:credit:484030": "Q141867395",
+"nat_au:credit:570391": "Q141959223",
 "nat_au:macquariebanklimited": "Q1200904",
 "nat_au:nationalaustraliabanklimited": "Q1430985",
 "nat_au:westpacbankingcorporation": "Q2031726",
