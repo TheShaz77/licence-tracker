@@ -41,7 +41,6 @@ sources:
   au_remittance: # Australia: AUSTRAC Remittance Sector Register
     enabled: true
     min_hours: 168
-    max_pages: 10
   fca:            # UK: EMIs, small EMIs, APIs, SPIs, cryptoasset firms, e-money agents (FCA API)
     timeout_minutes: 80           # safety net only (0 used to mean no limit, and the run hit the job's 3 hours); the FCA step keeps its own time budget below
     enabled: true
@@ -455,8 +454,9 @@ national:
       licence_type: Payment system operator (BNM approved)
   AU:
     regulator: APRA / ASIC
-    # Official APRA and ASIC register downloads. Data.gov.au pages are used instead of dated file
-    # links, so the latest weekly ASIC file is found automatically.
+    # Official APRA and ASIC registers.  ASIC's catalogue presentation and
+    # download paths disallow crawling, but its permitted DataStore API exposes
+    # the same weekly register snapshots and avoids dated file URLs.
     files:
     - label: APRA authorised deposit-taking institutions and purchased payment facilities
       regulator: APRA
@@ -474,28 +474,34 @@ national:
       register_url: https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions
     - label: ASIC Australian financial services licensees
       regulator: ASIC
-      page: https://data.gov.au/data/dataset/ab7eddce-84df-4098-bc8f-500d0d9776d1
-      link_pattern: 'afs_lic_[^"'' ]+\.csv'
+      ckan_package: ab7eddce-84df-4098-bc8f-500d0d9776d1
+      ckan_format: CSV
+      ckan_resource_name: Current
       name_column: AFS_LIC_NAME
       id_column: AFS_LIC_NUM
+      id_namespace: "afsl:"
       date_column: AFS_LIC_START_DT
       address_column: AFS_LIC_ADD_LOCAL
       city_column: AFS_LIC_ADD_LOCAL
-      # ASIC's licence conditions identify firms authorised to issue a
-      # non-cash payment facility; all other AFSL holders remain included.
+      # Match the issuance section of the numbered or prose conditions.
+      # Advice and dealing on behalf of another person are distinct permissions.
       type_column: AFS_LIC_CONDITION
+      type_in_status: false
       type_patterns:
-        non.cash payment: Non-cash payment facility issuer (AFSL, ASIC)
+        '(?s)\b2\.1\s+issu(?:e|ing)\b.*?\b2\.1\.\d+\s+non[- ]cash payment|\b(?:issuing|issue)\s*,\s*applying for\b(?:(?!applying for, acquiring, varying or disposing of a financial product on behalf of|"(?:\([a-z]+\)|\d+\.)\s*(?:provide|make a market|operate|deal in|apply for)).)*?non[- ]cash payment': Non-cash payment facility issuer (AFSL, ASIC)
       default_type: Australian financial services licence (ASIC)
       register_url: https://www.asic.gov.au/online-services/search-asic-s-registers/professional-registers/
     - label: ASIC Australian credit licensees
       regulator: ASIC
-      page: https://data.gov.au/data/dataset/fa0b0d71-b8b8-4af8-bc59-0b000ce0d5e4
-      link_pattern: 'credit_lic_[^"'' ]+\.csv'
+      ckan_package: fa0b0d71-b8b8-4af8-bc59-0b000ce0d5e4
+      ckan_format: CSV
+      ckan_resource_name: Current
       name_column: CRED_LIC_NAME
       id_column: CRED_LIC_NUM
+      id_namespace: "credit:"
       date_column: CRED_LIC_START_DT
       status_column: CRED_LIC_STATUS
+      inactive_pattern: '^SUSP$'
       address_column: CRED_LIC_LOCALITY
       city_column: CRED_LIC_LOCALITY
       licence_type: Australian credit licence (ASIC)
