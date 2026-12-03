@@ -1,7 +1,11 @@
 {
-  "finished": "2026-12-03 12:32",
-  "sources_status": "igm_acceptance_affiliates: baseline 0",
+  "finished": "2026-12-03 12:48",
+  "sources_status": "nat_au: baseline 10988; au_vasp: DEGRADED (Australia AUSTRAC virtual asset service providers: legalName/-1/p0: HTTPSConnectionPool(host='online.apps.austrac.gov.au', port=443): Max retries exceeded with url: /vaspr/remitters/?searchTerm=___&page=0&orderBy=legalName&pageSize=20&direction=-1&vasprSearch=true (Caused by ResponseError('too many 500 error responses')); address/-1/p0: 429 Client ); au_remittance: FAILED",
   "changes": 0,
-  "problems": [],
-  "warnings": []
+  "problems": [
+    "Australia AUSTRAC registered remittance network providers: 429 Client Error: Too Many Requests for url: https://online.apps.austrac.gov.au/rsr/remitters/rrnp?page=0&orderBy=legalName&pageSize=70&direction=1"
+  ],
+  "warnings": [
+    "Australia AUSTRAC virtual asset service providers: partial coverage; last known records retained where available (Australia AUSTRAC virtual asset service providers: legalName/-1/p0: HTTPSConnectionPool(host='online.apps.austrac.gov.au', port=443): Max retries exceeded with url: /vaspr/remitters/?searchTerm=___&page=0&orderBy=legalName&pageSize=20&direction=-1&vasprSearch=true (Caused by ResponseError('too many 500 error responses')); address/-1/p0: 429 Client Error: Too Many Requests for url: https://online.apps.austrac.gov.au/vaspr/remitters/?searchTerm=___&page=0&orderBy=address&pageSize=20&direction=-1&vasprSearch=true; acn/1/p0: 429 Client Error: Too Many Requests for url: https://online.apps.austrac.gov.au/vaspr/remitters/?searchTerm=___&page=0&orderBy=acn&pageSize=20&direction=1&vasprSearch=true)"
+  ]
 }
