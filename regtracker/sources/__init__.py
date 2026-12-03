@@ -1,4 +1,5 @@
 from .boc import BoCSource
+from .acceptance_affiliates import AcceptanceAffiliatesSource
 from .austrac_vasp import AUSTRACRemittanceSource, AUSTRACVASPSource
 from .brazil import BrazilSource
 from .eba import EBASource
@@ -16,4 +17,4 @@ from .pra import PRASource
 
 ALL_SOURCES = {s.name: s for s in (FCASource(), FCACFDSource(), PRASource(), EBASource(), ECBSource(), FINMASource(),
                                      FINTRACSource(), BoCSource(), FinCENSource(), OpenSanctionsMSBSource(), MiCASource(), CHSROSource(), CHSROListsSource(), ZABanksWikiSource(),
-                                     AUSTRACVASPSource(), AUSTRACRemittanceSource(), *ZA_SOURCES, BrazilSource())}
+                                     AUSTRACVASPSource(), AUSTRACRemittanceSource(), AcceptanceAffiliatesSource(), *ZA_SOURCES, BrazilSource())}
