@@ -39,8 +39,9 @@ def sort_records(records: list) -> list:
 
 def record_row(r: dict) -> list:
     r = dict(r)
-    r["status"] = "Active" if r.get("active") else "Inactive"
     extra = r.get("extra") or {}
+    r["status"] = ("Listed" if extra.get("igaming_evidence_only")
+                   else "Active" if r.get("active") else "Inactive")
     for k in ("phone", "email", "ch_sro", "pix_status"):  # some sources keep these in extra
         if not r.get(k) and extra.get(k):
             r[k] = extra[k]
@@ -73,7 +74,8 @@ def igaming_row(r: dict) -> list:
     r["business_type"] = (override if override in {"Operator", "Service Provider", "Affiliate"}
                           else guess_igaming_type(r.get("name", ""), r.get("licence_type", ""), r.get("website", "")))
     r["acceptance_status"] = extra.get("acceptance_status", "")
-    r["status"] = "Active" if r.get("active") else "Inactive"
+    r["status"] = ("Listed" if extra.get("igaming_evidence_only")
+                   else "Active" if r.get("active") else "Inactive")
     for k in ("phone", "email", "address"):
         if not r.get(k) and extra.get(k):
             r[k] = extra[k]
@@ -82,6 +84,16 @@ def igaming_row(r: dict) -> list:
     from .countries import COUNTRY_NAMES
     r["country"] = COUNTRY_NAMES.get((r.get("jurisdiction") or "").upper(), r.get("jurisdiction") or "")
     return [str(r.get(k, "") or "") for k, _ in IGAMING_COLUMNS]
+
+
+def affiliate_row(record: dict) -> list:
+    from .countries import COUNTRY_NAMES
+    from .model import AFFILIATE_COLUMNS
+    extra = record.get("extra") or {}
+    code = record.get("jurisdiction") or ""
+    r = {**extra, **record, "country": COUNTRY_NAMES.get(code, code)}
+    r["role_evidence"] = r.get("role_evidence") or extra.get("affiliate_evidence", "")
+    return [str(r.get(k, "") or "") for k, _ in AFFILIATE_COLUMNS]
 
 
 def is_cfd(r: dict) -> bool:

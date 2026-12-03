@@ -17,8 +17,8 @@ import os
 from collections import Counter, defaultdict
 
 from .diff import CHANGE_COLUMNS
-from .model import CFD_COLUMNS, IGAMING_COLUMNS, SHEET_COLUMNS
-from .store import cfd_row, igaming_row, record_row, sort_records
+from .model import AFFILIATE_COLUMNS, CFD_COLUMNS, IGAMING_COLUMNS, SHEET_COLUMNS
+from .store import affiliate_row, cfd_row, igaming_row, record_row, sort_records
 
 ROWS_PER_REQUEST = 4000   # keeps each request well under Google's size limit
 
@@ -32,7 +32,7 @@ def enabled() -> bool:
     return bool(os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON") and os.environ.get("SHEET_ID"))
 
 
-VERTICAL_NAMES = ("CFD", "iGaming")
+VERTICAL_NAMES = ("CFD", "iGaming", "Affiliates")
 CFD_ALL_TAB = "CFD (all countries)"
 
 
@@ -79,11 +79,15 @@ def country_tab(code: str) -> str:
 
 def summary_values(records: list, change_rows: list, run_info: dict) -> list:
     counts = defaultdict(Counter)
+    affiliate_count = sum(vertical_of(r) == "Affiliates" for r in records)
     for r in records:
+        if vertical_of(r) == "Affiliates":
+            continue
         counts[(r.get("jurisdiction", ""), r.get("licence_type", ""))]["active" if r.get("active") else "inactive"] += 1
     out = [["Last run (UTC)", run_info.get("finished", "")],
            ["Sources", run_info.get("sources_status", "")],
-           ["Active licences tracked", sum(1 for r in records if r.get("active"))],
+           ["Active licences tracked", sum(1 for r in records if r.get("active") and vertical_of(r) != "Affiliates")],
+           ["Affiliates listed", affiliate_count],
            [],
            ["Jurisdiction", "Licence type", "Active", "Inactive / former"]]
     for (j, t), c in sorted(counts.items()):
@@ -164,8 +168,11 @@ def build_tabs(records: list, change_rows: list, run_info: dict, per_country: bo
     for vertical, recs in verticals.items():
         if not recs:
             continue
-        columns = IGAMING_COLUMNS if vertical == "iGaming" else CFD_COLUMNS
-        row = igaming_row if vertical == "iGaming" else cfd_row
+        columns, row = {
+            "iGaming": (IGAMING_COLUMNS, igaming_row),
+            "CFD": (CFD_COLUMNS, cfd_row),
+            "Affiliates": (AFFILIATE_COLUMNS, affiliate_row),
+        }[vertical]
         vheader = [h for _, h in columns]
         tabs[f"{vertical} (all countries)"] = [vheader] + [row(r) for r in recs]
         by_tab = defaultdict(list)
@@ -398,7 +405,7 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
     for title, sid in existing.items():
         if title in tabs:
             continue
-        if title in ("Sheet1", "Feuille 1", "Hoja 1", "Foglio1", "Tabelle1") or title == "Licences" or re.search(r"\(([A-Z]{2}|CFD|iGaming|FI|Digital Assets)\)$", title) or title.endswith("(all countries)"):
+        if title in ("Sheet1", "Feuille 1", "Hoja 1", "Foglio1", "Tabelle1") or title == "Licences" or re.search(r"\(([A-Z]{2}|CFD|iGaming|FI|Digital Assets|Affiliates)\)$", title) or title.endswith("(all countries)"):
             reqs.append({"deleteSheet": {"sheetId": sid}})
     sh.batch_update({"requests": reqs})
 

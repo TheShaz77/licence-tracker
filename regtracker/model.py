@@ -83,6 +83,16 @@ for _key, _header in CFD_COLUMNS:
     if _key == "business_type":
         IGAMING_COLUMNS.append(("acceptance_status", "Customer acceptance status"))
 
+AFFILIATE_COLUMNS = [
+    ("country", "Country / market"), ("jurisdiction_basis", "Jurisdiction basis"),
+    ("name", "Affiliate"), ("brand", "Trading name / channel"),
+    ("flag", "Do not touch / competitor"), ("flag_reason", "Flag reason"),
+    ("website", "Website"), ("compensation", "Compensation model"),
+    ("role_evidence", "Paid referral evidence"), ("role_evidence_link", "Evidence link"),
+    ("acceptance_status", "Customer acceptance status"),
+    ("licence_type", "Known licensing / registration"), ("register_url", "Register link"),
+]
+
 
 @dataclass
 class Record:

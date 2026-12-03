@@ -112,6 +112,7 @@ def enabled_sources(cfg: dict, only: str | None, allowed_jurisdictions: set | No
     out = [known[n] for n in names]
     if allowed_jurisdictions is not None and not only:
         out = [s for s in out if not s.name.startswith(("nat_", "cfd_", "igm_"))
+               or not getattr(s, "country", None)  # curated multi-country entries are filtered individually
                or getattr(s, "country", "") == "EU"
                or getattr(s, "country", "") in allowed_jurisdictions]
     return out
@@ -132,6 +133,8 @@ def assemble(cfg: dict, data_dir: Path, ctx: Context, covered: dict | None = Non
         if name == "eba":  # national register replaces the EU copy where we have one
             snap = [r for r in snap if r.get("jurisdiction") not in covered]
         records.extend(snap)
+    from .sources.acceptance_affiliates import apply_business_roles
+    records = apply_business_roles(records)
     # Wikidata / Wikipedia banks only fill gaps: drop any the country's official lists already have
     if any(r.get("source") == "wiki_banks" for r in records):
         from .sources.national import match_name
@@ -372,6 +375,16 @@ def cmd_run(args, cfg, data_dir) -> int:
         if fp:
             fp_file.parent.mkdir(parents=True, exist_ok=True)
             fp_file.write_text(fp)
+        if getattr(src, "suppress_change_alerts", False):
+            # The curated business list is authoritative for its own rows and publishes no licence events.
+            _, merged = diff({key: prev[key] for key in curr.keys() & prev.keys()}, curr, ctx.now, False)
+            save_snapshot(data_dir, src.name, merged)
+            detail = "; ".join(str(w) for w in source_warnings)
+            status.append(f"{src.name}: DEGRADED ({detail[:350]})" if detail
+                          else f"{src.name}: ok ({len(curr)} evidence entries)")
+            warnings.extend(str(w) for w in source_warnings)
+            log.info("%s: %d evidence entries", src.name, len(curr))
+            continue
         if not prev:
             _, merged = diff({}, curr, ctx.now, src.removal_is_event)
             save_snapshot(data_dir, src.name, merged)
