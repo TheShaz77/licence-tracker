@@ -37,8 +37,52 @@ sources:
     affiliate_files:
     - manual/affiliate_disclosures.csv
     - manual/affiliate_market_disclosures.csv
+    - manual/affiliate_reviewed_disclosures.csv
     directory_discovery: true
     pgcb_discovery: true
+    web_search:
+      queries_per_run: 24
+      leads_per_market: 300
+      markets:
+        AR: es
+        AT: de
+        AU: en
+        BE: nl
+        BR: pt
+        CA: en
+        CH: de
+        CL: es
+        CO: es
+        CW: en
+        CY: el
+        CZ: cs
+        DE: de
+        DK: da
+        EE: en
+        ES: es
+        FI: fi
+        FR: fr
+        GB: en
+        GG: en
+        GI: en
+        GR: el
+        IE: en
+        IM: en
+        IT: it
+        JE: en
+        MT: en
+        MX: es
+        NL: nl
+        "NO": "no"
+        NZ: en
+        PE: es
+        PH: en
+        PL: pl
+        PT: pt
+        RO: ro
+        SE: sv
+        US: en
+        ZA: en
   au_remittance: # Australia: AUSTRAC Remittance Sector Register
     enabled: true
     min_hours: 168
