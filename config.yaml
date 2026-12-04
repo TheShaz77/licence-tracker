@@ -31,6 +31,67 @@ allow_new_jurisdictions: false
 run_discovery_probes: false
 
 sources:
+  cfd_us:
+    enabled: true
+    min_hours: 48
+  cfd_ae_cma:
+    enabled: true
+    min_hours: 48
+  cfd_ae_dfsa:
+    enabled: true
+    min_hours: 48
+    profiles:
+    - reference: F001780
+      url: https://www.dfsa.ae/public-register/firms/ig-limited
+      website: https://www.ig.com/ae/
+      brand: IG
+      activity: Dealing in Investments as Principal
+      product: https://www.ig.com/ae/customer-agreement
+    - reference: F006316
+      url: https://www.dfsa.ae/public-register/firms/xtb-mena-limited
+      website: https://www.xtb.com/ae/
+      brand: XTB
+      activity: Dealing in Investments as Principal
+      product: https://www.xtb.com/ae/basic-information-about-the-company.pdf
+    - reference: F002740
+      url: https://www.dfsa.ae/public-register/firms/cmc-markets-middle-east-limited
+      website: https://www.cmcmarkets.com/en-mea/
+      brand: CMC Markets
+      activity: Dealing in Investments as Principal
+      product: https://www.cmcmarkets.com/en-mea/legal-documents
+    - reference: F004356
+      url: https://www.dfsa.ae/public-register/firms/pepperstone-financial-services-difc-limited
+      website: https://pepperstone.com/en-ae/
+      brand: Pepperstone
+      activity: Arranging Deals in Investments
+      product: https://pepperstone.com/en-ae/about-us/policies/legal
+    - reference: F004173
+      url: https://www.dfsa.ae/public-register/firms/tf-global-markets-uk-limited-difc-branch
+      website: https://www.thinkmarkets.com/ae/
+      brand: ThinkMarkets DIFC
+      activity: Arranging Deals in Investments
+      product: https://www.thinkmarkets.com/ae/support/who-we-are/
+  cfd_ae_fsra:
+    enabled: true
+    min_hours: 48
+    profiles:
+    - reference: "220073"
+      name: eToro (ME) Ltd
+      url: https://www.adgm.com/public-registers/fsra/firms/financial-firms/etoro-me-ltd-220073
+      brand: eToro
+    - reference: "190005"
+      name: Key Way Markets Ltd
+      url: https://www.adgm.com/public-registers/fsra/firms/financial-firms/key-way-markets-ltd-190005
+    - reference: "200034"
+      name: Lunaro Markets Limited
+      url: https://www.adgm.com/public-registers/fsra/firms/financial-firms/lunaro-markets-limited-200034
+    - reference: "200015"
+      name: Exinity ME Ltd
+      url: https://www.adgm.com/public-registers/fsra/firms/financial-firms/exinity-me-ltd-200015
+    - reference: "190018"
+      name: Ava Trade Middle East Limited
+      url: https://www.adgm.com/public-registers/fsra/firms/financial-firms/ava-trade-middle-east-limited-190018
+      brand: AvaTrade
   igm_acceptance_affiliates: # Public paid-referral evidence and optional customer-acceptance entries
     enabled: true
     file: manual/igaming_affiliates.csv
