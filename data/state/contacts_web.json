@@ -1910,7 +1910,7 @@
 "ch:02767558": {
 "employees": 0,
 "name": "ST CATHERINE&#39;S HOSPICE PROMOTIONS LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:02772677": {
 "employees": 30,
@@ -7906,6 +7906,11 @@
 "name": "Silcock Leisure (North West) Limited",
 "period": "2026-02-28"
 },
+"ch:05343985": {
+"employees": 0,
+"name": "Uk Structured Finance Limited",
+"period": "2026-03-31"
+},
 "ch:05345416": {
 "employees": 9,
 "name": "JALABAPA LIMITED",
@@ -12597,7 +12602,7 @@
 "ch:06748386": {
 "employees": 1,
 "name": "Young Dixies Limited",
-"period": "2025-04-05"
+"period": "2026-04-05"
 },
 "ch:06792137": {
 "employees": 2,
@@ -14403,6 +14408,11 @@
 "name": "Southern Counties Automatics Limited",
 "period": "2025-08-31"
 },
+"ch:07155076": {
+"employees": 0,
+"name": "BAMBURGH CAPITAL LIMITED",
+"period": "2026-03-31"
+},
 "ch:07157397": {
 "employees": 6,
 "name": "GABTRANS UK LIMITED",
@@ -14869,6 +14879,11 @@
 "employees": 8,
 "name": "BOOKS ISLAMIA LTD",
 "period": "2025-04-30"
+},
+"ch:07236828": {
+"employees": 12,
+"name": "Envestors Limited",
+"period": "2026-03-31"
 },
 "ch:07237032": {
 "employees": 12,
@@ -29577,6 +29592,13 @@
 "name": "BILLS FOOD &amp; WINE LTD",
 "period": "2025-05-31"
 },
+"ch:09578016": {
+"currency": "GBP",
+"employees": 0,
+"name": "Arlington Capital Ltd",
+"period": "2026-03-31",
+"revenue": 11250.0
+},
 "ch:09578776": {
 "employees": 9,
 "name": "Sri Venkateshwara Petroleum Ltd",
@@ -30734,7 +30756,7 @@
 "ch:09738892": {
 "employees": 4,
 "name": "FIBONATIX (UK) LIMITED",
-"period": "2024-12-31"
+"period": "2025-12-31"
 },
 "ch:09740116": {
 "employees": 37,
@@ -41949,9 +41971,9 @@
 "period": "2025-05-31"
 },
 "ch:11315510": {
-"employees": 3,
+"employees": 2,
 "name": "UNIVERSAL EXCHANGE AND TRAVEL LTD",
-"period": "2025-04-30"
+"period": "2026-04-30"
 },
 "ch:11315633": {
 "employees": 10,
@@ -61097,9 +61119,9 @@
 "period": "2025-03-31"
 },
 "ch:13235601": {
-"employees": 0,
+"employees": 2,
 "name": "Sweepstake Technologies Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:13236360": {
 "employees": 29,
@@ -74500,9 +74522,9 @@
 "period": "2025-06-30"
 },
 "ch:14945479": {
-"employees": 0,
+"employees": 13,
 "name": "Champion Gaming Limited",
-"period": "2025-06-30"
+"period": "2026-06-30"
 },
 "ch:14946030": {
 "employees": 6,
@@ -87153,6 +87175,11 @@
 "name": "CENJ Group Ltd",
 "period": "2026-03-31"
 },
+"ch:16538661": {
+"employees": 0,
+"name": "DS RACING LTD",
+"period": "2026-06-30"
+},
 "ch:16584501": {
 "employees": 1,
 "name": "SURPLUSAPP LIMITED",
@@ -87844,9 +87871,9 @@
 "period": "2025-12-31"
 },
 "ch:OC447544": {
-"employees": 1,
+"employees": 2,
 "name": "Shinfalls Commodities LLP",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:OC448742": {
 "employees": 0,
@@ -88089,6 +88116,11 @@
 "employees": 19,
 "name": "TAXIWORLD LIMITED",
 "period": "2025-03-31"
+},
+"ch:SC116109": {
+"employees": 0,
+"name": "ADAM SMITH LIMITED",
+"period": "2026-03-31"
 },
 "ch:SC121748": {
 "employees": 0,
@@ -93395,7 +93427,7 @@
 "period": "2025-03-31",
 "revenue": 3229304.0
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-03.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-04.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -93473,6 +93505,7 @@
 "Accounts_Bulk_Data-2026-12-01.zip",
 "Accounts_Bulk_Data-2026-12-02.zip",
 "Accounts_Bulk_Data-2026-12-03.zip",
+"Accounts_Bulk_Data-2026-12-04.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -93540,7 +93573,9 @@
 "igm_acceptance_affiliates:betupmedialtd:GB": "09003066",
 "igm_acceptance_affiliates:digitaldivisionltd:GB": "09574591",
 "igm_acceptance_affiliates:invendiumltd:GB": "04490764",
+"igm_acceptance_affiliates:littlestarmedialimited:GB": "05957310",
 "igm_acceptance_affiliates:monetacommunications:GB": "05208625",
+"igm_acceptance_affiliates:ubudltd:GB": "07863278",
 "igm_gb:100010": "16040813",
 "igm_gb:100094": "16650332",
 "igm_gb:1001": "03475669",
@@ -256569,6 +256604,7 @@
 "br_bcb:60746948": "Q806181",
 "br_bcb:60872504": "Q1424293",
 "br_bcb:90400888": "Q2882087",
+"cfd_ae_cma:CP-0000791": "Q141519939",
 "cfd_au:318232": "Q137162596",
 "cfd_ch:CHE-107.512.885": "Q113466339",
 "cfd_cy:ae31261": "Q113466714",
