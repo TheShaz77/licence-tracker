@@ -14,7 +14,7 @@ tabs. A target market is not a legal domicile. The tracker stores both the
 country basis and compensation evidence; a public listing leaves internal
 customer acceptance undetermined.
 
-| Search area | Searches and sources | Current coverage |
+| Search area | Searches and sources | Starting coverage |
 | --- | --- | --- |
 | North America | `sportsbook affiliate disclosure commission account registration`; public company filings | United States and Canada have direct evidence. Mexico has [Central Apuestas México](https://centralapuestas.mx/divulgacion-de-afiliados/) as an identified publisher outside the configured tracker country list. |
 | British Isles and Malta | `casino publisher paid referrals affiliate disclosure`; [RAiG members](https://www.raig.org/membership/members/); [iGB shortlist](https://www.igbaffiliate.com/en/articles/people/igb-affiliate-awards-2026-shortlist-revealed/) | United Kingdom, Ireland, Isle of Man and Malta have entries. Gibraltar, Jersey and Guernsey need more independent-publisher or creator checks. |
@@ -30,3 +30,37 @@ and [KVA](https://kva.nl/leden/kva-affiliate-leden/) in
 The directories provide discovery coverage for many markets but don't enumerate
 every affiliate and their listing alone does not prove the compensation model.
 The direct search covers businesses outside both directories.
+
+## Recurring discovery
+
+- The regular tracker refresh reads current KVA certificates and checks each
+  publisher name and certified website. KVA's Code section 1.1 and note 7
+  describe operator payments under tracked referral agreements. These rows
+  identify the Dutch target market and cite the individual certificate. They
+  leave the specific payment model and legal domicile unspecified.
+- The optional Tavily search rotates across the markets in
+  `sources.igm_acceptance_affiliates.web_search.markets`. It searches in the
+  configured language for direct disclosures, comparison and editorial sites,
+  tipsters and creators, and iGaming media and player-acquisition companies.
+  Its creator searches also cover YouTube, Twitch, TikTok and Kick directly
+  through the search index.
+  It gives each market an initial pass before starting the next type of search.
+  Set the repository Actions secret `TAVILY_API_KEY` to enable this part of
+  the search. Each normal refresh requests up to 24 basic searches.
+- **Affiliate search coverage** shows qualified entries, the web review queue
+  size, completed search queries, and markets outside the tracker’s current
+  scope. **Affiliate leads** lists open web leads plus the remaining directory
+  and vendor leads. Query location is a research hint and needs independent
+  support from the business’s public location or a stated target market.
+- For a web lead, inspect the disclosure for who earns the commission, what
+  the referred player does, and which third-party gambling operator receives
+  the player. Record an evidenced market and the primary source URL in
+  [reviewed disclosures](affiliate_reviewed_disclosures.csv). For creators,
+  cite a public account or business page plus its disclosure. Keep internal
+  acceptance decisions separate. Search results alone never create a
+  qualified affiliate row.
+
+The review queue keeps up to 300 web leads per market, prioritising evidence
+signals. It retains the last results during a search outage. The count measures
+discovery coverage across publishers and markets. Undisclosed or private
+referral relationships cannot be enumerated from public evidence.
