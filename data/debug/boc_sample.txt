@@ -10,8 +10,4 @@ applicant: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list
 status / group values (counted per page): {'registered / Registered': 1888, '- / -': 432}
 detail page patterns: {'registered': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/psp-registry-details/?account_id={id}', 'applicant': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id={id}'}
 firms by status: {'registered': 1888, 'applicant': 432}
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=6cabf29a-eabc-f111-aaae-7ced8de0cc12: {"v": 2, "email": "", "website": "https://www.achaglobal.com", "seen": "2026-12-05", "phone": "", "city": "Etobicoke", "address": "", "legal": "Acha Global Hub Inc.", "trade": "Acha Global Hub Inc.", "status": ""}
-  json 200      802 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/6cabf29a-eabc-f111-aaae-7ced8de0cc12
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=53b5d352-c1e1-f111-84ea-000d3a0c9521: {"v": 2, "email": "", "website": "https://asankasend.com", "seen": "2026-12-05", "phone": "", "city": "Toronto", "address": "", "legal": "Asanka Send Payments Canada Incorporated", "trade": "Asanka Send", "status": ""}
-  json 200      802 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/53b5d352-c1e1-f111-84ea-000d3a0c9521
-detail pages: 14 fetched this run, 0 still to do, 2330 done in total
+detail pages: 0 fetched this run, 0 still to do, 2330 done in total
