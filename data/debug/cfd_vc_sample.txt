@@ -1,5 +1,5 @@
 url: https://www.landprime.com/en-GB
-bytes: 226003  starts: b'<!DOCTYP'
+bytes: 225738  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -26,7 +26,7 @@ first lines:
 '    gap: 14px;'
 
 url: https://www.instaforex.com/
-bytes: 365945  starts: b'<!DOCTYP'
+bytes: 361115  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -41,3 +41,20 @@ first lines:
 '        <script src="https://browser.sentry-cdn.com/8.47.0/bundle.tracing.min.js"></script>'
 ''
 '        <script>'
+
+url: https://www.litefinance.org/
+bytes: 151174  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<!--[if lt IE 7 ]>'
+'<html class="ie ie6" lang="en"> <![endif]-->'
+'<!--[if IE 7 ]>'
+'<html class="ie ie7" lang="en"> <![endif]-->'
+'<!--[if IE 8 ]>'
+'<html class="ie ie8" lang="en"> <![endif]-->'
+'<!--[if (gte IE 9)|!(IE)]><!-->'
