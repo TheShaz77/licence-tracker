@@ -3450,99 +3450,4420 @@
   }
  },
  "provider": "Connected: Tavily",
+ "publisher_assessments": {
+  "1win-casino-colombia.com.co": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://1win-casino-colombia.com.co"
+  },
+  "1win-colombia.com.co": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://1win-colombia.com.co"
+  },
+  "1win-sports.cl": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://1win-sports.cl"
+  },
+  "1winapp.cl": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CL": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores de Chile",
+     "url": "https://1winapp.cl/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://1winapp.cl/programa-de-afiliados"
+  },
+  "1xbetaffiliates.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://1xbetaffiliates.net/pt/blog-pt/programas-de-afiliados-de-igaming-no-brasil-principais-programas-e-dicas-para-gerar-trafego"
+  },
+  "1xbetargentina.casino": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://1xbetargentina.casino"
+  },
+  "3s.info": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://3s.info/en/reviews/traffic-gambling-casino-estonia"
+  },
+  "3snet.info": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://3snet.info/en/reviews/how-to-promote-online-betting-gambling-in-belgium"
+  },
+  "aboutvienna.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.aboutvienna.org/casino-spiele-ohne-anmeldung"
+  },
+  "adtraction.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://adtraction.com/ch/advertiser/1846353208"
+  },
+  "aff.studio": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://aff.studio/directory/casino-affiliate-programs/united-kingdom"
+  },
+  "affiliabet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.affiliabet.com/afiliados-para-apuestas-deportivas-colombia"
+  },
+  "affiliate-casino.online-spielhallen.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://affiliate-casino.online-spielhallen.de"
+  },
+  "affiliateguru.net": {
+   "checked": "2026-12-08",
+   "markets": {
+    "BR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Brazilian Bettors",
+     "url": "https://affiliateguru.net/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://affiliateguru.net/article/austria-moves-toward-an-open-online-casino-market-what-affiliates-should-know"
+  },
+  "affiliatemalta.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://affiliatemalta.org/en"
+  },
+  "affiliates-directory.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.affiliates-directory.com/affiliate-news/australia-betting-ad-guidance-affiliate-commissions-2027"
+  },
+  "affiliates.marcaapuestas.es": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://affiliates.marcaapuestas.es/tycs.html"
+  },
+  "affiliates.moolzy.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://affiliates.moolzy.com/igaming-affiliate-program"
+  },
+  "affiliates.playup.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://affiliates.playup.com"
+  },
+  "affiliatestonybet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://affiliatestonybet.com/testimonials/feed"
+  },
+  "affiliation.bet": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://affiliation.bet/sub-affiliazione"
+  },
+  "affnook.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://affnook.com/malta-igaming-license"
+  },
+  "affpapa.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://affpapa.com/high-standards-small-market-the-affiliates-guide-to-estonia"
+  },
+  "affpaying.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.affpaying.com/phcasinoaffiliates"
+  },
+  "afiliacion.jokerbet.es": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://afiliacion.jokerbet.es/afiliacion/registro.php"
+  },
+  "afiliados.sportium.es": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://afiliados.sportium.es/tycs.html"
+  },
+  "afiliapub.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://afiliapub.com/latam/rojabet-afiliados"
+  },
+  "africasportsbetting.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.africasportsbetting.com/countries/comoros"
+  },
+  "albemarle.edu": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.albemarle.edu/news/marco-legal-de-los-casinos-online-en-chile"
+  },
+  "algo-affiliates.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "BE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Belgian players",
+     "url": "https://algo-affiliates.com/exploring-casino-affiliate-programs-in-belgium-a-lucrative-opportunity-in-the-gambling-industry/"
+    }
+   },
+   "pages_read": 9,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://algo-affiliates.com/comprehensive-guide-to-australian-casino-affiliate-programs-legal-insights-top-programs-and-marketing-strategies"
+  },
+  "amanbrand.great-site.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://amanbrand.great-site.net/2026/09/25/comoros-licence-casino-a-fair-dinkum-look-at-signup-verification-and-first-spin"
+  },
+  "anapnew.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.anapnew.gr"
+  },
+  "apersee.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://apersee.com"
+  },
+  "apuestas-chile.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://apuestas-chile.com/divulgacion-afiliados"
+  },
+  "apuestasargentinatop.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "https://apuestasargentinatop.com/quienes-somos/",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://apuestasargentinatop.com/quienes-somos"
+  },
+  "apuestasregistro.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://apuestasregistro.com"
+  },
+  "arabiancasino.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "KM": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players from Comoros",
+     "url": "https://arabiancasino.org/comoros-betting-sites/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://arabiancasino.org/comoros-betting-sites"
+  },
+  "argentinacasino.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores de Argentina",
+     "url": "https://argentinacasino.org/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "https://argentinacasino.org/sobre-nosotros/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://argentinacasino.org/divulgacion-de-afiliados"
+  },
+  "askgamblers.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.askgamblers.com/online-casinos/licences/isle-of-man/2"
+  },
+  "aupavillon.ch": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.aupavillon.ch/de/about.html"
+  },
+  "aussiecasinosguide.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian players",
+     "url": "https://aussiecasinosguide.com/affiliate-disclosure/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://aussiecasinosguide.com/affiliate-disclosure/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://aussiecasinosguide.com/affiliate-disclosure"
+  },
+  "australiangambling.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://australiangambling.net/affiliate-disclosure"
+  },
+  "austriawin24.at": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AT": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Österreichische Spieler",
+     "url": "https://austriawin24.at/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://austriawin24.at/sportwetten/neue"
+  },
+  "baccarat.net": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "British players",
+     "url": "https://www.baccarat.net/uk/about-us/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US players",
+     "url": "https://www.baccarat.net/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.baccarat.net/el/casino-online"
+  },
+  "bams-digital.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.bams-digital.com/blog/seo-uk-casino-affiliate-sites-compliance"
+  },
+  "bestaustraliancasinosites.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian players",
+     "url": "https://www.bestaustraliancasinosites.com/affiliate-disclosure/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://www.bestaustraliancasinosites.com/affiliate-disclosure/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.bestaustraliancasinosites.com/affiliate-disclosure"
+  },
+  "bestbettingnewjersey.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "New Jersey players",
+     "url": "https://www.bestbettingnewjersey.com/trust-us"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.bestbettingnewjersey.com/trust-us"
+  },
+  "bestbettingsites.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.bestbettingsites.com/gibraltar"
+  },
+  "beste.wettanbieter-osterreich.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://beste.wettanbieter-osterreich.net"
+  },
+  "betaffiliation.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betaffiliation.com/en"
+  },
+  "betano-casino-cl.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betano-casino-cl.com/terms"
+  },
+  "betano-casino.com.mx": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betano-casino.com.mx/article"
+  },
+  "betarades.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.betarades.gr/kypros-nomimopoiisi-diadiktyakon-kazino-zitoyn-oi-stoiximatikes-xanontai-eos-kai-1-ekat-eyro-miniaios"
+  },
+  "betbrothers.dk": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://betbrothers.dk/bookmakere/getlucky"
+  },
+  "betdasorte7.com.br": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betdasorte7.com.br/afiliados"
+  },
+  "betitaly.it": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.betitaly.it/affiliate-marketing"
+  },
+  "betlabel.games": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betlabel.games/dk/affiliate"
+  },
+  "betmaker.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.betmaker.com/nj"
+  },
+  "betmarket.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.betmarket.gr/stoiximatika-site/regency-casino-online/eggrafi"
+  },
+  "betmexico-casino.mx": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betmexico-casino.mx/revelando-nuestra-politica-de-afiliados"
+  },
+  "betnj.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.betnj.com/betting-sites-with-sign-up-bonus"
+  },
+  "betpack.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "EE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "bettors in Estonia",
+     "url": "https://www.betpack.com/countries/estonia/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "https://www.betpack.com/countries/estonia/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.betpack.com/countries/estonia"
+  },
+  "betrouwbaar-casino.be": {
+   "checked": "2026-12-08",
+   "markets": {
+    "BE": {
+     "basis": "QMRA-certified target market",
+     "name": "Betrouwbaar Casino",
+     "text": "",
+     "url": "https://qmra.eu/betrouwbaar-casino-a-trusted-qmra-website-for-the-belgium-market/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betrouwbaar-casino.be/sportweddenschappen"
+  },
+  "betssongroupaffiliates.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian players",
+     "url": "https://www.betssongroupaffiliates.com/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.betssongroupaffiliates.com/countries/estonia-welcome-offers"
+  },
+  "bettegi.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://bettegi.com/gambling-affiliate-programs"
+  },
+  "betting.co.uk": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://betting.co.uk/gambling-affliate/betting"
+  },
+  "bettingaffiliate.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://bettingaffiliate.com/ireland-casino-affiliate-program"
+  },
+  "betwinner-colombia.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CO": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores en Colombia",
+     "url": "https://betwinner-colombia.com/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://betwinner-colombia.com/programa-de-afiliados"
+  },
+  "betxpert.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "DK": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "danske spillere",
+     "url": "https://www.betxpert.com/artikel/ulovlig-markedsfring-af-bookmakere-og-casinoer-uden-licens-pibler-frem-p-google"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.betxpert.com/artikel/ulovlig-markedsfring-af-bookmakere-og-casinoer-uden-licens-pibler-frem-p-google"
+  },
+  "biergildehetlindeke.be": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://biergildehetlindeke.be/benl/nieuwe-casinos/top-10-online-casino-belgi%C3%AB.html"
+  },
+  "biografiadaarte.com.br": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://biografiadaarte.com.br/melhor-casa-de-aposta-para-afiliados"
+  },
+  "bitcoinist.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://bitcoinist.com/zahranicni-sazkove-kancelare-czechia"
+  },
+  "blask.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://blask.com/pt/artigos/marketing-afiliados-igaming"
+  },
+  "blockchain-ads.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.blockchain-ads.com/es/post/casino-affiliate-marketing"
+  },
+  "blog.betaffiliation.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://blog.betaffiliation.com/it/come-funzionano-programmi-affiliazione"
+  },
+  "bookmakers.bet": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.bookmakers.bet/online-casinos/curacao-casinos"
+  },
+  "bookmakers.com.cy": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://bookmakers.com.cy"
+  },
+  "borawin-brazil.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://borawin-brazil.net/programa-de-afiliados"
+  },
+  "bottadiculo.it": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.bottadiculo.it/betaffiliation-network-gaming"
+  },
+  "boydsbets.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "New Jersey residents",
+     "url": "https://www.boydsbets.com/new-jersey-online-betting-sites/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.boydsbets.com/new-jersey-online-betting-sites"
+  },
+  "br4.bet.br": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.br4.bet.br/affiliates"
+  },
+  "brandbing.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://brandbing.com/blog/ukgc-licensing-requirements-affiliates-compliance-guide-2026"
+  },
+  "businessofapps.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.businessofapps.com/affiliate/casino"
+  },
+  "bvgroupaffiliates.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://bvgroupaffiliates.com"
+  },
+  "cabanon.dk": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.cabanon.dk"
+  },
+  "cabca.com.ar": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Jugadores en Argentina",
+     "url": "https://cabca.com.ar/"
+    }
+   },
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://cabca.com.ar/divulgacion-afiliados"
+  },
+  "canadalegalbetting.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian bettors",
+     "url": "https://canadalegalbetting.com/affiliate/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://canadalegalbetting.com/affiliate/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://canadalegalbetting.com/affiliate"
+  },
+  "canadaventure.news": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://canadaventure.news/affiliate.html"
+  },
+  "canberrawebsitedesignagency.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian bettors",
+     "url": "https://canberrawebsitedesignagency.com/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://canberrawebsitedesignagency.com/affiliate"
+  },
+  "canbetting.ca": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian readers",
+     "url": "https://canbetting.ca/editorial-policy/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://canbetting.ca/affiliate-disclosure"
+  },
+  "casino-1win.cl": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casino-1win.cl"
+  },
+  "casino-hex.cz": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casino-hex.cz/sazkove-kancelare"
+  },
+  "casino-howto.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "DK": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Danish players",
+     "url": "https://casino-howto.com/regulators/denmark/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Players From United States",
+     "url": "https://casino-howto.com/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casino-howto.com/regulators/denmark"
+  },
+  "casino-online.mex.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casino-online.mex.com/aviso-legal"
+  },
+  "casino.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.casino.com/cy"
+  },
+  "casino.divulgamat.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casino.divulgamat.net/divulgacion-de-anuncios"
+  },
+  "casino1win-argentina.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casino1win-argentina.com/login"
+  },
+  "casinoaffiliateprogramm.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.casinoaffiliateprogramm.de"
+  },
+  "casinoaffiliateusa.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casinoaffiliateusa.com"
+  },
+  "casinoalpha.ca": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian players",
+     "url": "https://casinoalpha.ca/about/advertiser-disclosure/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://casinoalpha.ca/about/advertiser-disclosure/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://casinoalpha.ca/about/advertiser-disclosure"
+  },
+  "casinoalpha.ie": {
+   "checked": "2026-12-08",
+   "markets": {
+    "IE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Irish players",
+     "url": "https://casinoalpha.ie/about/advertiser-disclosure/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "https://casinoalpha.ie/about/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://casinoalpha.ie/advertiser-disclosure"
+  },
+  "casinocatspins.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casinocatspins.de/de/disclosure"
+  },
+  "casinocyprusonline.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casinocyprusonline.com"
+  },
+  "casinodanmark.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casinodanmark.org"
+  },
+  "casinofolks.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "USA - New Jersey",
+     "url": "https://casinofolks.com/affiliate-disclosure"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://casinofolks.com/affiliate-disclosure",
+   "status": "Paid referrals and target market verified",
+   "website": "https://casinofolks.com/affiliate-disclosure"
+  },
+  "casinofreak.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.casinofreak.com/country/estonia"
+  },
+  "casinogratuits.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.casinogratuits.org/casino-paris-sportifs"
+  },
+  "casinohubreview.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK players",
+     "url": "https://www.casinohubreview.com/affiliate-disclosure"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://www.casinohubreview.com/affiliate-disclosure",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.casinohubreview.com/affiliate-disclosure"
+  },
+  "casinoinfofi.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casinoinfofi.com/pikakasinot/kasino-ilman-rekisteroitymista-kokemuksia"
+  },
+  "casinoitaliani.it": {
+   "checked": "2026-12-08",
+   "markets": {
+    "IT": {
+     "basis": "QMRA-certified target market",
+     "name": "Casinoitaliani",
+     "text": "",
+     "url": "https://qmra.eu/casinoitaliani-a-trusted-qmra-website-for-the-italian-market/"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.casinoitaliani.it/cie"
+  },
+  "casinolicensecheck.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casinolicensecheck.com/licenses/denmark"
+  },
+  "casinonieuws.nl": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.casinonieuws.nl/licenties/kansspelcommissie-belgie"
+  },
+  "casinoohnelizenz.ch": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casinoohnelizenz.ch/rechtliches"
+  },
+  "casinoonlinezeusar.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casinoonlinezeusar.com/afiliados"
+  },
+  "casinosclub.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://casinosclub.com/online-casinos/countries/mt"
+  },
+  "casinostakefrance.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "FR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "joueurs en France",
+     "url": "https://casinostakefrance.com/stake-france/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casinostakefrance.com/stake-france"
+  },
+  "casinotips.io": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK residents",
+     "url": "https://casinotips.io/articles/about-authors-trust-foundation"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://casinotips.io/articles/affiliate-disclosure-guide"
+  },
+  "catspinscasino777.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://catspinscasino777.com/de/disclosure"
+  },
+  "cazpoint.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "https://www.cazpoint.com/affiliate-disclosure",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://www.cazpoint.com/affiliate-disclosure"
+  },
+  "chilecasinoguide.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CL": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores de Chile",
+     "url": "https://chilecasinoguide.com/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "https://chilecasinoguide.com/informacion-de-afiliados",
+   "status": "Paid referrals and target market verified",
+   "website": "https://chilecasinoguide.com/informacion-de-afiliados"
+  },
+  "chilenobet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://chilenobet.com/bono-de-registro-casino-online-chile"
+  },
+  "citysdk.eu": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.citysdk.eu/it/impatto-gioco-azzardo-sul-business"
+  },
+  "clear-x.eu": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://clear-x.eu"
+  },
+  "clubbrocado.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CL": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores de Chile",
+     "url": "https://clubbrocado.com/guias/proyecto-de-ley-apuestas-en-linea-chile/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://clubbrocado.com/guias/proyecto-de-ley-apuestas-en-linea-chile"
+  },
+  "cms.law": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://cms.law/en/int/expert-guides/cms-expert-guide-to-gambling-laws-in-africa/mauritius"
+  },
+  "codere-partners.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.codere-partners.com"
+  },
+  "colombiacuidacolombia.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CO": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores en Colombia",
+     "url": "https://colombiacuidacolombia.com"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://colombiacuidacolombia.com"
+  },
+  "commissionkings.ag": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.commissionkings.ag"
+  },
+  "competitioncommission.mu": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://competitioncommission.mu/wp-content/uploads/2019/06/INV011-Final-Report_public-version.pdf"
+  },
+  "countercity.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.countercity.de/geld-verdienen-durch-online-casino-affiliate-marketing.php"
+  },
+  "covers.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.covers.com/betting/affiliate-disclosure"
+  },
+  "curacaocasino.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK Players",
+     "url": "https://curacaocasino.org"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://curacaocasino.org"
+  },
+  "cyprusonlinecasinos.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://cyprusonlinecasinos.net"
+  },
+  "czech-casinos.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://czech-casinos.com/online-kasina/sazkove-kancelare"
+  },
+  "datoscolombia.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://datoscolombia.com/affiliate"
+  },
+  "dbbbetbr.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://dbbbetbr.com/afiliado"
+  },
+  "deally.eu": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://deally.eu/diventare-affiliato/affiliazione-starcasino"
+  },
+  "deucescracked.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "New Jersey bettors",
+     "url": "https://www.deucescracked.com/sports-betting/us/new-jersey"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "https://www.deucescracked.com/affiliate-disclosure",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.deucescracked.com/sports-betting/us/new-jersey"
+  },
+  "dientedeleon.ec": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AT": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Austrian residents",
+     "url": "https://dientedeleon.ec/navigating-the-digital-green-felt-a-connoisseurs-guide-to-austrian-online-casino-registration/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://dientedeleon.ec/navigating-the-digital-green-felt-a-connoisseurs-guide-to-austrian-online-casino-registration"
+  },
+  "eastjourney.com.au": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian Bettors",
+     "url": "https://eastjourney.com.au/"
+    },
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK residents",
+     "url": "https://eastjourney.com.au/privacy/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US residents",
+     "url": "https://eastjourney.com.au/privacy/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "https://eastjourney.com.au/affiliate/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://eastjourney.com.au/affiliate"
+  },
+  "el.johnnybet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://el.johnnybet.com/nomimoi-online-bookmakers-stin-kypro"
+  },
+  "eldesmarque.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.eldesmarque.com/apuestas/20260302/valorar-registrarte-plataforma-casino-online-espana_18_018492905.html"
+  },
+  "eldia.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.eldia.com/apuestas/casinos-online-argentina-legales"
+  },
+  "em.com.br": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.em.com.br/apostas/programa-de-afiliados-betnacional"
+  },
+  "esbk.admin.ch": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.esbk.admin.ch/en/licensing-procedure"
+  },
+  "f5solucoes.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://f5solucoes.com/receita-federal-intensifica-a-fiscalizacao-de-apostas-sem-licenca-no-brasil-apontando-responsabilidade-de-influenciadores-afiliados-e-agencias-obrigacoes-riscos-e-proximos-passos"
+  },
+  "fi.noviaffiliates.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "FI": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Finnish players",
+     "url": "https://fi.noviaffiliates.com/"
+    }
+   },
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://fi.noviaffiliates.com"
+  },
+  "findmyaff.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://findmyaff.com/es"
+  },
+  "fiumauritius.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.fiumauritius.org/fiu"
+  },
+  "flytonic.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian players",
+     "url": "https://www.flytonic.com/sports-betting-affiliate-programs-australia/"
+    },
+    "EE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Estonia Players",
+     "url": "https://www.flytonic.com/casino-affiliate-programs-in-estonia/"
+    },
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK players",
+     "url": "https://www.flytonic.com/casino-affiliate-programs-in-estonia/"
+    },
+    "IE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Irish players",
+     "url": "https://www.flytonic.com/casino-affiliate-programs-ireland/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US players",
+     "url": "https://www.flytonic.com/casino-affiliate-programs-in-estonia/"
+    }
+   },
+   "pages_read": 8,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.flytonic.com/sports-betting-affiliate-programs-australia"
+  },
+  "focusgn.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://focusgn.com/latinoamerica/reforma-ley-juegos-mexico"
+  },
+  "foxbet.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.foxbet.gr/stoiximatikes-etairies"
+  },
+  "foxsports.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "users in New Jersey",
+     "url": "https://www.foxsports.com/stories/betting/new-jersey-sports-betting"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.foxsports.com/stories/betting/new-jersey-sports-betting"
+  },
+  "fr-1win.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://fr-1win.com"
+  },
+  "fr.kamabet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://fr.kamabet.com/guide/gagner/partenariat.php"
+  },
+  "fr.linkedin.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://fr.linkedin.com/in/sites-de-paris-sportifs-1922121a5"
+  },
+  "france-uniquecasino.fr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://france-uniquecasino.fr/inscription"
+  },
+  "freiepresse.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://freiepresse.de/erfahrungen/affiliate-offenlegung"
+  },
+  "frida-beratung.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "DE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "deutsche Spieler",
+     "url": "https://frida-beratung.org/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://frida-beratung.org/ueber-uns/offenlegung-von-werbung"
+  },
+  "frohsinn-elsau.ch": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://frohsinn-elsau.ch/affiliate"
+  },
+  "futbolred.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.futbolred.com/apuestas/guia-de-apuestas-en-colombia-deportes-y-casino-197935"
+  },
+  "gabrielivlev.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.gabrielivlev.com/afiliados-casas-apuestas-casino"
+  },
+  "gaffg.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "NO": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players in Norway",
+     "url": "https://gaffg.com/affiliate-program/comeon-connect/"
+    }
+   },
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://gaffg.com/blog/best-ukgc-licensed-casino-affiliate-programs"
+  },
+  "gambl.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.gambl.com/germany/affiliates"
+  },
+  "gambleons.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US readers",
+     "url": "https://gambleons.com/the-team-behind"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://gambleons.com/the-team-behind",
+   "status": "Paid referrals and target market verified",
+   "website": "https://gambleons.com/ad-disclosure"
+  },
+  "gamblerlive.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.gamblerlive.com/news/mga-tightens-affiliate-rules-2026"
+  },
+  "gambling-affiliation.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "BE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Belgian players",
+     "url": "https://www.gambling-affiliation.com/en/casino-affiliate-programs-belgium"
+    }
+   },
+   "pages_read": 8,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.gambling-affiliation.com/en/casino-affiliate-programs-belgium"
+  },
+  "gambling911.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.gambling911.com/New-Jersey-Online-Sports-Betting-Affiliate-Program-CPA-Revenue-Share-Models.html"
+  },
+  "gamblingaffiliatehub.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://gamblingaffiliatehub.com/programs/celsiuscasino"
+  },
+  "gamblingindustrynews.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US Players",
+     "url": "https://gamblingindustrynews.com/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://gamblingindustrynews.com/cz/sazkove-kancelare"
+  },
+  "gamblinginsider.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.gamblinginsider.com/au/new-betting-sites"
+  },
+  "gamblingmaps.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://gamblingmaps.org/map/regulations/isle-of-man"
+  },
+  "gamblingngo.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "MT": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "bettors in Malta",
+     "url": "https://gamblingngo.com/betting-sites/malta/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US Players",
+     "url": "https://gamblingngo.com/betting-sites/malta/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "https://gamblingngo.com/about-us/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://gamblingngo.com/betting-sites/malta"
+  },
+  "gamblingresearch.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://gamblingresearch.org/el/country/greece"
+  },
+  "game.pred.app": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://game.pred.app/the-10-best-sports-betting-affiliate-programmes-in-2026-checked-against-each-operators-own-terms"
+  },
+  "gaming.thenationonlineng.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://gaming.thenationonlineng.net/gambling/gr/stoiximatikes-etairies-ano-ton-18"
+  },
+  "gamingcommission.be": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://gamingcommission.be/en/operators/licences"
+  },
+  "gamingzion.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.gamingzion.com/estonia/sportsbook/sportsbook-sites"
+  },
+  "gbga.gi": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.gbga.gi"
+  },
+  "ghanaweb.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.ghanaweb.com/casino/dk/betting-uden-rofus"
+  },
+  "globalhempassociation.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://globalhempassociation.org/responsible-gambling"
+  },
+  "goldbach-law.ch": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://goldbach-law.ch/affiliates"
+  },
+  "gpwa.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "American players",
+     "url": "https://www.gpwa.org/forum/best-german-casino-affiliate-programs-262195.html"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.gpwa.org/forum/best-german-casino-affiliate-programs-262195.html"
+  },
+  "gratiscasinospeelgeld.be": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.gratiscasinospeelgeld.be/de-belgische-kansspelcommissie"
+  },
+  "greececasinosonline.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://greececasinosonline.gr/betting-without-identification"
+  },
+  "greek-players.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://greek-players.com/online-casino-cyprus"
+  },
+  "hellascasinos.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GR": {
+     "basis": "QMRA-certified target market",
+     "name": "Hellascasinos",
+     "text": "",
+     "url": "https://qmra.eu/hellascasinos-a-trusted-qmra-website-for-the-greece-market/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.hellascasinos.com"
+  },
+  "help-mx.betmaster.com.mx": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://help-mx.betmaster.com.mx/es/article/programa-de-referidos-tasa-de-comision-yv03pt"
+  },
+  "hierromat.com.uy": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian players",
+     "url": "https://hierromat.com.uy/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://hierromat.com.uy/2026/06/20/marketing-de-afiliados-en-el-gambling-online-una-oportunidad-dorada-en-colombia"
+  },
+  "highstakesguide.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US players",
+     "url": "https://www.highstakesguide.com/"
+    }
+   },
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.highstakesguide.com/co"
+  },
+  "holymolycasinosguernsey.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://holymolycasinosguernsey.com/sportsbook-bonuses"
+  },
+  "hone.rest": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://hone.rest"
+  },
+  "houseofhome.com.au": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.houseofhome.com.au/affiliate-disclosure"
+  },
+  "hyvatkasinot.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://hyvatkasinot.net"
+  },
+  "iclg.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://iclg.com/practice-areas/gambling-laws-and-regulations/denmark/amp"
+  },
+  "igamingaffiliateprograms.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.igamingaffiliateprograms.com/affiliate-program/casino-en-chile-affiliates"
+  },
+  "ilman-rekisteroitymista.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://ilman-rekisteroitymista.com/nettikasinot"
+  },
+  "im.linkedin.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://im.linkedin.com/jobs/view/senior-affiliate-manager-casino-at-pokerstars-3043158272"
+  },
+  "imperialdeal.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://imperialdeal.com/it/affiliazioni-casino"
+  },
+  "infocanuelas.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.infocanuelas.com/juegos/1win-argentina-disfruta-de-1win-casino-1win-bet-y-1win-afiliados"
+  },
+  "irishcasinosites.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://irishcasinosites.com/advertiser-disclosure"
+  },
+  "irishlucky.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "IE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Irish players",
+     "url": "https://irishlucky.com/casino-review/party-poker/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://irishlucky.com/casino-review/party-poker"
+  },
+  "ishockeybettingdk.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "DK": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "danske spillere",
+     "url": "https://ishockeybettingdk.com/sider/bookmakere-i-danmark/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://ishockeybettingdk.com/sider/bookmakere-i-danmark"
+  },
+  "italske-bistro.cz": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.italske-bistro.cz/2025/06/08/vedci-oznacili-nejzdravejsi-ovoce-na-planete-mnoho-obyvatel-ceske-republiky-ho-konzumuje-temer-denne"
+  },
+  "jeu-legal-france.fr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.jeu-legal-france.fr/pari-france-parions-web.html"
+  },
+  "jinero.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.jinero.com/affiliate-program"
+  },
+  "jugabetchile.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://jugabetchile.com"
+  },
+  "justincasino777.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://justincasino777.de/de/disclosure"
+  },
+  "kasiinoekspert.ee": {
+   "checked": "2026-12-08",
+   "markets": {
+    "EE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players in Estonia",
+     "url": "https://kasiinoekspert.ee/en/casinos/casinos-with-sportsbook"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "https://kasiinoekspert.ee/en/info/how-we-rate-casinos",
+   "status": "Paid referrals and target market verified",
+   "website": "https://kasiinoekspert.ee/en/casinos/casinos-with-sportsbook"
+  },
+  "kasinopartio.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://kasinopartio.com/nettikasinot"
+  },
+  "kasinoseta.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://kasinoseta.com"
+  },
+  "kaspero.io": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://kaspero.io/regulations/australia"
+  },
+  "km.kamabet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://km.kamabet.com/parier"
+  },
+  "koller-products.at": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://koller-products.at/online-casino-%C3%B6sterreich-legal"
+  },
+  "krakenbet-greece.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://krakenbet-greece.com/live-casinos"
+  },
+  "laola1.at": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.laola1.at/de/red/sport-mix/mehr-sport/sonstiges/bet365-schweiz"
+  },
+  "lawstrust.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "RO": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Romanian users",
+     "url": "https://lawstrust.com/en/licence/gambling/affiliate"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://lawstrust.com/en/licence/gambling/affiliate"
+  },
+  "legal500.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "United States - New Jersey",
+     "url": "https://www.legal500.com/guides/chapter/belgium-gambling-law"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.legal500.com/guides/chapter/belgium-gambling-law"
+  },
+  "legale-kansspel-belgie.be": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.legale-kansspel-belgie.be/actu-casino-de-spellencommissie-reikt-2-nieuwe-licenties-uit-b.html"
+  },
+  "liceoernestocardenal.edu.co": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://liceoernestocardenal.edu.co/uncategorized/nye-danske-bookmakere-app-og-mobilguide-2025"
+  },
+  "linkedin.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.linkedin.com/in/sites-de-paris-sportifs-1922121a5"
+  },
+  "livepartners.ch": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CH": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Swiss players",
+     "url": "https://www.livepartners.ch"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.livepartners.ch"
+  },
+  "luckyislandfortune.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://luckyislandfortune.com/affiliate-disclosure"
+  },
+  "luckyislandspin.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://luckyislandspin.com/affiliate-disclosure"
+  },
+  "manekicasino.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian players",
+     "url": "https://www.manekicasino.com/en-ca/about/"
+    },
+    "NZ": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players from New Zealand",
+     "url": "https://www.manekicasino.com/en-nz/about/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.manekicasino.com/en/online-casinos/isle-of-man"
+  },
+  "matchingvisions.com.br": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://matchingvisions.com.br/blog/mercado/operadoras-igaming-aceitam-afiliados-brasileiros"
+  },
+  "matchmoney.com.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.matchmoney.com.gr/stoiximatikes-etairies"
+  },
+  "mateswin.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian players",
+     "url": "https://mateswin.com/answers/casino-affiliate-commission-structure-australia"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://mateswin.com/answers/casino-affiliate-commission-structure-australia"
+  },
+  "megapari-casino-ar.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://megapari-casino-ar.net/programa-de-afiliados"
+  },
+  "melbets.com.br": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://melbets.com.br/programa-de-afiliados"
+  },
+  "mercurytheme.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://mercurytheme.com/casino-sportsbook-affiliate-programs-selection-guide"
+  },
+  "mf-schechingen.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://mf-schechingen.de/2026/05/29/casino-greece-vimata-kai-methodoi-eggrafis-katathesis-kai-paihnidioy"
+  },
+  "mgacasinoonline.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "DE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "deutsche Spieler",
+     "url": "https://mgacasinoonline.com/"
+    },
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK Players",
+     "url": "https://mgacasinoonline.com/uk/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://mgacasinoonline.com/uk"
+  },
+  "migliori-casino-italiani.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://migliori-casino-italiani.net/termini-e-condizioni"
+  },
+  "monetizzando.it": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.monetizzando.it/affiliazioni-casino-online"
+  },
+  "moreniche.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://moreniche.com/affiliate-disclosure"
+  },
+  "mr-gamble.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "QMRA-certified target market",
+     "name": "Mr Gamble Uk",
+     "text": "",
+     "url": "https://qmra.eu/mr-gamble-uk-a-trusted-qmra-website-for-the-uk-market/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "https://mr-gamble.com/en/online-casino/licenses/isle-of-man/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://mr-gamble.com/en/online-casino/licenses/isle-of-man"
+  },
+  "mra.mu": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.mra.mu/index.php/taxes-duties/gambling-taxes"
+  },
+  "mraffiliate.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.mraffiliate.com/maltese-gaming-authority-marketing-regulation"
+  },
+  "mse.com.cy": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.mse.com.cy/kritikes"
+  },
+  "mundodeportivo.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "https://www.mundodeportivo.com/us/apuestas-latam/cl/casinos-online-cl/",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://www.mundodeportivo.com/us/apuestas-latam/cl/casinos-online-cl"
+  },
+  "mybestfy.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://mybestfy.com/casino/afiliacion-de-casinos-online-guia-completa-para-principiantes"
+  },
+  "mybookmakers.be": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://mybookmakers.be/bookmakers-belgie"
+  },
+  "mygaminglicense.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Ontario players",
+     "url": "https://www.mygaminglicense.com/"
+    },
+    "DK": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Danish players",
+     "url": "https://www.mygaminglicense.com/license/denmark"
+    },
+    "IN": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players in India",
+     "url": "https://www.mygaminglicense.com/blog/how-to-start-sportsbook-a-comprehensive-guide"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US users",
+     "url": "https://www.mygaminglicense.com/blog/how-to-start-sportsbook-a-comprehensive-guide"
+    }
+   },
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.mygaminglicense.com/license/denmark"
+  },
+  "n1.partners": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://n1.partners/blog/casino-sports-betting-affiliate-programs-commission-structures"
+  },
+  "navcert.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.navcert.de/wer-sind-wir"
+  },
+  "netbet.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US players",
+     "url": "https://www.netbet.org/casino-games/blackjack/"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.netbet.org/online-casinos-greece"
+  },
+  "nettikasinot-ilmanrekisteroitymista.fi": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://nettikasinot-ilmanrekisteroitymista.fi"
+  },
+  "nettikasinot.biz": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://nettikasinot.biz/kasinot-ilman-rekisteroitymista"
+  },
+  "nettikasinot.media": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.nettikasinot.media/kasinot-ilman-rekisteroitymista"
+  },
+  "new-jersey-online-casinos.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.new-jersey-online-casinos.com/affiliate-notice"
+  },
+  "newcasinosgreece.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://newcasinosgreece.gr/foreign-betting-companies"
+  },
+  "newsbtc.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.newsbtc.com/zahranicni-sazkove-kancelare-czechia"
+  },
+  "newslotssites.uk": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK players",
+     "url": "https://www.newslotssites.uk/affiliate-disclosure/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.newslotssites.uk/affiliate-disclosure"
+  },
+  "nightrush.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian Players",
+     "url": "https://www.nightrush.com/en-ca/about/"
+    },
+    "NZ": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Players from New Zealand",
+     "url": "https://www.nightrush.com/en-nz/about/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "https://www.nightrush.com/en/online-casinos/gibraltar/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.nightrush.com/en/online-casinos/gibraltar"
+  },
+  "nj.bet": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players in New Jersey",
+     "url": "https://nj.bet/is-gambling-legal-in-nj/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://nj.bet"
+  },
+  "njgamingreport.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "New Jersey users",
+     "url": "https://njgamingreport.com/regulation/licensing/"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://njgamingreport.com/regulation/licensing"
+  },
+  "njordaffiliates.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://njordaffiliates.com/vedonlyonti-ilman-rekisteroitymista"
+  },
+  "non-gamstop-betting.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://non-gamstop-betting.com/gibraltar-online-casinos"
+  },
+  "nostrabet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://nostrabet.com/pe/betano/afiliados"
+  },
+  "noticiasmoviles.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://noticiasmoviles.com"
+  },
+  "novibetco.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://novibetco.com"
+  },
+  "nynesti.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://nynesti.gr/el-gr"
+  },
+  "oc24.ltd": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://oc24.ltd/betting-affiliate-programs"
+  },
+  "olavivo.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://olavivo.com/es/mejores-programas-de-afiliados-de-apuestas-deportivas-en-2025"
+  },
+  "olhardigital.com.br": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.olhardigital.com.br/apostas/afiliados-apostas"
+  },
+  "omegabaars.be": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.omegabaars.be/professionals"
+  },
+  "online-casino-schweiz.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://online-casino-schweiz.org"
+  },
+  "online.worldcasinodirectory.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AT": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players in Austria",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian Players",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian Players",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "DE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "German Players",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "DK": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Danish players",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "FI": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players from Finland",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "FR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "French Players",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK Players",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "GG": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players from Guernsey",
+     "url": "https://online.worldcasinodirectory.com/guernsey"
+    },
+    "IT": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Italian Players",
+     "url": "https://online.worldcasinodirectory.com/"
+    },
+    "NL": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Dutch Players",
+     "url": "https://online.worldcasinodirectory.com/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://online.worldcasinodirectory.com/guernsey"
+  },
+  "onlinecasinocyprus.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.onlinecasinocyprus.com/casino"
+  },
+  "onlinecasinogreece.co.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.onlinecasinogreece.co.com/oroi-chrisis"
+  },
+  "onlinecasinorank.com.ar": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores en Argentina",
+     "url": "https://onlinecasinorank.com.ar/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://onlinecasinorank.com.ar/gu%C3%ADas/c%C3%B3mo-registrarse-en-un-casino-en-l%C3%ADnea-una-gu%C3%ADa-paso-a-paso"
+  },
+  "onlinecasinosdeutschland.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "DE": {
+     "basis": "QMRA-certified target market",
+     "name": "Onlinecasinosdeutschland.Com",
+     "text": "",
+     "url": "https://qmra.eu/onlinecasinosdeutschland.com-a-trusted-qmra-website-for-the-german-market/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.onlinecasinosdeutschland.com/partnerprogramme/campeon-affiliate"
+  },
+  "onlineslotsfinder.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "KM": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Comoros Joueurs",
+     "url": "https://onlineslotsfinder.com/fr/casinos/markets/comoros"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://onlineslotsfinder.com/fr/casinos/markets/comoros"
+  },
+  "onlinespiele-blog.net": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CH": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Schweizer Spieler",
+     "url": "https://www.onlinespiele-blog.net/sportwetten-schweiz.html"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.onlinespiele-blog.net/sportwetten-schweiz.html"
+  },
+  "opportimes.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.opportimes.com/mercados/como-registrarse-facilmente-en-plataformas-de-apuestas-en-mexico"
+  },
+  "paf.fi": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.paf.fi"
+  },
+  "parisportif.blog": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://parisportif.blog/affiliation"
+  },
+  "parissportif.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "FR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "joueurs en France",
+     "url": "https://www.parissportif.org/affiliation-paris-sportifs/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.parissportif.org/affiliation-paris-sportifs"
+  },
+  "partner.chance.cz": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://partner.chance.cz"
+  },
+  "partners.1xbet.ie": {
+   "checked": "2026-12-08",
+   "markets": {
+    "IE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Irish bettors",
+     "url": "https://partners.1xbet.ie/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://partners.1xbet.ie/news/1048"
+  },
+  "pasino.ch": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CH": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Swiss players",
+     "url": "https://www.pasino.ch/en/blog/conditions-for-players"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.pasino.ch/en/blog/conditions-for-players"
+  },
+  "pelilisenssit.fi": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://pelilisenssit.fi/suomen-lisenssin-alaiset-vedonlyontisivustot"
+  },
+  "pelitietokone.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.pelitietokone.com/pelaaminen-ilman-rekisteroitymista-tulevaisuudessa"
+  },
+  "philippoulaw.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://philippoulaw.com/el/service/gaming-and-gambling-license"
+  },
+  "pickswise.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Ontario users",
+     "url": "https://www.pickswise.com/sports-betting/new-jersey/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "users in New Jersey",
+     "url": "https://www.pickswise.com/sports-betting/new-jersey/"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "https://www.pickswise.com/sports-betting/new-jersey/",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.pickswise.com/sports-betting/new-jersey"
+  },
+  "piegaming.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://piegaming.com/fr/blog/how-to-find-sports-betting-affiliates"
+  },
+  "pizzalabpraha.cz": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://pizzalabpraha.cz/2025/07/18/zadna-hlinikova-folie-zadna-lednicka-vedci-zjistili-proc-banany-vzdy-zustavaji-zlute"
+  },
+  "playagegaming.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://playagegaming.com/es/blogs/casino-affiliate-marketing-guide"
+  },
+  "playcasino.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian Players",
+     "url": "https://www.playcasino.com/ca/about-us-we-are-playcasinocom"
+    }
+   },
+   "pages_read": 9,
+   "role_url": "https://www.playcasino.com/es/sobre-nosotros",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.playcasino.com/es/casinos-online-en-colombia"
+  },
+  "pokie.inc": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://pokie.inc/affiliate-disclosure"
+  },
+  "pontusdeudasacero.es": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://pontusdeudasacero.es/sin-categorizar/como-funcionan-los-programas-de-afiliados-de-apuestas-en-argentina"
+  },
+  "postaffiliatepro.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.postaffiliatepro.com/blog/betting-affiliate-disclosure-requirements"
+  },
+  "practicas.siatlaxcala.gob.mx": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://practicas.siatlaxcala.gob.mx/wp-style/affiliate-programs-mexico-casinos.html"
+  },
+  "probiography.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.probiography.com/empisto-kazino-stin-ellada-2026-pliris-odigos-epilogis-mponoys-kai-asfalon-synallagon"
+  },
+  "publero.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://publero.com/archive/generation"
+  },
+  "qwealthreport.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://qwealthreport.com/services-and-products/a-gambling-license-in-comoros-for-your-business"
+  },
+  "rahapelit-netissa.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.rahapelit-netissa.com/vedonlyonti-ilman-rekisteroitymista"
+  },
+  "rame-riders.co.uk": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.rame-riders.co.uk"
+  },
+  "ratetop10casinouk.co.uk": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK players",
+     "url": "https://www.ratetop10casinouk.co.uk/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "https://www.ratetop10casinouk.co.uk/affiliate-disclosure",
+   "status": "Paid referrals and target market verified",
+   "website": "https://www.ratetop10casinouk.co.uk/affiliate-disclosure"
+  },
+  "recreate.ie": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://recreate.ie/join-our-team-recreate-munster.html"
+  },
+  "revistatrama.cl": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://revistatrama.cl"
+  },
+  "rg.org": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Canadian players",
+     "url": "https://rg.org/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US players",
+     "url": "https://rg.org/"
+    }
+   },
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://rg.org/en-ca/affiliate-disclosure"
+  },
+  "richads.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://richads.com/blog/sports-betting-affiliate-programs"
+  },
+  "roimartin.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://roimartin.com/programmi-affiliazione-casino"
+  },
+  "rtl.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://rtl.de/casinos/affiliate-offenlegung"
+  },
+  "sankra-casino.ca": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://sankra-casino.ca/affiliates"
+  },
+  "setunne.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://setunne.com/suomalaiset-nettikasinot-ilman-rekisteroitymista"
+  },
+  "shilohmbc.net": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK Players",
+     "url": "https://www.shilohmbc.net/best-casino-sites-gibraltar"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.shilohmbc.net/best-casino-sites-gibraltar"
+  },
+  "sidekickc.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://sidekickc.com/how-regulation-wiped-out-92-of-the-affiliate-revenue"
+  },
+  "sidercasino.dk": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://sidercasino.dk/da/bonus/velkomstbonus-50-free-spins-for-registrering-hos-valhalla-casino"
+  },
+  "sigma.world": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://sigma.world/news/affiliates-thrive-in-belgiums-strict-advertising-landscape"
+  },
+  "silentbet.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "https://silentbet.com/",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://silentbet.com/melbet/affiliates"
+  },
+  "slotegrator.pro": {
+   "checked": "2026-12-08",
+   "markets": {
+    "EE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players in Estonia",
+     "url": "https://slotegrator.pro/analytical_articles/how-to-start-an-online-casino-or-sportsbook-in-estonia/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://slotegrator.pro/analytical_articles/how-to-start-an-online-casino-or-sportsbook-in-estonia"
+  },
+  "softgamings.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.softgamings.com/products/licensing/gambling-industry-in-belgium"
+  },
+  "softswiss.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.softswiss.com/es/knowledge-base/how-to-open-an-online-casino-in-argentina"
+  },
+  "soloazar.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.soloazar.com/es/categoria/sportsbook/confirman-que-agencias-hipicas-de-buenos-aires-podran-registrar-apostadores-online"
+  },
+  "spengler-schoerghofer.at": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AT": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "österreichische Spieler",
+     "url": "https://spengler-schoerghofer.at/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://spengler-schoerghofer.at/affiliate"
+  },
+  "spinangaa.es": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 1,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://spinangaa.es/afiliados"
+  },
+  "spinempireuk.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://spinempireuk.com/affiliate-disclosures"
+  },
+  "sportingnews.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "JE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Jersey bettors",
+     "url": "https://www.sportingnews.com/us/betting/states/new-jersey-sports-betting-guide"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "New Jersey bettors",
+     "url": "https://www.sportingnews.com/us/betting/states/new-jersey-sports-betting-guide"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.sportingnews.com/us/betting/states/new-jersey-sports-betting-guide"
+  },
+  "sportsbookmarketing.wiki": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://sportsbookmarketing.wiki/wiki/Sportsbook_affiliate_marketing"
+  },
+  "sportsking.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://sportsking.gr/casino/stoiximatikes-xena"
+  },
+  "sportslogic.ai": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "https://www.sportslogic.ai/affiliate-disclosure",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://www.sportslogic.ai/affiliate-disclosure"
+  },
+  "sportwettenvergleich.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.sportwettenvergleich.net/sportwetten-affiliate"
+  },
+  "spyfall.app": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.spyfall.app/isle-of-man-gambling-license-casino-sites"
+  },
+  "stake-argentina1.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://stake-argentina1.net/afiliados"
+  },
+  "statsdrone.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CA": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players from Canada",
+     "url": "https://statsdrone.com/affiliate-programs/affiliate-slots"
+    }
+   },
+   "pages_read": 7,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://statsdrone.com/affiliate-programs/affiliate-slots"
+  },
+  "stmsvs.cz": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.stmsvs.cz/sazkove-kancelare-mobil-registrace"
+  },
+  "stoiximatikesxenes.gr": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://stoiximatikesxenes.gr/stoiximatikes-etaireies-choris-tautopoiisi"
+  },
+  "stragostudio.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://stragostudio.com/blog-marketing-afiliados-casas-apuestas"
+  },
+  "strikingclub.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://strikingclub.com/br/como-avaliamos"
+  },
+  "suomennettikasinot.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://suomennettikasinot.com"
+  },
+  "suomicasinot.fi": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://suomicasinot.fi"
+  },
+  "superpartners.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://superpartners.com/terms"
+  },
+  "swiss-casino-online.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "CH": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Schweizer Spieler",
+     "url": "https://swiss-casino-online.com"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://swiss-casino-online.com"
+  },
+  "takeads.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://takeads.com/merchants/pro-betting-club-uk"
+  },
+  "takedera.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "https://takedera.com/casino-affiliate-disclosures/",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://takedera.com/casino-affiliate-disclosures"
+  },
+  "tech-insider.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://tech-insider.org/ie/casino/isle-of-man-casinos"
+  },
+  "terrigalpaddleboats.com.au": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian players",
+     "url": "https://terrigalpaddleboats.com.au"
+    }
+   },
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://terrigalpaddleboats.com.au"
+  },
+  "thebettingcoach.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.thebettingcoach.com/en/2021/06/24/egaming-curacao-affiliate-program"
+  },
+  "thegameday.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "New Jersey players",
+     "url": "https://thegameday.com/nj-sports-betting/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://thegameday.com/nj-sports-betting"
+  },
+  "thehubrangsit.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.thehubrangsit.com/sports-betting-basics-casino-affiliate-comparison-for-canadian-players-coast-to-coast"
+  },
+  "thelawchamber.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.thelawchamber.com/2026/09/29/argo-casino-affiliate-program-an-overview-for-canadian-partners"
+  },
+  "thepunterspage.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "https://www.thepunterspage.com/sports-betting-affiliate-programs/",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://www.thepunterspage.com/sports-betting-affiliate-programs"
+  },
+  "timesofcasino.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK players",
+     "url": "https://www.timesofcasino.com/affiliate-disclosure/"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.timesofcasino.com/affiliate-programs/melbet-affiliates-review"
+  },
+  "timesofmalta.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://timesofmalta.com/article/malta-affiliate-landscape-a2.1132315"
+  },
+  "tipstermanagement.it": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://tipstermanagement.it/quanto-guadagnano-gli-affiliati-ai-casino"
+  },
+  "toffeeweb.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "IE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Irish users",
+     "url": "https://www.toffeeweb.com/william-hill-ireland-review/"
+    }
+   },
+   "pages_read": 5,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.toffeeweb.com/william-hill-ireland-review"
+  },
+  "topbookmakers.com.cy": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.topbookmakers.com.cy/9800/o-peri-stoiximaton-nomos"
+  },
+  "topendsports.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "https://www.topendsports.com/index.htm",
+   "status": "Paid referrals verified; target market unconfirmed",
+   "website": "https://www.topendsports.com/sport/betting/canada"
+  },
+  "topnoaccountcasinos.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://topnoaccountcasinos.com/cz/sazkove-kancelare/bez-overeni"
+  },
+  "track360.io": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 16,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://track360.io/pt-br/blog/afiliado-igaming-brasil-2026"
+  },
+  "tracknow.io": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.tracknow.io/blog/how-casino-sportsbook-affiliate-commissions-work/93"
+  },
+  "tribuna.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://tribuna.com/en/casino/blogs/top-10-casino-sportsbook-affiliate-programs"
+  },
+  "tuesday.tehuacan.gob.mx": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://tuesday.tehuacan.gob.mx/wp-style/affiliate-programs-mexico-gambling-guide.html"
+  },
+  "turbostars.io": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://turbostars.io/news/australia-affiliate-commission-ban"
+  },
+  "uk-aviator-game.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "UK players",
+     "url": "https://uk-aviator-game.com/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://uk-aviator-game.com/affiliate-disclosure"
+  },
+  "uk.linkedin.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://uk.linkedin.com/jobs/view/affiliate-manager-betting-and-igaming-at-silkbet-4485699046"
+  },
+  "unibetcasinofr.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://unibetcasinofr.com/paris-sportifs-sur-unibet"
+  },
+  "uudetnettikasinot365.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://uudetnettikasinot365.com/vedonlyonti-ilman-rekisteroitymista"
+  },
+  "v10indumentaria.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "jugadores en Argentina",
+     "url": "https://v10indumentaria.com/"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://v10indumentaria.com/divulgacion-de-afiliados"
+  },
+  "vanguardia.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.vanguardia.com/mundo/2026/08/20/asi-cambio-la-regulacion-de-apuestas-y-casinos-en-mexico-en-2026"
+  },
+  "vantegris.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australian players",
+     "url": "https://vantegris.com/"
+    },
+    "GR": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "players in Greece",
+     "url": "https://vantegris.com/services/greece/licenses/gambling-licenses/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://vantegris.com/services/greece/licenses/gambling-licenses"
+  },
+  "veikkaa.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 0,
+   "role_url": "",
+   "status": "Publisher pages unavailable",
+   "website": "https://www.veikkaa.com/ilman-rekisteroitymista"
+  },
+  "verifiedpokies.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "AU": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Australia players",
+     "url": "https://verifiedpokies.com/affiliate-disclosure/"
+    }
+   },
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://verifiedpokies.com/affiliate-disclosure"
+  },
+  "vintaracpa.net": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.vintaracpa.net/switzerland-casino-cpa-offers"
+  },
+  "vivatbetaffiliates.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://vivatbetaffiliates.com/affiliate-marketing-in-estonia-opportunities-in-the-betting-and-online-casino-industry"
+  },
+  "webtrh.cz": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://webtrh.cz/nabidka/affiliate-program-sport-sazkove-kancelare-casino-investice-atd-provize-az-30-lifetime"
+  },
+  "westace.org": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://westace.org"
+  },
+  "wettanbieter.bet": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://wettanbieter.bet/nutzungsbedingungen"
+  },
+  "wettanbieter.de": {
+   "checked": "2026-12-08",
+   "markets": {
+    "DE": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "deutsche Spieler",
+     "url": "https://www.wettanbieter.de"
+    }
+   },
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.wettanbieter.de"
+  },
+  "wette.de": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 3,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.wette.de/online-casino/ohne-anmeldung"
+  },
+  "wetten.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://wetten.com/ch/casino"
+  },
+  "williamhill.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.williamhill.com/mu"
+  },
+  "winnita1-casino.it.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 2,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://winnita1-casino.it.com"
+  },
+  "wizardofodds.com": {
+   "checked": "2026-12-08",
+   "markets": {
+    "GB": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "Players from United Kingdom",
+     "url": "https://wizardofodds.com/advertising/policy/"
+    },
+    "US": {
+     "basis": "Publisher-stated target market",
+     "name": "",
+     "text": "US players",
+     "url": "https://wizardofodds.com/"
+    }
+   },
+   "pages_read": 6,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://wizardofodds.com/affiliate-programs"
+  },
+  "zitadelleag.com": {
+   "checked": "2026-12-08",
+   "markets": {},
+   "pages_read": 4,
+   "role_url": "",
+   "status": "Paid player referral evidence unconfirmed",
+   "website": "https://www.zitadelleag.com/services/igaming/gibraltar-gambling-licence"
+  }
+ },
  "publisher_checks": {
   "AE:adsonick.com": "2026-12-08",
+  "AR:1xbetargentina.casino": "2026-12-08",
   "AR:777score.com": "2026-12-08",
+  "AR:afiliacion.jokerbet.es": "2026-12-08",
+  "AR:apersee.com": "2026-12-08",
   "AR:apuestasargentinas.com": "2026-12-08",
+  "AR:apuestasargentinatop.com": "2026-12-08",
+  "AR:argentinacasino.org": "2026-12-08",
+  "AR:cabca.com.ar": "2026-12-08",
+  "AR:casino1win-argentina.com": "2026-12-08",
+  "AR:casinoonlinezeusar.com": "2026-12-08",
+  "AR:codere-partners.com": "2026-12-08",
+  "AR:eldia.com": "2026-12-08",
+  "AR:infocanuelas.com": "2026-12-08",
+  "AR:megapari-casino-ar.net": "2026-12-08",
+  "AR:noticiasmoviles.com": "2026-12-08",
+  "AR:onlinecasinorank.com.ar": "2026-12-08",
+  "AR:pontusdeudasacero.es": "2026-12-08",
+  "AR:softswiss.com": "2026-12-08",
+  "AR:soloazar.com": "2026-12-08",
+  "AR:stake-argentina1.net": "2026-12-08",
+  "AR:v10indumentaria.com": "2026-12-08",
+  "AT:aboutvienna.org": "2026-12-08",
+  "AT:affiliateguru.net": "2026-12-08",
+  "AT:austriawin24.at": "2026-12-08",
+  "AT:beste.wettanbieter-osterreich.net": "2026-12-08",
   "AT:casino-groups.com": "2026-12-08",
   "AT:casino.org": "2026-12-08",
+  "AT:casinocatspins.de": "2026-12-08",
+  "AT:catspinscasino777.com": "2026-12-08",
+  "AT:dientedeleon.ec": "2026-12-08",
+  "AT:freiepresse.de": "2026-12-08",
+  "AT:frida-beratung.org": "2026-12-08",
+  "AT:frohsinn-elsau.ch": "2026-12-08",
+  "AT:justincasino777.de": "2026-12-08",
+  "AT:koller-products.at": "2026-12-08",
   "AT:playagegaming.com": "2026-12-08",
+  "AT:rtl.de": "2026-12-08",
+  "AT:spengler-schoerghofer.at": "2026-12-08",
   "AT:wettformat.com": "2026-12-08",
+  "AU:affiliates-directory.com": "2026-12-08",
+  "AU:affiliates.playup.com": "2026-12-08",
+  "AU:algo-affiliates.com": "2026-12-08",
   "AU:aussiebet.com": "2026-12-08",
+  "AU:aussiecasinosguide.com": "2026-12-08",
+  "AU:australiangambling.net": "2026-12-08",
+  "AU:bestaustraliancasinosites.com": "2026-12-08",
   "AU:bestaustralianonlinepokies.com": "2026-12-08",
+  "AU:canberrawebsitedesignagency.com": "2026-12-08",
+  "AU:eastjourney.com.au": "2026-12-08",
+  "AU:flytonic.com": "2026-12-08",
+  "AU:gamblinginsider.com": "2026-12-08",
+  "AU:houseofhome.com.au": "2026-12-08",
+  "AU:kaspero.io": "2026-12-08",
+  "AU:mateswin.com": "2026-12-08",
   "AU:payid-pokies.net": "2026-12-08",
+  "AU:playagegaming.com": "2026-12-08",
+  "AU:pokie.inc": "2026-12-08",
+  "AU:terrigalpaddleboats.com.au": "2026-12-08",
+  "AU:turbostars.io": "2026-12-08",
+  "AU:verifiedpokies.com": "2026-12-08",
   "BA:uzmibonus.com": "2026-12-08",
   "BD:slotcatalog.com": "2026-12-08",
+  "BE:3snet.info": "2026-12-08",
+  "BE:algo-affiliates.com": "2026-12-08",
   "BE:belgischecasinos.be": "2026-12-08",
   "BE:betrouwbaar-casino.be": "2026-12-08",
+  "BE:biergildehetlindeke.be": "2026-12-08",
+  "BE:casinonieuws.nl": "2026-12-08",
+  "BE:gambling-affiliation.com": "2026-12-08",
+  "BE:gamingcommission.be": "2026-12-08",
+  "BE:gratiscasinospeelgeld.be": "2026-12-08",
   "BE:guidecasino.be": "2026-12-08",
+  "BE:kaspero.io": "2026-12-08",
+  "BE:legal500.com": "2026-12-08",
+  "BE:legale-kansspel-belgie.be": "2026-12-08",
+  "BE:mybookmakers.be": "2026-12-08",
+  "BE:omegabaars.be": "2026-12-08",
+  "BE:sigma.world": "2026-12-08",
+  "BE:softgamings.com": "2026-12-08",
   "BE:top10onlinecasino.be": "2026-12-08",
   "BG:gambl.com": "2026-12-08",
+  "BR:1xbetaffiliates.net": "2026-12-08",
   "BR:apostasesportivas24.com": "2026-12-08",
+  "BR:betdasorte7.com.br": "2026-12-08",
+  "BR:biografiadaarte.com.br": "2026-12-08",
+  "BR:blask.com": "2026-12-08",
+  "BR:borawin-brazil.net": "2026-12-08",
+  "BR:br4.bet.br": "2026-12-08",
+  "BR:dbbbetbr.com": "2026-12-08",
+  "BR:em.com.br": "2026-12-08",
+  "BR:f5solucoes.com": "2026-12-08",
+  "BR:gamblingngo.com": "2026-12-08",
+  "BR:matchingvisions.com.br": "2026-12-08",
+  "BR:melbets.com.br": "2026-12-08",
   "BR:melhoresapostasesportivas.com.br": "2026-12-08",
+  "BR:olhardigital.com.br": "2026-12-08",
+  "BR:playagegaming.com": "2026-12-08",
+  "BR:sigma.world": "2026-12-08",
   "BR:sitedeapostasonline.net": "2026-12-08",
+  "BR:strikingclub.com": "2026-12-08",
+  "BR:track360.io": "2026-12-08",
   "CA:bojoko.ca": "2026-12-08",
+  "CA:businessofapps.com": "2026-12-08",
+  "CA:canadalegalbetting.com": "2026-12-08",
+  "CA:canadaventure.news": "2026-12-08",
+  "CA:canbetting.ca": "2026-12-08",
+  "CA:casinoalpha.ca": "2026-12-08",
+  "CA:casinofolks.com": "2026-12-08",
+  "CA:globalhempassociation.org": "2026-12-08",
+  "CA:luckyislandfortune.com": "2026-12-08",
+  "CA:moreniche.com": "2026-12-08",
   "CA:ontariocasinos.com": "2026-12-08",
+  "CA:rg.org": "2026-12-08",
+  "CA:richads.com": "2026-12-08",
+  "CA:sankra-casino.ca": "2026-12-08",
+  "CA:sigma.world": "2026-12-08",
+  "CA:sportsbookmarketing.wiki": "2026-12-08",
+  "CA:sportslogic.ai": "2026-12-08",
+  "CA:statsdrone.com": "2026-12-08",
+  "CA:thehubrangsit.com": "2026-12-08",
+  "CA:thelawchamber.com": "2026-12-08",
+  "CA:topendsports.com": "2026-12-08",
+  "CA:track360.io": "2026-12-08",
   "CH:adtraction.com": "2026-12-08",
   "CH:aupavillon.ch": "2026-12-08",
+  "CH:casinoohnelizenz.ch": "2026-12-08",
+  "CH:esbk.admin.ch": "2026-12-08",
+  "CH:goldbach-law.ch": "2026-12-08",
+  "CH:laola1.at": "2026-12-08",
+  "CH:livepartners.ch": "2026-12-08",
+  "CH:online-casino-schweiz.org": "2026-12-08",
+  "CH:onlinespiele-blog.net": "2026-12-08",
+  "CH:pasino.ch": "2026-12-08",
+  "CH:postaffiliatepro.com": "2026-12-08",
+  "CH:rtl.de": "2026-12-08",
+  "CH:softswiss.com": "2026-12-08",
+  "CH:sportwettenvergleich.net": "2026-12-08",
+  "CH:swiss-casino-online.com": "2026-12-08",
+  "CH:vintaracpa.net": "2026-12-08",
+  "CH:wette.de": "2026-12-08",
+  "CH:wetten.com": "2026-12-08",
+  "CL:1win-sports.cl": "2026-12-08",
+  "CL:1winapp.cl": "2026-12-08",
+  "CL:afiliacion.jokerbet.es": "2026-12-08",
+  "CL:afiliapub.com": "2026-12-08",
+  "CL:albemarle.edu": "2026-12-08",
+  "CL:apuestas-chile.com": "2026-12-08",
+  "CL:betano-casino-cl.com": "2026-12-08",
+  "CL:casino-1win.cl": "2026-12-08",
+  "CL:chilecasinoguide.com": "2026-12-08",
+  "CL:chilenobet.com": "2026-12-08",
+  "CL:clubbrocado.com": "2026-12-08",
+  "CL:gamblinginsider.com": "2026-12-08",
+  "CL:igamingaffiliateprograms.com": "2026-12-08",
+  "CL:jugabetchile.com": "2026-12-08",
   "CL:lautimba.com": "2026-12-08",
+  "CL:mundodeportivo.com": "2026-12-08",
   "CL:oddschecker.com": "2026-12-08",
+  "CL:revistatrama.cl": "2026-12-08",
   "CL:rmads.io": "2026-12-08",
   "CL:slotify.gg": "2026-12-08",
   "CN:88net.co.uk": "2026-12-08",
   "CN:gamblingngo.com": "2026-12-08",
+  "CO:1win-casino-colombia.com.co": "2026-12-08",
+  "CO:1win-colombia.com.co": "2026-12-08",
+  "CO:affiliabet.com": "2026-12-08",
+  "CO:afiliacion.jokerbet.es": "2026-12-08",
+  "CO:afiliapub.com": "2026-12-08",
+  "CO:algo-affiliates.com": "2026-12-08",
+  "CO:betwinner-colombia.com": "2026-12-08",
+  "CO:codere-partners.com": "2026-12-08",
+  "CO:colombiacuidacolombia.com": "2026-12-08",
+  "CO:datoscolombia.com": "2026-12-08",
+  "CO:futbolred.com": "2026-12-08",
+  "CO:hierromat.com.uy": "2026-12-08",
+  "CO:highstakesguide.com": "2026-12-08",
   "CO:maxorgroup.com": "2026-12-08",
+  "CO:mybestfy.com": "2026-12-08",
+  "CO:novibetco.com": "2026-12-08",
+  "CO:playcasino.com": "2026-12-08",
+  "CO:stragostudio.com": "2026-12-08",
+  "CO:track360.io": "2026-12-08",
   "CW:affpaying.com": "2026-12-08",
   "CW:blockchain-ads.com": "2026-12-08",
+  "CW:bookmakers.bet": "2026-12-08",
+  "CW:curacaocasino.org": "2026-12-08",
+  "CW:gamblingaffiliatehub.com": "2026-12-08",
+  "CW:gamblinginsider.com": "2026-12-08",
+  "CW:igamingaffiliateprograms.com": "2026-12-08",
+  "CW:statsdrone.com": "2026-12-08",
+  "CW:thebettingcoach.com": "2026-12-08",
+  "CW:track360.io": "2026-12-08",
+  "CW:tribuna.com": "2026-12-08",
+  "CY:anapnew.gr": "2026-12-08",
+  "CY:betarades.gr": "2026-12-08",
+  "CY:betmarket.gr": "2026-12-08",
+  "CY:bookmakers.com.cy": "2026-12-08",
   "CY:casino.com": "2026-12-08",
+  "CY:casinocyprusonline.com": "2026-12-08",
+  "CY:clear-x.eu": "2026-12-08",
+  "CY:cyprusonlinecasinos.net": "2026-12-08",
+  "CY:el.johnnybet.com": "2026-12-08",
   "CY:foxbet.gr": "2026-12-08",
+  "CY:greek-players.com": "2026-12-08",
+  "CY:matchmoney.com.gr": "2026-12-08",
+  "CY:mse.com.cy": "2026-12-08",
+  "CY:onlinecasinocyprus.com": "2026-12-08",
+  "CY:philippoulaw.com": "2026-12-08",
+  "CY:stoiximatikesxenes.gr": "2026-12-08",
+  "CY:topbookmakers.com.cy": "2026-12-08",
   "CZ:bitcoinist.com": "2026-12-08",
   "CZ:casino-hex.cz": "2026-12-08",
+  "CZ:czech-casinos.com": "2026-12-08",
+  "CZ:gamblingindustrynews.com": "2026-12-08",
+  "CZ:hone.rest": "2026-12-08",
+  "CZ:italske-bistro.cz": "2026-12-08",
+  "CZ:newsbtc.com": "2026-12-08",
+  "CZ:partner.chance.cz": "2026-12-08",
+  "CZ:pizzalabpraha.cz": "2026-12-08",
+  "CZ:publero.com": "2026-12-08",
+  "CZ:stmsvs.cz": "2026-12-08",
+  "CZ:topnoaccountcasinos.com": "2026-12-08",
   "CZ:vip-grinders.com": "2026-12-08",
+  "CZ:webtrh.cz": "2026-12-08",
+  "DE:affiliate-casino.online-spielhallen.de": "2026-12-08",
+  "DE:algo-affiliates.com": "2026-12-08",
+  "DE:casinoaffiliateprogramm.de": "2026-12-08",
+  "DE:countercity.de": "2026-12-08",
+  "DE:gambl.com": "2026-12-08",
+  "DE:gpwa.org": "2026-12-08",
+  "DE:kaspero.io": "2026-12-08",
   "DE:legale-online-casinos.de": "2026-12-08",
   "DE:mysportwetten.de": "2026-12-08",
   "DE:mywettanbieter.de": "2026-12-08",
+  "DE:navcert.de": "2026-12-08",
+  "DE:onlinecasinosdeutschland.com": "2026-12-08",
+  "DE:postaffiliatepro.com": "2026-12-08",
+  "DE:rtl.de": "2026-12-08",
+  "DE:sigma.world": "2026-12-08",
+  "DE:tribuna.com": "2026-12-08",
+  "DE:wettanbieter.bet": "2026-12-08",
+  "DE:wettanbieter.de": "2026-12-08",
+  "DE:wette.de": "2026-12-08",
   "DK:bedrageri.com": "2026-12-08",
+  "DK:betbrothers.dk": "2026-12-08",
+  "DK:betlabel.games": "2026-12-08",
+  "DK:betxpert.com": "2026-12-08",
+  "DK:cabanon.dk": "2026-12-08",
+  "DK:casino-howto.com": "2026-12-08",
   "DK:casino.dk": "2026-12-08",
   "DK:casino24.dk": "2026-12-08",
+  "DK:casinodanmark.org": "2026-12-08",
+  "DK:casinolicensecheck.com": "2026-12-08",
   "DK:casinoonline.dk": "2026-12-08",
+  "DK:flytonic.com": "2026-12-08",
+  "DK:ghanaweb.com": "2026-12-08",
+  "DK:highstakesguide.com": "2026-12-08",
+  "DK:iclg.com": "2026-12-08",
+  "DK:ishockeybettingdk.com": "2026-12-08",
+  "DK:liceoernestocardenal.edu.co": "2026-12-08",
+  "DK:mygaminglicense.com": "2026-12-08",
+  "DK:playcasino.com": "2026-12-08",
+  "DK:sidekickc.com": "2026-12-08",
+  "DK:sidercasino.dk": "2026-12-08",
   "EC:maxorgroup.com": "2026-12-08",
   "EE:3s.info": "2026-12-08",
   "EE:affiliates.moolzy.com": "2026-12-08",
+  "EE:affiliatestonybet.com": "2026-12-08",
+  "EE:affpapa.com": "2026-12-08",
+  "EE:betpack.com": "2026-12-08",
+  "EE:betssongroupaffiliates.com": "2026-12-08",
+  "EE:casinofolks.com": "2026-12-08",
+  "EE:casinofreak.com": "2026-12-08",
+  "EE:flytonic.com": "2026-12-08",
+  "EE:gamingzion.com": "2026-12-08",
+  "EE:kasiinoekspert.ee": "2026-12-08",
+  "EE:n1.partners": "2026-12-08",
+  "EE:slotegrator.pro": "2026-12-08",
+  "EE:track360.io": "2026-12-08",
+  "EE:tracknow.io": "2026-12-08",
+  "EE:tribuna.com": "2026-12-08",
+  "EE:vivatbetaffiliates.com": "2026-12-08",
+  "ES:affiliabet.com": "2026-12-08",
+  "ES:affiliates.marcaapuestas.es": "2026-12-08",
+  "ES:afiliacion.jokerbet.es": "2026-12-08",
+  "ES:afiliados.sportium.es": "2026-12-08",
   "ES:apuestasonline.net": "2026-12-08",
+  "ES:apuestasregistro.com": "2026-12-08",
+  "ES:betlabel.games": "2026-12-08",
+  "ES:casino.divulgamat.net": "2026-12-08",
   "ES:casinos-online.es": "2026-12-08",
   "ES:casinosinternacionalesonline.com": "2026-12-08",
+  "ES:eldesmarque.com": "2026-12-08",
   "ES:espanapuestas.com": "2026-12-08",
+  "ES:findmyaff.com": "2026-12-08",
+  "ES:gambl.com": "2026-12-08",
+  "ES:mybestfy.com": "2026-12-08",
+  "ES:nostrabet.com": "2026-12-08",
+  "ES:olavivo.com": "2026-12-08",
+  "ES:playagegaming.com": "2026-12-08",
+  "ES:spinangaa.es": "2026-12-08",
+  "ES:stragostudio.com": "2026-12-08",
+  "ES:track360.io": "2026-12-08",
+  "ES:tribuna.com": "2026-12-08",
   "FI:bestcasinosites.net": "2026-12-08",
   "FI:bonusetu.com": "2026-12-08",
   "FI:casino.guru": "2026-12-08",
+  "FI:casinoinfofi.com": "2026-12-08",
+  "FI:fi.noviaffiliates.com": "2026-12-08",
+  "FI:hyvatkasinot.net": "2026-12-08",
+  "FI:ilman-rekisteroitymista.com": "2026-12-08",
+  "FI:kasinopartio.com": "2026-12-08",
+  "FI:kasinoseta.com": "2026-12-08",
+  "FI:nettikasinot-ilmanrekisteroitymista.fi": "2026-12-08",
+  "FI:nettikasinot.biz": "2026-12-08",
+  "FI:nettikasinot.media": "2026-12-08",
+  "FI:njordaffiliates.com": "2026-12-08",
+  "FI:paf.fi": "2026-12-08",
+  "FI:pelilisenssit.fi": "2026-12-08",
+  "FI:pelitietokone.com": "2026-12-08",
+  "FI:playagegaming.com": "2026-12-08",
+  "FI:rahapelit-netissa.com": "2026-12-08",
+  "FI:setunne.com": "2026-12-08",
+  "FI:sigma.world": "2026-12-08",
+  "FI:suomennettikasinot.com": "2026-12-08",
+  "FI:suomicasinot.fi": "2026-12-08",
+  "FI:uudetnettikasinot365.com": "2026-12-08",
+  "FI:veikkaa.com": "2026-12-08",
   "FR:bitcoin.com": "2026-12-08",
+  "FR:casinogratuits.org": "2026-12-08",
+  "FR:casinostakefrance.com": "2026-12-08",
+  "FR:fr-1win.com": "2026-12-08",
+  "FR:fr.linkedin.com": "2026-12-08",
+  "FR:france-uniquecasino.fr": "2026-12-08",
+  "FR:gambling-affiliation.com": "2026-12-08",
+  "FR:gamblinginsider.com": "2026-12-08",
   "FR:idsg.eu": "2026-12-08",
+  "FR:jeu-legal-france.fr": "2026-12-08",
+  "FR:linkedin.com": "2026-12-08",
+  "FR:parisportif.blog": "2026-12-08",
+  "FR:parissportif.org": "2026-12-08",
+  "FR:track360.io": "2026-12-08",
   "FR:tribuna.com": "2026-12-08",
+  "FR:unibetcasinofr.com": "2026-12-08",
+  "FR:westace.org": "2026-12-08",
+  "GB:aff.studio": "2026-12-08",
+  "GB:bams-digital.com": "2026-12-08",
+  "GB:betting.co.uk": "2026-12-08",
+  "GB:brandbing.com": "2026-12-08",
   "GB:casinodetective.co.uk": "2026-12-08",
+  "GB:casinohubreview.com": "2026-12-08",
+  "GB:casinotips.io": "2026-12-08",
+  "GB:covers.com": "2026-12-08",
+  "GB:flytonic.com": "2026-12-08",
+  "GB:gaffg.com": "2026-12-08",
+  "GB:gambl.com": "2026-12-08",
+  "GB:mr-gamble.com": "2026-12-08",
+  "GB:newslotssites.uk": "2026-12-08",
   "GB:online-slot.co.uk": "2026-12-08",
+  "GB:rame-riders.co.uk": "2026-12-08",
+  "GB:ratetop10casinouk.co.uk": "2026-12-08",
+  "GB:spinempireuk.com": "2026-12-08",
+  "GB:statsdrone.com": "2026-12-08",
+  "GB:takeads.com": "2026-12-08",
+  "GB:thepunterspage.com": "2026-12-08",
+  "GB:track360.io": "2026-12-08",
+  "GB:uk-aviator-game.com": "2026-12-08",
+  "GB:uk.linkedin.com": "2026-12-08",
   "GE:assuredbets.com": "2026-12-08",
   "GG:bvgroupaffiliates.com": "2026-12-08",
   "GG:casinofolks.com": "2026-12-08",
+  "GG:cazpoint.com": "2026-12-08",
+  "GG:gaffg.com": "2026-12-08",
+  "GG:gambleons.com": "2026-12-08",
+  "GG:gambling-affiliation.com": "2026-12-08",
+  "GG:holymolycasinosguernsey.com": "2026-12-08",
+  "GG:moreniche.com": "2026-12-08",
+  "GG:online.worldcasinodirectory.com": "2026-12-08",
+  "GG:rg.org": "2026-12-08",
+  "GG:richads.com": "2026-12-08",
+  "GG:sportsbookmarketing.wiki": "2026-12-08",
+  "GG:sportslogic.ai": "2026-12-08",
+  "GG:takedera.com": "2026-12-08",
+  "GG:track360.io": "2026-12-08",
+  "GG:tracknow.io": "2026-12-08",
   "GI:bestbettingsites.com": "2026-12-08",
+  "GI:bvgroupaffiliates.com": "2026-12-08",
+  "GI:casino-howto.com": "2026-12-08",
+  "GI:casinofolks.com": "2026-12-08",
+  "GI:cazpoint.com": "2026-12-08",
+  "GI:gaffg.com": "2026-12-08",
+  "GI:gbga.gi": "2026-12-08",
+  "GI:jinero.com": "2026-12-08",
+  "GI:mygaminglicense.com": "2026-12-08",
+  "GI:nightrush.com": "2026-12-08",
+  "GI:non-gamstop-betting.com": "2026-12-08",
+  "GI:playcasino.com": "2026-12-08",
+  "GI:shilohmbc.net": "2026-12-08",
+  "GI:superpartners.com": "2026-12-08",
+  "GI:wizardofodds.com": "2026-12-08",
+  "GI:zitadelleag.com": "2026-12-08",
   "GR:apati.info": "2026-12-08",
+  "GR:baccarat.net": "2026-12-08",
+  "GR:casino.com": "2026-12-08",
+  "GR:gamblingresearch.org": "2026-12-08",
+  "GR:gaming.thenationonlineng.net": "2026-12-08",
+  "GR:greececasinosonline.gr": "2026-12-08",
   "GR:hellascasinos.com": "2026-12-08",
   "GR:igambling.com": "2026-12-08",
+  "GR:krakenbet-greece.com": "2026-12-08",
+  "GR:mf-schechingen.de": "2026-12-08",
+  "GR:netbet.org": "2026-12-08",
+  "GR:newcasinosgreece.gr": "2026-12-08",
+  "GR:nynesti.gr": "2026-12-08",
+  "GR:onlinecasinogreece.co.com": "2026-12-08",
+  "GR:probiography.com": "2026-12-08",
+  "GR:sportsking.gr": "2026-12-08",
+  "GR:vantegris.com": "2026-12-08",
   "HR:uzmibonus.com": "2026-12-08",
   "HU:ggspin8.com": "2026-12-08",
   "HU:hltv.org": "2026-12-08",
+  "IE:affiliates.moolzy.com": "2026-12-08",
+  "IE:bettingaffiliate.com": "2026-12-08",
+  "IE:casinoalpha.ie": "2026-12-08",
+  "IE:casinofolks.com": "2026-12-08",
   "IE:casinospesialisten.net": "2026-12-08",
+  "IE:flytonic.com": "2026-12-08",
+  "IE:gaffg.com": "2026-12-08",
+  "IE:irishcasinosites.com": "2026-12-08",
   "IE:irishluck.ie": "2026-12-08",
+  "IE:irishlucky.com": "2026-12-08",
+  "IE:luckyislandspin.com": "2026-12-08",
+  "IE:n1.partners": "2026-12-08",
+  "IE:partners.1xbet.ie": "2026-12-08",
+  "IE:recreate.ie": "2026-12-08",
+  "IE:toffeeweb.com": "2026-12-08",
+  "IE:track360.io": "2026-12-08",
+  "IE:tracknow.io": "2026-12-08",
+  "IE:tribuna.com": "2026-12-08",
   "IM:askgamblers.com": "2026-12-08",
   "IM:casino-howto.com": "2026-12-08",
+  "IM:casinofolks.com": "2026-12-08",
+  "IM:gaffg.com": "2026-12-08",
+  "IM:gamblingaffiliatehub.com": "2026-12-08",
+  "IM:gamblingmaps.org": "2026-12-08",
+  "IM:im.linkedin.com": "2026-12-08",
+  "IM:manekicasino.com": "2026-12-08",
+  "IM:mercurytheme.com": "2026-12-08",
+  "IM:mr-gamble.com": "2026-12-08",
+  "IM:playcasino.com": "2026-12-08",
+  "IM:spyfall.app": "2026-12-08",
+  "IM:tech-insider.org": "2026-12-08",
+  "IM:track360.io": "2026-12-08",
+  "IM:tribuna.com": "2026-12-08",
   "IN:masterrummyplay.com": "2026-12-08",
   "IN:slotcatalog.com": "2026-12-08",
   "IN:thecoinrepublic.com": "2026-12-08",
   "IT:affidabile.org": "2026-12-08",
+  "IT:affiliation.bet": "2026-12-08",
+  "IT:betitaly.it": "2026-12-08",
+  "IT:blog.betaffiliation.com": "2026-12-08",
+  "IT:bottadiculo.it": "2026-12-08",
+  "IT:casinoitaliani.it": "2026-12-08",
+  "IT:citysdk.eu": "2026-12-08",
+  "IT:deally.eu": "2026-12-08",
+  "IT:gambling-affiliation.com": "2026-12-08",
+  "IT:imperialdeal.com": "2026-12-08",
+  "IT:migliori-casino-italiani.net": "2026-12-08",
+  "IT:monetizzando.it": "2026-12-08",
+  "IT:roimartin.com": "2026-12-08",
   "IT:scommesse.io": "2026-12-08",
   "IT:time2play.com": "2026-12-08",
+  "IT:tipstermanagement.it": "2026-12-08",
+  "IT:track360.io": "2026-12-08",
+  "IT:tribuna.com": "2026-12-08",
+  "IT:winnita1-casino.it.com": "2026-12-08",
   "JE:bestbettingnewjersey.com": "2026-12-08",
   "JE:betmaker.com": "2026-12-08",
+  "JE:betnj.com": "2026-12-08",
+  "JE:boydsbets.com": "2026-12-08",
+  "JE:casinoaffiliateusa.com": "2026-12-08",
+  "JE:casinofolks.com": "2026-12-08",
+  "JE:deucescracked.com": "2026-12-08",
+  "JE:foxsports.com": "2026-12-08",
+  "JE:gaffg.com": "2026-12-08",
+  "JE:gambling911.com": "2026-12-08",
+  "JE:gamblingindustrynews.com": "2026-12-08",
+  "JE:new-jersey-online-casinos.com": "2026-12-08",
+  "JE:nj.bet": "2026-12-08",
+  "JE:njgamingreport.com": "2026-12-08",
+  "JE:pickswise.com": "2026-12-08",
+  "JE:sportingnews.com": "2026-12-08",
+  "JE:sportslogic.ai": "2026-12-08",
+  "JE:thegameday.com": "2026-12-08",
+  "JE:track360.io": "2026-12-08",
   "KE:betstudy.com": "2026-12-08",
+  "KM:africasportsbetting.com": "2026-12-08",
   "KM:amanbrand.great-site.net": "2026-12-08",
   "KM:arabiancasino.org": "2026-12-08",
+  "KM:betrouwbaar-casino.be": "2026-12-08",
+  "KM:fr.kamabet.com": "2026-12-08",
+  "KM:gambl.com": "2026-12-08",
+  "KM:km.kamabet.com": "2026-12-08",
+  "KM:onlineslotsfinder.com": "2026-12-08",
+  "KM:parissportif.org": "2026-12-08",
+  "KM:piegaming.com": "2026-12-08",
+  "KM:qwealthreport.com": "2026-12-08",
+  "KM:tribuna.com": "2026-12-08",
   "MT:affiliatemalta.org": "2026-12-08",
+  "MT:affnook.com": "2026-12-08",
+  "MT:betpack.com": "2026-12-08",
+  "MT:bettegi.com": "2026-12-08",
+  "MT:casinosclub.com": "2026-12-08",
+  "MT:gamblerlive.com": "2026-12-08",
+  "MT:gamblingngo.com": "2026-12-08",
+  "MT:game.pred.app": "2026-12-08",
+  "MT:mgacasinoonline.com": "2026-12-08",
+  "MT:mraffiliate.com": "2026-12-08",
+  "MT:silentbet.com": "2026-12-08",
+  "MT:takedera.com": "2026-12-08",
+  "MT:timesofcasino.com": "2026-12-08",
+  "MT:timesofmalta.com": "2026-12-08",
+  "MT:track360.io": "2026-12-08",
   "MU:betaffiliation.com": "2026-12-08",
   "MU:cms.law": "2026-12-08",
+  "MU:commissionkings.ag": "2026-12-08",
+  "MU:competitioncommission.mu": "2026-12-08",
+  "MU:fiumauritius.org": "2026-12-08",
+  "MU:gambling-affiliation.com": "2026-12-08",
+  "MU:igamingaffiliateprograms.com": "2026-12-08",
+  "MU:lawstrust.com": "2026-12-08",
+  "MU:mra.mu": "2026-12-08",
+  "MU:oc24.ltd": "2026-12-08",
+  "MU:parissportif.org": "2026-12-08",
+  "MU:sigma.world": "2026-12-08",
+  "MU:tribuna.com": "2026-12-08",
+  "MU:williamhill.com": "2026-12-08",
+  "MX:affiliabet.com": "2026-12-08",
+  "MX:afiliacion.jokerbet.es": "2026-12-08",
+  "MX:afiliapub.com": "2026-12-08",
+  "MX:betano-casino.com.mx": "2026-12-08",
+  "MX:betmexico-casino.mx": "2026-12-08",
+  "MX:casino-online.mex.com": "2026-12-08",
+  "MX:focusgn.com": "2026-12-08",
+  "MX:gabrielivlev.com": "2026-12-08",
+  "MX:gambl.com": "2026-12-08",
+  "MX:gamblingngo.com": "2026-12-08",
+  "MX:help-mx.betmaster.com.mx": "2026-12-08",
+  "MX:mybestfy.com": "2026-12-08",
+  "MX:nostrabet.com": "2026-12-08",
   "MX:oddschecker.com": "2026-12-08",
+  "MX:opportimes.com": "2026-12-08",
+  "MX:piegaming.com": "2026-12-08",
+  "MX:practicas.siatlaxcala.gob.mx": "2026-12-08",
+  "MX:soloazar.com": "2026-12-08",
+  "MX:track360.io": "2026-12-08",
+  "MX:tuesday.tehuacan.gob.mx": "2026-12-08",
+  "MX:vanguardia.com": "2026-12-08",
   "NG:777score.com": "2026-12-08",
   "NG:betstudy.com": "2026-12-08",
   "NL:casinojager.com": "2026-12-08",
+  "NL:casinonieuws.nl": "2026-12-08",
   "NO:nett.casino": "2026-12-08",
   "NO:norgescasino.com": "2026-12-08",
   "NO:norskecasinosider.org": "2026-12-08",
@@ -3565,17 +7886,20 @@
   "SE:onlinepoker.se": "2026-12-08",
   "SE:sveacasino.se": "2026-12-08",
   "SG:cheetahbonus.com": "2026-12-08",
+  "SG:gamblingngo.com": "2026-12-08",
   "SG:thecoinrepublic.com": "2026-12-08",
   "US:actionnetwork.com": "2026-12-08",
   "US:casinomentor.com": "2026-12-08",
+  "US:covers.com": "2026-12-08",
+  "US:pickswise.com": "2026-12-08",
   "ZA:bojoko.com": "2026-12-08",
   "ZA:cheetahbonus.com": "2026-12-08",
   "ZA:chipy.com": "2026-12-08"
  },
  "publisher_scan": {
-  "candidates": 854,
-  "checked": 60,
-  "confirmed": 0,
+  "candidates": 378,
+  "checked": 378,
+  "confirmed": 25,
   "last_run": "2026-12-08"
  },
  "queries": {
@@ -3611,6 +7935,7 @@
   "MX:0": "2026-12-08 15:25"
  },
  "research_evidence": {},
+ "saved_publisher_replay": "2026-12-08",
  "tavily_budget": {
   "account_usage_at_start": 0,
   "limit": 1000,

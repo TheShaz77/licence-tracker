@@ -1,9 +1,7 @@
 {
-  "finished": "2026-12-08 17:02",
-  "sources_status": "igm_acceptance_affiliates: FAILED",
+  "finished": "2026-12-08 17:17",
+  "sources_status": "igm_acceptance_affiliates: ok (163 evidence entries)",
   "changes": 0,
-  "problems": [
-    "iGaming affiliate and B2B business evidence: igm_acceptance_affiliates took longer than 12 minutes; stopped (last list kept)"
-  ],
+  "problems": [],
   "warnings": []
 }
