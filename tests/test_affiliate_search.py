@@ -219,3 +219,36 @@ def test_public_ranked_publisher_directory_and_market_certificate():
     markup = ('<a href="https://publisher.test/"><img src="publisher.svg"></a>'
               f'<a href="{cert}">View QMRA Certificate</a>')
     assert qmra_publishers(markup, "https://qmra.eu/members/affiliates/")[cert]["markets"] == ["CA"]
+
+
+def test_saved_leads_replay_without_paid_search(tmp_path, monkeypatch):
+    from regtracker.sources import affiliate_publishers as publishers
+    from regtracker.sources.affiliate_web import save_state
+
+    config = {"markets": {"GG": "en", "US": "en", "IE": "en", "PA": "es"},
+              "search_all_markets": True, "publisher_checks_per_run": 1}
+    ctx = Context({}, Mock(), "2026-12-08", tmp_path, {"PA"}, logging.getLogger("test"),
+                  allowed_jurisdictions={"GG", "US"})
+    url = "https://review.test/"
+    leads = {"review.test": {"score": 1, "title": "Publisher", "url": url, "query": "casino reviews"},
+             "register.test": {"score": 3, "title": "Register", "url": "https://register.test/register",
+                               "query": "casino reviews"}}
+    save_state(tmp_path, {"markets": {"GG": leads}, "tavily_budget": {"month": "2026-12", "reserved": 30}})
+    monkeypatch.setenv("TAVILY_API_KEY", "unused")
+    discover_web(ctx, config)
+    assert not ctx.session.method_calls
+    markup = ('<p>We earn commission from casinos.</p><p>Players register through our links.</p>'
+              '<p>We review sites for US players.</p><p>We serve Irish players.</p><p>Readers in Panama.</p>')
+    site = Mock()
+    site.read.return_value = (url, markup)
+    monkeypatch.setattr(publishers, "PublicPublisherClient", lambda _: site)
+    rows = publishers.verified_publishers(ctx, config, {}, "test")
+    assert list(rows) == ["test:publisher:review.test:US"]
+    state = load_state(tmp_path)
+    assert state["tavily_budget"]["reserved"] == 30
+    assert list(state["research_evidence"]) == ["test:publisher:review.test:IE"]
+    assert state["saved_publisher_replay"] == ctx.today
+    assert set(state["publisher_assessments"]["review.test"]["markets"]) == {"US", "IE"}
+    reviews = {row[1]: row[3] for row in search_tabs(ctx, [], config)["Affiliate leads"][1:]}
+    assert "Search market unconfirmed" in reviews["Publisher"]
+    assert reviews["Register"] == "Manual review required"
