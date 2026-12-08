@@ -188,6 +188,10 @@ def test_direct_disclosure_requires_paid_gambling_referrals_and_market_evidence(
     assert result["markets"]["IE"]["basis"] == "Publisher-stated target market"
     assert not market_evidence("<p>New Jersey players use this service.</p>", "JE")
     assert market_evidence('<a href="/">USA - New Jersey</a>', "US")
+    assert not market_evidence("<li>US Players: Not Accepted</li>", "US")
+    assert not market_evidence("<p>For Ontario users, visit BetGuard and ConnexOntario.</p>", "CA")
+    assert not affiliate_publishers.audience_markets("<p>UK residents have certain rights.</p>", {"GB"}, "https://site.test/privacy/")
+    assert market_evidence("<h1>Best New Jersey Sports Betting Sites</h1>", "US")
     assert commission_trigger("<p>We receive a commission from sportsbooks.</p>"
                               "<p>Readers register through our links at a partner casino.</p>")
     assert not commission_trigger("<p>We receive a flat fee for placements.</p>"
