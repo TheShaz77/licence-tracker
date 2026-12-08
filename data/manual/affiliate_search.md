@@ -38,6 +38,12 @@ The direct search covers businesses outside both directories.
   describe operator payments under tracked referral agreements. These rows
   identify the Dutch target market and cite the individual certificate. They
   leave the specific payment model and legal domicile unspecified.
+- The [iGaming Industry publisher directory](https://igamingindustry.org/portals/)
+  is scanned even when no search API key is available. Only its publisher
+  profiles are collected. The tracker carries over the publisher's displayed
+  market as a research hint and keeps the last complete scan on an outage.
+  Publishers already represented for the same market are skipped in the queue.
+  Review each candidate's own disclosures before publishing it as an affiliate.
 - The optional Tavily search rotates across the markets in
   `sources.igm_acceptance_affiliates.web_search.markets`. It searches in the
   configured language for direct disclosures, comparison and editorial sites,
@@ -47,11 +53,10 @@ The direct search covers businesses outside both directories.
   It gives each market an initial pass before starting the next type of search.
   Set the repository Actions secret `TAVILY_API_KEY` to enable this part of
   the search. Each normal refresh requests up to 24 basic searches.
-- **Affiliate search coverage** shows qualified entries, the web review queue
-  size, completed search queries, and markets outside the tracker’s current
-  scope. **Affiliate leads** lists open web leads plus the remaining directory
-  and vendor leads. Query location is a research hint and needs independent
-  support from the business’s public location or a stated target market.
+- **Affiliate search coverage** shows qualified entries, publisher-directory
+  candidates, completed web queries, and markets outside the tracker’s
+  current scope. **Affiliate leads** lists open web, directory and vendor leads.
+  Confirm a market using the publisher’s disclosure or other primary evidence.
 - For a web lead, inspect the disclosure for who earns the commission, what
   the referred player does, and which third-party gambling operator receives
   the player. Record an evidenced market and the primary source URL in

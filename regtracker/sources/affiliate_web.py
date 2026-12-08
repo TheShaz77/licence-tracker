@@ -13,7 +13,7 @@ import requests
 
 from ..countries import COUNTRY_NAMES
 from ..model import norm_key
-from .affiliate_search import publisher_host
+from .affiliate_search import PORTAL_QUEUE, publisher_host, qmra_market
 
 SEARCH_URL = "https://api.tavily.com/search"
 STATE = "state/affiliate_web.json"
@@ -204,26 +204,52 @@ def search_tabs(ctx, records: list, settings: dict) -> dict:
     qualified = Counter(r["jurisdiction"] for r in records
                         if (r.get("extra") or {}).get("vertical") == "Affiliates")
     coverage = [["Country / market", "Qualified entries", "Web leads to verify", "Search queries checked",
-                 "Search queries planned", "Last web search (UTC)", "Web search status"]]
+                 "Search queries planned", "Last web search (UTC)", "Web search status",
+                 "Publisher directory leads to verify"]]
     review = [["Search market", "Candidate", "Evidence to inspect", "Research status", "Discovery query"]]
     allowed = targets(settings, ctx.allowed_jurisdictions, ctx.excluded_countries)
+    portal_leads = _portal_leads(ctx, records, allowed)
+    portal_counts = Counter(code for code, _, _ in portal_leads)
     for code in sorted(settings.get("markets", {}), key=lambda c: COUNTRY_NAMES.get(c, c)):
         name = COUNTRY_NAMES.get(code, code)
         if code not in allowed:
-            coverage.append([name, qualified[code], 0, 0, 0, "", "Outside the tracker’s current jurisdiction scope"])
+            coverage.append([name, qualified[code], 0, 0, 0, "", "Outside the tracker’s current jurisdiction scope", 0])
             continue
         leads = [(identity, r) for identity, r in state.get("markets", {}).get(code, {}).items()
                  if (code, identity) not in seen]
         checks = [date for task, date in state.get("queries", {}).items() if task.startswith(code + ":")]
         coverage.append([name, qualified[code], len(leads), len(checks), len(search_tasks({code: allowed[code]})),
                          max(checks, default=""),
-                         state.get("provider", "Awaiting first search")])
+                         state.get("provider", "Awaiting first search"), portal_counts[code]])
         for _, lead in sorted(leads, key=lambda item: (-item[1]["score"], item[0])):
             review.append([name, lead["title"], lead["url"],
                            "Check paid referral evidence" if lead["score"] == 3 else "Check business role",
                            lead["query"]])
     _append_directory_leads(ctx, records, review, allowed)
+    review.extend([COUNTRY_NAMES.get(code, "Market to verify"), name, listing,
+                   "Check paid referral and market evidence", "iGaming Industry publisher directory"]
+                  for code, name, listing in portal_leads)
     return {"Affiliate search coverage": coverage, "Affiliate leads": review}
+
+
+def _portal_leads(ctx, records, allowed):
+    try:
+        candidates = json.loads((ctx.data_dir / "debug" / PORTAL_QUEUE).read_text())
+    except (OSError, ValueError):
+        return []
+    known = {(row["jurisdiction"], identity)
+             for row in records if (row.get("extra") or {}).get("vertical") == "Affiliates"
+             for identity in (publisher_host(row.get("website") or ""), norm_key(row["name"]))
+             if identity}
+    leads = []
+    for row in candidates:
+        for code in row["markets"] or [""]:
+            if code and code not in allowed:
+                continue
+            if (code, row["domain"]) in known or (code, norm_key(row["name"])) in known:
+                continue
+            leads.append((code, row["name"], row["listing"]))
+    return leads
 
 
 def _append_directory_leads(ctx, records: list, review: list, allowed: dict) -> None:
@@ -248,6 +274,9 @@ def _append_directory_leads(ctx, records: list, review: list, allowed: dict) -> 
                 continue
             if code == "US" and norm_key(row["name"]) in american:
                 continue
+            market = qmra_market(link) if source == "QMRA" else code
+            if market and market not in allowed:
+                continue
             name = row.get("name") or urlsplit(link).path.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
-            review.append([COUNTRY_NAMES.get(code, "Market to verify"), name, link,
+            review.append([COUNTRY_NAMES.get(market, "Market to verify"), name, link,
                            "Check paid referral evidence", source])

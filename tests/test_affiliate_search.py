@@ -4,7 +4,7 @@ from unittest.mock import Mock
 
 import requests
 
-from regtracker.sources.affiliate_search import kva_publisher
+from regtracker.sources.affiliate_search import PORTALS, PORTAL_QUEUE, discover_portal_leads, kva_publisher
 from regtracker.sources.affiliate_web import discover_web, load_state, result_leads, search_tabs, search_tasks, targets
 from regtracker.sources.base import Context
 
@@ -67,3 +67,40 @@ def test_search_keeps_progress_and_open_leads_without_promoting_them(tmp_path, m
     tabs = search_tabs(ctx, [], settings)
     assert tabs["Affiliate search coverage"][2][1:4] == [0, 1, 1]
     assert tabs["Affiliate leads"][1][2] == "https://example.nl/disclosure"
+
+
+def test_public_publisher_discovery_uses_market_hints_and_keeps_complete_queue(tmp_path, monkeypatch):
+    from regtracker.sources import affiliate_search
+
+    first = '<link rel="next" href="/portals/page/2/" />'
+    first += ('<div class="row"><h3><a href="/portals/example/">Example Sports Media</a></h3>'
+              '<div class="tags"><a href="/market/united-kingdom/">United Kingdom</a>'
+              '<a href="/market/sweden/">Sweden</a></div>'
+              '<span class="igi-site-plain">example.co.uk</span></div>')
+    second = ('<div class="row"><h3><a href="/portals/news/">Example News</a></h3>'
+              '<div class="tags"><a href="/market/international/">International</a></div>'
+              '<a class="igi-site-link" href="https://example.net/">example.net</a></div>'
+              '<div class="row"><h3><a href="/affiliate-programs/operator/">Operator</a></h3></div>')
+    session = Mock()
+    session.get.side_effect = [Mock(status_code=200, content=first.encode()),
+                               Mock(status_code=200, content=second.encode())]
+    monkeypatch.setattr(affiliate_search, "robots_allowed", lambda *_: True)
+    monkeypatch.setattr(affiliate_search, "RateLimiter", lambda *_: Mock())
+    ctx = Context({}, session, "2026-12-08", tmp_path, {"SE"}, logging.getLogger("affiliate-test"),
+                  allowed_jurisdictions={"GB", "SE"})
+    discover_portal_leads(ctx)
+    path = tmp_path / "debug" / PORTAL_QUEUE
+    assert [row["name"] for row in json.loads(path.read_text())] == ["Example Sports Media", "Example News"]
+    assert session.get.call_args.args[0] == PORTALS + "page/2/"
+    settings = {"markets": {"GB": "en", "SE": "sv"}}
+    tabs = search_tabs(ctx, [], settings)
+    assert tabs["Affiliate search coverage"][1][-1] == 0
+    assert tabs["Affiliate search coverage"][2][-1] == 1
+    assert [row[0] for row in tabs["Affiliate leads"][1:]] == ["United Kingdom", "Market to verify"]
+    qualified = [{"name": "Existing name", "jurisdiction": "GB", "website": "https://www.example.co.uk/",
+                  "extra": {"vertical": "Affiliates"}}]
+    assert len(search_tabs(ctx, qualified, settings)["Affiliate leads"]) == 2
+    baseline = path.read_bytes()
+    session.get.side_effect = [Mock(status_code=200, content=first.encode()), Mock(status_code=503)]
+    discover_portal_leads(ctx)
+    assert path.read_bytes() == baseline and ctx.source_warnings
