@@ -59,6 +59,7 @@ def test_search_keeps_progress_and_open_leads_without_promoting_them(tmp_path, m
     ]}
     session = Mock()
     session.post.return_value = response
+    session.get.return_value.json.return_value = {"account": {"plan_usage": 0, "plan_limit": 1000, "paygo_usage": None}}
     ctx = Context({}, session, "2026-12-04", tmp_path, set(), logging.getLogger("affiliate-test"),
                   now="2026-12-04 10:00")
     monkeypatch.setenv("TAVILY_API_KEY", "test-key")
@@ -76,6 +77,32 @@ def test_search_keeps_progress_and_open_leads_without_promoting_them(tmp_path, m
     tabs = search_tabs(ctx, [], settings)
     assert tabs["Affiliate search coverage"][2][1:4] == [0, 1, 1]
     assert tabs["Affiliate leads"][1][2] == "https://example.nl/disclosure"
+
+
+def test_tavily_monthly_credit_limit(tmp_path, monkeypatch):
+    monkeypatch.setenv("TAVILY_API_KEY", "test-key")
+    monkeypatch.delenv("BRAVE_SEARCH_API_KEY", raising=False)
+    settings = {"markets": {"CA": "en"}, "queries_per_run": 3}
+    session = Mock()
+    ctx = Context({}, session, "2026-12-31", tmp_path, set(), logging.getLogger("affiliate-test"))
+    account = {"plan_usage": 999, "plan_limit": 1500, "paygo_usage": 0}
+    session.get.return_value.json.return_value = {"account": account}
+    session.post.side_effect = requests.Timeout()
+    discover_web(ctx, settings)
+    discover_web(ctx, settings)
+    assert session.post.call_count == 1
+    assert load_state(tmp_path)["tavily_budget"]["reserved"] == 1000
+    assert session.post.call_args.kwargs["json"]["search_depth"] == "basic"
+    ctx.today = "2027-01-01"
+    account["plan_usage"] = 0
+    session.post.side_effect = None
+    session.post.return_value.json.return_value = {"results": []}
+    discover_web(ctx, settings)
+    assert session.post.call_count == 4
+    assert load_state(tmp_path)["tavily_budget"]["reserved"] == 3
+    del account["plan_usage"]
+    discover_web(ctx, settings)
+    assert session.post.call_count == 4
 
 
 def test_public_publisher_discovery_uses_market_hints_and_keeps_complete_queue(tmp_path, monkeypatch):
