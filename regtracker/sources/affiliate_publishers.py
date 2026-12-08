@@ -4,7 +4,7 @@ from __future__ import annotations
 import html
 import json
 import re
-from collections import Counter
+from functools import lru_cache
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
@@ -18,11 +18,11 @@ from .affiliate_public_http import PublicPublisherClient, _origin
 from .affiliate_search import AFFPAPA_QUEUE, PORTAL_QUEUE, _LINKS, _visible, publisher_host
 from .affiliate_web import CREATOR_SITES, load_state, research_targets, save_state, targets
 
-_TRIGGER = r"register|sign[ -]?up|open.{0,12}account|deposit|registr|inscri|cadast|tallet|rekister|aanmeld"
+_TRIGGER = r"register|sign[ -]?up|(?:open|create).{0,12}account|place (?:a |their )?bets?\b|join (?:a|an|the|our partner) (?:sportsbook|casino)|deposit|registr|inscri|cadast|tallet|rekister|aanmeld"
 _LINK = r"\blinks?\b|länkar|lenk|länk|nuor|enlace|liens?|pautas?|verwijz"
 _OPERATOR = r"bookmak|sportsbook|betting operator|gambling operator|casino|kasino|cazino|spelbolag|spillselskap|wettanbiet|apuest|apostas|scommess|pariuri"
 _PAY = re.compile(
-    r"\bwe\s+(?:(?:may|can|will|also|sometimes|typically)\s+)*(?:earn|receive|get|are paid)\b"
+    r"\bwe\s+(?:(?:may|might|can|will|also|sometimes|typically)\s+)*(?:earn|receive|get|are paid)\b"
     r".{0,55}?(?:commission|referral fee|revenue share|compensation|CPA)"
     r"|wir\s+(?:können\s+)?(?:erhalten|verdienen).{0,35}provision"
     r"|(?:recibimos|ganamos|podemos recibir).{0,36}comisi[oó]n"
@@ -71,30 +71,72 @@ def commission_trigger(markup: str) -> str:
     if _NEGATIVE.search(_visible(markup)):
         return ""
     blocks = [_visible(value) for value in _BLOCK.findall(markup)]
-    for first, following in zip(blocks, blocks[1:] + [""]):
-        if not _PAY.search(first):
+    for index, block in enumerate(blocks):
+        if (len(block) > 650 or not _PAY.search(block)
+                or re.search(r"\b(?:no|zero|without) (?:a |any )?(?:commission|compensation)|non.commission", block, re.I)):
             continue
-        detail = first + " " + following
-        if (len(first) <= 650 and len(detail) <= 1200
-                and re.search(_TRIGGER, first, re.I) and re.search(_LINK, first, re.I)
-                and re.search(_OPERATOR, detail, re.I)):
-            return "Commission on qualifying player actions through referral links"
+        # Require the action and the referral mechanism together. Adjacent disclosure
+        # paragraphs may explain how the commission mentioned by the publisher arises.
+        for other in (block, *blocks[max(0, index - 1):index], *blocks[index + 1:index + 2]):
+            detail = block if other == block else block + " " + other
+            if len(detail) > 1200 or re.search(r"retail|amazon|merchandise|flat.fee|not (?:paid|compensated)", detail, re.I):
+                continue
+            if (re.search(_TRIGGER, other, re.I) and re.search(_LINK, other, re.I)
+                    and re.search(_OPERATOR, detail, re.I)):
+                return "Commission on qualifying player actions through referral links"
     return ""
 
 
+_AUDIENCE = r"players|readers|bettors|residents|users|spelare|spillere|Spieler|jugadores|jogadores|joueurs|giocatori|graczy"
+_RESTRICTED = re.compile(r"\b(?:unavailable|blocked|prohibited|excluded|outside|ineligible|restricted|"
+                         r"except|cannot|illegal)\b|(?:do|does|can|are|is) not|not (?:for|available)", re.I)
+_REGION = {"US": ("New Jersey", "Pennsylvania", "Michigan", "Connecticut", "West Virginia"),
+           "CA": ("Ontario",)}
+_COUNTRY_LABELS = {"US": ("USA", "US", "United States"), "CA": ("Canada",)}
+_LOCALE_LABELS = {(country.casefold(), region.casefold()): code
+                  for code, regions in _REGION.items() for region in regions for country in _COUNTRY_LABELS[code]}
+
+
+@lru_cache(maxsize=4)
+def _audience_patterns(codes):
+    places = {}
+    for code in codes:
+        name = re.escape(COUNTRY_NAMES[code])
+        places[code] = "|".join((name, *_MARKET_WORDS.get(code, ()), *_REGION.get(code, ())))
+    # Long names first so "New Jersey" is consumed before a search can match "Jersey".
+    groups = "|".join(f"(?P<{code}>{places[code]})" for code in sorted(places, key=lambda c: -len(places[c])))
+    return (re.compile(rf"\b(?:{groups})\s+(?:{_AUDIENCE})\b", re.I),
+            re.compile(rf"\b(?:{_AUDIENCE})\s+(?:in|from|based in|en|em|i|z|de)\s+(?:{groups})\b", re.I))
+
+
+def audience_markets(markup, codes):
+    clean = _IGNORED.sub("", markup)
+    matches = {}
+    for _, label in _LINKS.findall(clean):
+        text = _visible(label)
+        parts = re.split(r"\s*[-–—:/|]\s*", text.casefold(), maxsplit=1)
+        code = _LOCALE_LABELS.get(tuple(parts))
+        if code and code in codes:
+            matches[code] = text
+    if not codes:
+        return matches
+    patterns = _audience_patterns(tuple(sorted(codes)))
+    # Bound the context by HTML block as well as sentence, so navigation is not
+    # joined to editorial copy or to the next jurisdiction's restrictions.
+    for part in re.split(r"</(?:p|li|h[1-6]|div|section)>", clean, flags=re.I):
+        for sentence in re.split(r"(?<=[.!?])\s+", _visible(part)):
+            if len(sentence) > 600 or _RESTRICTED.search(sentence):
+                continue
+            for pattern in patterns:
+                for hit in pattern.finditer(sentence):
+                    if hit.lastgroup == "JE" and re.search(r"New\s+$", sentence[:hit.start()], re.I):
+                        continue
+                    matches.setdefault(hit.lastgroup, hit.group())
+    return matches
+
+
 def market_evidence(markup: str, code: str) -> bool:
-    clean = _visible(_IGNORED.sub("", markup))
-    name = COUNTRY_NAMES[code]
-    inhabitants = "|".join(_MARKET_WORDS.get(code, (re.escape(name),)))
-    users = r"players|readers|bettors|residents|users|spelare|spillere|Spieler|jugadores|jogadores|joueurs|giocatori|graczy"
-    for sentence in re.split(r"(?<=[.!?])\s+", clean):
-        if len(sentence) > 600 or re.search(r"\b(?:unavailable|blocked|prohibited|excluded|only outside)\b"
-                                             r"|(?:do|does) not (?:accept|serve|target)", sentence, re.I):
-            continue
-        if re.search(rf"\b(?:{inhabitants})\s+(?:{users})\b|\b(?:{users})\s+"
-                     rf"(?:in|from|based in|en|em|i|z|de)\s+{re.escape(name)}\b", sentence, re.I):
-            return True
-    return False
+    return code in audience_markets(markup, {code})
 
 
 def proof_links(markup: str, base: str) -> list[str]:
@@ -124,159 +166,141 @@ def _read_queue(data_dir: Path, filename: str):
         return []
 
 
-def publisher_candidates(ctx, settings: dict, web_state: dict) -> dict:
+def publisher_candidates(ctx, settings, state, replay):
     markets = research_targets(settings, ctx.allowed_jurisdictions, ctx.excluded_countries)
-    candidates = {}
+    sites = {}
+    def add(code, url, name="", certificate=""):
+        try:
+            host = _origin(url).removeprefix("www.")
+        except (ValueError, UnicodeError):
+            return
+        if code not in markets or host in {*CREATOR_SITES, "reddit.com", "wikipedia.org"}:
+            return
+        parsed = urlsplit(url)
+        if _TRACKING_PATH.search(parsed.path):
+            return
+        url = urlunsplit(parsed._replace(query="", fragment=""))
+        site = sites.setdefault(host, {"host": host, "urls": [], "hints": set(), "certificates": {}})
+        site["hints"].add(code)
+        if url not in site["urls"]:
+            site["urls"].append(url)
+        if certificate:
+            site["certificates"][code] = (name, certificate)
+
+    for code, rows in state.get("markets", {}).items():
+        for lead in rows.values():
+            add(code, lead["url"])
+    saved_hosts = set(sites)
     for filename, certified in (("qmra_affiliate_leads.json", True), (PORTAL_QUEUE, False), (AFFPAPA_QUEUE, False)):
         for row in _read_queue(ctx.data_dir, filename):
-            for code in row.get("markets", []):
-                if code in markets and row.get("website"):
-                    _add_candidate(candidates, code, row["name"], row["website"],
-                                   row["listing"] if certified else "")
-    for code, rows in web_state.get("markets", {}).items():
-        if code in markets:
-            for lead in rows.values():
-                if lead["score"] >= 2:
-                    _add_candidate(candidates, code, lead["title"], lead["url"], "")
-    return candidates
+            if row.get("website"):
+                for code in row.get("markets", []):
+                    add(code, row["website"], row["name"], row["listing"] if certified else "")
+    return {host: s for host, s in sites.items() if not replay or host in saved_hosts}
 
 
-def _add_candidate(candidates: dict, code: str, name: str, url: str, certificate: str) -> None:
-    try:
-        host = _origin(url).removeprefix("www.")
-    except (ValueError, UnicodeError):
-        return
-    if host in {*CREATOR_SITES, "reddit.com", "facebook.com", "x.com", "wikipedia.org"}:
-        return
-    parsed = urlsplit(url)
-    if _TRACKING_PATH.search(parsed.path):
-        return
-    url = urlunsplit(parsed._replace(query="", fragment=""))
-    identity = f"{code}:{host}"
-    if identity not in candidates:
-        candidates[identity] = {"code": code, "host": host, "name": name, "url": url, "certificate": certificate}
-    candidate = candidates[identity]
-    if url not in candidate.setdefault("urls", []):
-        candidate["urls"].append(url)
-
-
-def check_candidate(candidate: dict, source: str, today: str) -> Record | None:
-    code = candidate["code"]
-    url = candidate["url"]
-    web = PublicPublisherClient(url)
-    parsed = urlsplit(url)
-    home = urlunsplit((parsed.scheme, parsed.netloc, "/", "", ""))
-    pending = list(dict.fromkeys([*candidate["urls"][:2], home]))
-    resolved = set()
-    proof = None
-    market_url = candidate["certificate"]
-    for _ in range(5):
+def assess_publisher(site, codes, today):
+    seeds = sorted(site["urls"], key=lambda url: not _STRONG_PATH.search(url))
+    parsed = urlsplit(seeds[0])
+    pending = list(dict.fromkeys([*seeds, urlunsplit((parsed.scheme, parsed.netloc, "/", "", ""))]))
+    read = set()
+    role_url = ""
+    markets = {code: {"url": cert, "basis": "QMRA-certified target market", "text": "", "name": name}
+               for code, (name, cert) in site["certificates"].items()}
+    pages = 0
+    web = PublicPublisherClient(seeds[0])
+    for _ in range(len(pending) + 4):
         if not pending:
             break
         address = pending.pop(0)
-        if address in resolved:
+        if address in read:
             continue
-        resolved.add(address)
+        read.add(address)
         page = web.read(address)
         if not page:
             continue
         actual, markup = page
-        resolved.add(actual)
-        if not market_url and market_evidence(markup, code):
-            market_url = actual
-        if not proof and (trigger := commission_trigger(markup)):
-            proof = actual, trigger
-        if proof and market_url:
-            break
-        pending.extend(link for link in proof_links(markup, actual)[:3] if link not in resolved and link not in pending)
-    if not proof or not market_url:
-        return None
-    evidence_url, trigger = proof
-    status = "Publisher identifies a paid referral relationship"
-    basis = "QMRA-certified target market" if candidate["certificate"] else "Publisher-stated target market"
-    host = candidate["host"]
-    name = candidate["name"].strip()[:120]
-    if not name or not candidate["certificate"]:
-        # Display the publisher domain for search-derived leads: result titles can be individual articles.
-        name = host
-    return Record(
-        key=f"{source}:publisher:{host}:{code}", source=source, jurisdiction=code, name=name,
-        regulator="", active=True, status_detail=status, website=url,
-        licence_type="No gambling licence recorded",
-        extra={"vertical": "Affiliates", "igaming_category": "Affiliate", "affiliate_feed": "publisher_disclosure",
-               "compensation": "Referral commission (model unspecified)", "jurisdiction_basis": basis,
-               "role_evidence": f"{trigger}. Market evidence: {market_url}",
-               "role_evidence_link": evidence_url, "market_evidence_link": market_url,
-               "evidence_checked": today, "igaming_evidence_only": True},
-    )
+        read.add(actual)
+        pages += 1
+        if not role_url and commission_trigger(markup):
+            role_url = actual
+        for code, text in audience_markets(markup, codes).items():
+            markets.setdefault(code, {"url": actual, "basis": "Publisher-stated target market",
+                                      "text": text, "name": ""})
+        if not role_url or not markets:
+            pending.extend(link for link in proof_links(markup, actual)[:3] if link not in read and link not in pending)
+    if not pages:
+        status = "Publisher pages unavailable"
+    elif not role_url:
+        status = "Paid player referral evidence unconfirmed"
+    elif not markets:
+        status = "Paid referrals verified; target market unconfirmed"
+    else:
+        status = "Paid referrals and target market verified"
+    return {"checked": today, "pages_read": pages, "status": status, "role_url": role_url, "markets": markets}
 
 
 def verified_publishers(ctx, settings: dict, records: dict, source: str) -> dict[str, Record]:
-    """Rotate publisher checks by market and retain prior evidence through transient outages."""
+    """Review a publisher once and publish each independently supported, eligible market."""
     state = load_state(ctx.data_dir)
-    markets = targets(settings, ctx.allowed_jurisdictions, ctx.excluded_countries)
-    counts = Counter(r.jurisdiction for r in records.values())
-    known = {(r.jurisdiction, identifier)
-             for r in records.values()
-             for identifier in (publisher_host(r.website), norm_key(r.name)) if identifier}
-    prior = {key: Record(**{k: v for k, v in row.items() if k in Record.__dataclass_fields__})
-             for key, row in load_snapshot(ctx.data_dir, source).items()
-             if row["jurisdiction"] in markets and (row.get("extra") or {}).get("affiliate_feed") == "publisher_disclosure"
-             and (row["jurisdiction"], publisher_host(row.get("website", ""))) not in known
-             and (row["jurisdiction"], norm_key(row["name"])) not in known}
-    candidates = publisher_candidates(ctx, settings, state)
-    for r in prior.values():
-        _add_candidate(candidates, r.jurisdiction, r.name, r.website, "")
-    checks = state.setdefault("publisher_checks", {})
+    replay = bool(state.get("markets")) and not state.get("saved_publisher_replay")
+    sites = publisher_candidates(ctx, settings, state, replay)
     research = research_targets(settings, ctx.allowed_jurisdictions, ctx.excluded_countries)
-    research_evidence = {key: value for key, value in state.get("research_evidence", {}).items()
-                         if value["jurisdiction"] in research}
-    for key, value in list(research_evidence.items()):
-        if value["jurisdiction"] in markets:
-            jurisdiction = value["jurisdiction"]
-            if (jurisdiction, publisher_host(value["website"])) not in known:
-                prior[key] = Record(**{k: v for k, v in value.items() if k in Record.__dataclass_fields__})
-            del research_evidence[key]
+    publishing = targets(settings, ctx.allowed_jurisdictions, ctx.excluded_countries)
+    known = {(r.jurisdiction, identifier) for r in records.values()
+             for identifier in (publisher_host(r.website), norm_key(r.name)) if identifier}
+    prior = {**state.get("research_evidence", {}), **load_snapshot(ctx.data_dir, source)}
+    evidence = {k: row for k, row in prior.items()
+                if row["jurisdiction"] in research and row.get("extra", {}).get("affiliate_feed") == "publisher_disclosure"}
+    assessments = state.setdefault("publisher_assessments", {})
+    checks = state.setdefault("publisher_checks", {})
     fresh_after = (date.fromisoformat(ctx.today) - timedelta(days=21)).isoformat()
-    # Check a new candidate in each lower-coverage market before spending a second slot there.
-    grouped = {}
-    for key, candidate in sorted(candidates.items(), key=lambda item: checks.get(item[0], "")):
-        code = candidate["code"]
-        if (checks.get(key, "") > fresh_after or (code, candidate["host"]) in known
-                or (code, norm_key(candidate["name"])) in known):
-            continue
-        grouped.setdefault(code, []).append((key, candidate))
-    order = sorted(grouped, key=lambda code: (checks.get(grouped[code][0][0], ""), counts[code], code))
-    work = {}
-    for index in range(max(map(len, grouped.values()), default=0)):
-        for code in order:
-            if index < len(grouped[code]):
-                key, candidate = grouped[code][index]
-                work.setdefault(candidate["host"], (key, candidate))
-    limit = int(settings.get("publisher_checks_per_run", 0))
+    visits = sorted(sites, key=lambda host: assessments.get(host, {}).get("checked", ""))
+    if not replay:
+        visits = [host for host in visits if assessments.get(host, {}).get("checked", "") <= fresh_after]
+        visits = visits[:int(settings.get("publisher_checks_per_run", 60))]
     deadline = monotonic() + float(settings.get("publisher_minutes", 3)) * 60
     checked = confirmed = 0
     with ThreadPoolExecutor(max_workers=6) as pool:
-        visits = list(work.values())[:max(0, limit)]
         for start in range(0, len(visits), 6):
-            if monotonic() >= deadline:
+            if not replay and monotonic() >= deadline:
                 break
-            batch = visits[start:start+6]
-            futures = [pool.submit(check_candidate, row, source, ctx.today) for _, row in batch]
-            for (key, _), future in zip(batch, futures):
-                record = future.result()
-                checks[key] = ctx.today
+            batch = visits[start:start + 6]
+            jobs = [pool.submit(assess_publisher, sites[h], research, ctx.today) for h in batch]
+            for host, job in zip(batch, jobs):
+                result = assessments[host] = job.result()
                 checked += 1
-                if record:
-                    if record.jurisdiction in markets:
-                        prior[record.key] = record
-                    else:
-                        research_evidence[record.key] = record.to_dict()
+                for hint in sites[host]["hints"]:
+                    checks[f"{hint}:{host}"] = ctx.today
+                if not result["role_url"]:
+                    continue
+                for code, market in result["markets"].items():
+                    key = f"{source}:publisher:{host}:{code}"
+                    previous = evidence.get(key, {})
+                    name = market["name"] or previous.get("name") or host
+                    row = Record(key=key, source=source, jurisdiction=code, name=name, regulator="", active=True,
+                                 status_detail="Publisher identifies a paid referral relationship",
+                                 website=sites[host]["urls"][0], licence_type="No gambling licence recorded",
+                                 extra={"vertical": "Affiliates", "igaming_category": "Affiliate",
+                                        "affiliate_feed": "publisher_disclosure", "compensation": "Referral commission (model unspecified)",
+                                        "jurisdiction_basis": market["basis"], "role_evidence": "Commission on qualifying player referrals",
+                                        "role_evidence_link": result["role_url"], "market_evidence_link": market["url"],
+                                        "market_evidence": market["text"], "evidence_checked": ctx.today, "igaming_evidence_only": True})
+                    evidence[key] = row.to_dict()
                     confirmed += 1
-    state["research_evidence"] = research_evidence
-    state["publisher_scan"] = {"checked": checked, "confirmed": confirmed, "candidates": len(candidates),
-                               "last_run": ctx.today}
+    published, research_only = {}, {}
+    for key, row in evidence.items():
+        code = row["jurisdiction"]
+        if (code, publisher_host(row["website"])) in known or (code, norm_key(row["name"])) in known:
+            continue
+        if code in publishing:
+            published[key] = Record(**{k: v for k, v in row.items() if k in Record.__dataclass_fields__})
+        else:
+            research_only[key] = row
+    state["research_evidence"] = research_only
+    if replay:
+        state["saved_publisher_replay"] = ctx.today
+    state["publisher_scan"] = {"checked": checked, "confirmed": confirmed, "candidates": len(sites), "last_run": ctx.today}
     save_state(ctx.data_dir, state)
-    ctx.log.info("Affiliate publisher evidence: %d candidates, %d checked, %d paid-referral matches, %d retained",
-                 len(candidates), checked, confirmed, len(prior))
-    return prior
+    ctx.log.info("Affiliate publisher evidence: %d sites checked, %d evidenced market matches", checked, confirmed)
+    return published

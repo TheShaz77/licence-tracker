@@ -273,6 +273,9 @@ def _search(ctx, provider: str, key: str, query: str, language: str, domain: str
 def discover_web(ctx, settings: dict) -> None:
     """Search a bounded part of the query plan and retain results across runs."""
     state = load_state(ctx.data_dir)
+    if state.get("markets") and not state.get("saved_publisher_replay") and settings.get("publisher_checks_per_run"):
+        ctx.log.info("Rechecking saved affiliate leads with the new verifier; skipping paid search")
+        return
     providers = {name: key for name, env in (("Brave", "BRAVE_SEARCH_API_KEY"), ("Tavily", "TAVILY_API_KEY"))
                  if (key := os.environ.get(env))}
     if not providers:
@@ -367,10 +370,17 @@ def search_tabs(ctx, records: list, settings: dict) -> dict:
                          state.get("provider", "Awaiting first search"), portal_counts[code],
                          sum(key.startswith(code + ":") for key in state.get("publisher_checks", {})),
                          "Eligible for publication" if code in publishing else "Research only"])
-        for _, lead in sorted(leads, key=lambda item: (-item[1]["score"], item[0])):
-            review.append([name, lead["title"], lead["url"],
-                           "Check paid referral evidence" if lead["score"] == 3 else "Check business role",
-                           lead["query"]])
+        for identity, lead in sorted(leads, key=lambda item: (-item[1]["score"], item[0])):
+            assessment = state.get("publisher_assessments", {}).get(identity, {})
+            status = assessment.get("status", "Awaiting publisher check")
+            if not assessment and ("/" in identity or urlsplit(lead["url"]).path.startswith(("/go/", "/out/"))):
+                status = "Manual review required"
+            markets = assessment.get("markets", {})
+            if assessment.get("role_url") and markets:
+                status = "Paid referrals verified for " + ", ".join(COUNTRY_NAMES[c] for c in sorted(markets))
+                if code not in markets:
+                    status += ". Search market unconfirmed."
+            review.append([name, lead["title"], assessment.get("role_url") or lead["url"], status, lead["query"]])
     _append_directory_leads(ctx, records, review, allowed)
     review.extend([COUNTRY_NAMES.get(code, "Market to verify"), name, listing,
                    "Check paid referral and market evidence", source]
