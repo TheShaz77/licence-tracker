@@ -16,7 +16,7 @@ from ..model import Record, norm_key
 from ..store import load_snapshot
 from .affiliate_public_http import PublicPublisherClient, _origin
 from .affiliate_search import AFFPAPA_QUEUE, PORTAL_QUEUE, _LINKS, _visible, publisher_host
-from .affiliate_web import CREATOR_SITES, load_state, research_targets, save_state, targets
+from .affiliate_web import CREATOR_SITES, load_state, referral_url, research_targets, save_state, targets
 
 _TRIGGER = r"register|sign[ -]?up|(?:open|create).{0,12}account|place (?:a |their )?bets?\b|join (?:a|an|the|our partner) (?:sportsbook|casino)|deposit|registr|inscri|cadast|tallet|rekister|aanmeld"
 _LINK = r"\blinks?\b|länkar|lenk|länk|nuor|enlace|liens?|pautas?|verwijz"
@@ -62,7 +62,6 @@ _MARKET_WORDS = {
 }
 _BLOCK = re.compile(r"<(?:p|li)\b[^>]*>(.*?)</(?:p|li)>", re.I | re.S)
 _IGNORED = re.compile(r"<(?:script|style|noscript)\b[^>]*>.*?</(?:script|style|noscript)>", re.I | re.S)
-_TRACKING_PATH = re.compile(r"/(?:go|out|visit|click|redirect|r|track|signup|register)(?:/|$)", re.I)
 
 
 def commission_trigger(markup: str) -> str:
@@ -150,7 +149,7 @@ def proof_links(markup: str, base: str) -> list[str]:
                 continue
         except (ValueError, UnicodeError):
             continue
-        if _TRACKING_PATH.search(parsed.path):
+        if referral_url(url):
             continue
         label = f"{_visible(caption)} {parsed.path}"
         priority = 0 if _STRONG_PATH.search(label) else 1
@@ -177,7 +176,7 @@ def publisher_candidates(ctx, settings, state, replay):
         if code not in markets or host in {*CREATOR_SITES, "reddit.com", "wikipedia.org"}:
             return
         parsed = urlsplit(url)
-        if _TRACKING_PATH.search(parsed.path):
+        if referral_url(url):
             return
         url = urlunsplit(parsed._replace(query="", fragment=""))
         site = sites.setdefault(host, {"host": host, "urls": [], "hints": set(), "certificates": {}})

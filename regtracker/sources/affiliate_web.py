@@ -19,6 +19,9 @@ SEARCH_URL = "https://api.tavily.com/search"
 TAVILY_MONTHLY_LIMIT = 1000
 BRAVE_URL = "https://api.search.brave.com/res/v1/web/search"
 STATE = "state/affiliate_web.json"
+_REFERRAL_PATH = re.compile(r"/(?:go|out|visit|click|redirect|r|track|signup|register)(?:/|$)", re.I)
+
+
 QUERIES = {
     "en": ("sportsbook casino affiliate disclosure commission sign up",
            "independent betting comparison site or casino reviews how we make money",
@@ -123,6 +126,10 @@ LOCAL_DISCLOSURE = {
     "sr": "poređenje kladionica affiliate provizija registracija",
     "et": "kihlveokontorite võrdlus kasiino partnerlink komisjon registreerimine",
 }
+
+
+def referral_url(url: str) -> bool:
+    return bool(_REFERRAL_PATH.search(urlsplit(url).path))
 
 
 def configured_markets(settings: dict, allowed: set | None) -> dict[str, str]:
@@ -373,7 +380,7 @@ def search_tabs(ctx, records: list, settings: dict) -> dict:
         for identity, lead in sorted(leads, key=lambda item: (-item[1]["score"], item[0])):
             assessment = state.get("publisher_assessments", {}).get(identity, {})
             status = assessment.get("status", "Awaiting publisher check")
-            if not assessment and ("/" in identity or urlsplit(lead["url"]).path.startswith(("/go/", "/out/"))):
+            if not assessment and ("/" in identity or referral_url(lead["url"])):
                 status = "Manual review required"
             markets = assessment.get("markets", {})
             if assessment.get("role_url") and markets:
