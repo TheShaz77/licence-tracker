@@ -1,7 +1,9 @@
 {
-  "finished": "2026-12-08 17:17",
-  "sources_status": "igm_acceptance_affiliates: ok (163 evidence entries)",
+  "finished": "2026-12-08 17:25",
+  "sources_status": "igm_acceptance_affiliates: DEGRADED (iGaming Industry publisher directory unavailable: no publisher profiles were recognised)",
   "changes": 0,
   "problems": [],
-  "warnings": []
+  "warnings": [
+    "iGaming Industry publisher directory unavailable: no publisher profiles were recognised"
+  ]
 }
