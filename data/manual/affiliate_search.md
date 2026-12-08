@@ -38,25 +38,33 @@ The direct search covers businesses outside both directories.
   describe operator payments under tracked referral agreements. These rows
   identify the Dutch target market and cite the individual certificate. They
   leave the specific payment model and legal domicile unspecified.
-- The [iGaming Industry publisher directory](https://igamingindustry.org/portals/)
-  is scanned even when no search API key is available. Only its publisher
-  profiles are collected. The tracker carries over the publisher's displayed
-  market as a research hint and keeps the last complete scan on an outage.
-  Publishers already represented for the same market are skipped in the queue.
-  Review each candidate's own disclosures before publishing it as an affiliate.
-- The optional Tavily search rotates across the markets in
-  `sources.igm_acceptance_affiliates.web_search.markets`. It searches in the
-  configured language for direct disclosures, comparison and editorial sites,
-  tipsters and creators, and iGaming media and player-acquisition companies.
-  Its creator searches also cover YouTube, Twitch, TikTok and Kick directly
-  through the search index.
-  It gives each market an initial pass before starting the next type of search.
-  Set the repository Actions secret `TAVILY_API_KEY` to enable this part of
-  the search. Each normal refresh requests up to 24 basic searches.
+- The tracker scans the [iGaming Industry publisher directory](https://igamingindustry.org/portals/),
+  [AffPapa's public affiliate listings](https://affpapa.com/best-igaming-affiliates/),
+  and QMRA publisher links without an API key. Directory market tags guide
+  research. A complete directory scan replaces the previous list.
+- The tracker checks candidate websites and their linked disclosures for
+  first-person evidence of commission on action by a referred player at a
+  gambling operator. A publisher-stated target market or a matching QMRA
+  market certificate supplies the market evidence. The record cites both
+  sources and gives the date of the evidence check. Up to 60 publisher sites
+  are checked on each run, with new and previously unchecked markets first.
+  The last verified evidence is retained when pages are unavailable.
+- The optional search-provider scan rotates across every non-excluded
+  jurisdiction. It searches in English and in local languages where
+  configured. Queries include review sites, comparison publishers, operator
+  partnerships, corporate disclosures, publishers' locations and creator
+  channels on YouTube, Twitch, TikTok, Kick, Instagram, Facebook and X.
+  It gives each market an initial pass before starting the next type of
+  search and can rotate through later Brave result pages. Configure the
+  `BRAVE_SEARCH_API_KEY` or `TAVILY_API_KEY` repository Actions secret to
+  enable up to 30 search requests per refresh. If both are set, Tavily can
+  take over when Brave is unavailable.
 - **Affiliate search coverage** shows qualified entries, publisher-directory
-  candidates, completed web queries, and markets outside the tracker’s
-  current scope. **Affiliate leads** lists open web, directory and vendor leads.
-  Confirm a market using the publisher’s disclosure or other primary evidence.
+  candidates, site checks, completed web queries and publishing scope.
+  **Affiliate leads** includes markets outside the current spreadsheet
+  footprint. Verified evidence for those markets remains visible in the review
+  queue until that market is eligible for publication. Prohibited jurisdictions
+  are excluded.
 - For a web lead, inspect the disclosure for who earns the commission, what
   the referred player does, and which third-party gambling operator receives
   the player. Record an evidenced market and the primary source URL in
@@ -65,7 +73,7 @@ The direct search covers businesses outside both directories.
   acceptance decisions separate. Search results alone never create a
   qualified affiliate row.
 
-The review queue keeps up to 300 web leads per market, prioritising evidence
+The review queue keeps up to 400 web leads per market, prioritising evidence
 signals. It retains the last results during a search outage. The count measures
 discovery coverage across publishers and markets. Undisclosed or private
 referral relationships cannot be enumerated from public evidence.
