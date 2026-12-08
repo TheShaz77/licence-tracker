@@ -16,6 +16,7 @@ from ..model import norm_key
 from .affiliate_search import AFFPAPA_QUEUE, PORTAL_QUEUE, publisher_host, qmra_market
 
 SEARCH_URL = "https://api.tavily.com/search"
+TAVILY_MONTHLY_LIMIT = 1000
 BRAVE_URL = "https://api.search.brave.com/res/v1/web/search"
 STATE = "state/affiliate_web.json"
 QUERIES = {
@@ -217,6 +218,31 @@ def result_leads(results: list) -> dict:
     return leads
 
 
+def _tavily_budget(ctx, key: str, state: dict) -> dict:
+    reply = ctx.session.get("https://api.tavily.com/usage", headers={"Authorization": f"Bearer {key}"},
+                            timeout=(4, 12), allow_redirects=False)
+    reply.raise_for_status()
+    payload = reply.json()
+    account = payload.get("account") if isinstance(payload, dict) else None
+    if not isinstance(account, dict):
+        raise ValueError("Missing Tavily account usage")
+    used, included, paygo = (account.get(field) for field in ("plan_usage", "plan_limit", "paygo_usage"))
+    if (type(used) is not int or type(included) is not int or min(used, included) < 0
+            or "paygo_usage" not in account or (paygo is not None and (type(paygo) is not int or paygo < 0))):
+        raise ValueError("Unknown Tavily monthly usage")
+    month = ctx.today[:7]
+    previous = state.get("tavily_budget", {})
+    usage = used + (paygo or 0)
+    reserved = max(usage, previous["reserved"]) if previous.get("month") == month else usage
+    # Stay within both the user's ceiling and the included plan credits.
+    budget = {"month": month, "account_usage_at_start": usage, "reserved": reserved,
+              "limit": min(TAVILY_MONTHLY_LIMIT, included)}
+    state["tavily_budget"] = budget
+    ctx.log.info("Tavily monthly credits before search: account usage %d, reserved %d, ceiling %d",
+                 usage, reserved, budget["limit"])
+    return budget
+
+
 def _search(ctx, provider: str, key: str, query: str, language: str, domain: str | None, page: int) -> list:
     if provider == "Brave":
         terms = f"{query} site:{domain}" if domain else query
@@ -232,7 +258,7 @@ def _search(ctx, provider: str, key: str, query: str, language: str, domain: str
         if isinstance(results, list):
             return [{**item, "content": item.get("description", "")} for item in results if isinstance(item, dict)]
     else:
-        params = {"query": query, "max_results": 20, "search_depth": "basic"}
+        params = {"query": query, "max_results": 20, "search_depth": "basic", "auto_parameters": False}
         if domain:
             params["include_domains"] = [domain]
         reply = ctx.session.post(SEARCH_URL, json=params, headers={"Authorization": f"Bearer {key}"},
@@ -264,6 +290,7 @@ def discover_web(ctx, settings: dict) -> None:
     state["provider"] = "Connected: " + " / ".join(providers)
     failures = {}
     successful = set()
+    budget = None
     if "Brave" in providers:
         page_checks = state.setdefault("result_pages", {})
     else:
@@ -276,6 +303,15 @@ def discover_web(ctx, settings: dict) -> None:
                 continue
             page = page_checks.get(task, 0) if provider == "Brave" else 0
             try:
+                if provider == "Tavily":
+                    if budget is None:
+                        budget = _tavily_budget(ctx, key, state)
+                    if budget["reserved"] >= budget["limit"]:
+                        failures[provider] = "monthly credit limit reached"
+                        continue
+                    # A timeout can still be billed. Reserve one basic search before sending it.
+                    budget["reserved"] += 1
+                    save_state(ctx.data_dir, state)
                 results = _search(ctx, provider, key, query, language, domain, page)
             except (requests.RequestException, ValueError) as exc:
                 status = getattr(getattr(exc, "response", None), "status_code", None)
