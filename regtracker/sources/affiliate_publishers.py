@@ -16,7 +16,7 @@ from ..model import Record, norm_key
 from ..store import load_snapshot
 from .affiliate_public_http import PublicPublisherClient, _origin
 from .affiliate_search import AFFPAPA_QUEUE, PORTAL_QUEUE, _LINKS, _visible, publisher_host
-from .affiliate_web import CREATOR_SITES, load_state, referral_url, research_targets, save_state, targets
+from .affiliate_web import CREATOR_SITES, load_state, pending_audience_reviews, referral_url, research_targets, save_state, targets
 
 _TRIGGER = r"register|sign[ -]?up|(?:open|create).{0,12}account|place (?:a |their )?bets?\b|join (?:a|an|the|our partner) (?:sportsbook|casino)|deposit|registr|inscri|cadast|tallet|rekister|aanmeld"
 _LINK = r"\blinks?\b|länkar|lenk|länk|nuor|enlace|liens?|pautas?|verwijz"
@@ -88,7 +88,9 @@ def commission_trigger(markup: str) -> str:
 
 _AUDIENCE = r"players|readers|bettors|residents|users|spelare|spillere|Spieler|jugadores|jogadores|joueurs|giocatori|graczy"
 _RESTRICTED = re.compile(r"\b(?:unavailable|blocked|prohibited|excluded|outside|ineligible|restricted|"
-                         r"except|cannot|illegal)\b|(?:do|does|can|are|is) not|not (?:for|available)", re.I)
+                         r"except|cannot|illegal|GDPR|CCPA|helpline|BetGuard|ConnexOntario|counselling|counseling)\b"
+                         r"|(?:do|does|can|are|is) not|not (?:for|available|accepted|eligible|permitted|allowed)"
+                         r"|(?:accepts?|allows?)\s+.{0,40}(?:players|residents)\s*:|privacy rights|withdrawal of consent", re.I)
 _REGION = {"US": ("New Jersey", "Pennsylvania", "Michigan", "Connecticut", "West Virginia"),
            "CA": ("Ontario",)}
 _COUNTRY_LABELS = {"US": ("USA", "US", "United States"), "CA": ("Canada",)}
@@ -108,9 +110,20 @@ def _audience_patterns(codes):
             re.compile(rf"\b(?:{_AUDIENCE})\s+(?:in|from|based in|en|em|i|z|de)\s+(?:{groups})\b", re.I))
 
 
-def audience_markets(markup, codes):
+def audience_markets(markup, codes, url=""):
     clean = _IGNORED.sub("", markup)
     matches = {}
+    if re.search(r"privacy|data-protection|responsible-gam|safer-gam|cookie-policy", urlsplit(url).path, re.I):
+        return matches
+    heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", clean, re.S | re.I)
+    if heading:
+        title = _visible(heading[1])
+        if not _RESTRICTED.search(title):
+            for code in codes:
+                places = "|".join((re.escape(COUNTRY_NAMES[code]), *_MARKET_WORDS.get(code, ()), *_REGION.get(code, ())))
+                if re.search(rf"\bbest (?:{places}) (?:online |sports )?(?:betting sites|casinos|sportsbooks)\b"
+                             rf"|\bbest (?:online |sports )?(?:betting sites|casinos|sportsbooks) in (?:{places})\b", title, re.I):
+                    matches[code] = title[:200]
     for _, label in _LINKS.findall(clean):
         text = _visible(label)
         parts = re.split(r"\s*[-–—:/|]\s*", text.casefold(), maxsplit=1)
@@ -119,6 +132,7 @@ def audience_markets(markup, codes):
             matches[code] = text
     if not codes:
         return matches
+    clean = re.sub(r"<footer\b[^>]*>.*?</footer>", " ", clean, flags=re.S | re.I)
     patterns = _audience_patterns(tuple(sorted(codes)))
     # Bound the context by HTML block as well as sentence, so navigation is not
     # joined to editorial copy or to the next jurisdiction's restrictions.
@@ -223,7 +237,7 @@ def assess_publisher(site, codes, today):
         pages += 1
         if not role_url and commission_trigger(markup):
             role_url = actual
-        for code, text in audience_markets(markup, codes).items():
+        for code, text in audience_markets(markup, codes, actual).items():
             markets.setdefault(code, {"url": actual, "basis": "Publisher-stated target market",
                                       "text": text, "name": ""})
         if not role_url or not markets:
@@ -236,13 +250,14 @@ def assess_publisher(site, codes, today):
         status = "Paid referrals verified; target market unconfirmed"
     else:
         status = "Paid referrals and target market verified"
-    return {"checked": today, "pages_read": pages, "status": status, "role_url": role_url, "markets": markets}
+    return {"checked": today, "audience_version": 2, "pages_read": pages, "status": status, "role_url": role_url, "markets": markets}
 
 
 def verified_publishers(ctx, settings: dict, records: dict, source: str) -> dict[str, Record]:
     """Review a publisher once and publish each independently supported, eligible market."""
     state = load_state(ctx.data_dir)
     replay = bool(state.get("markets")) and not state.get("saved_publisher_replay")
+    upgrades = pending_audience_reviews(state)
     sites = publisher_candidates(ctx, settings, state, replay)
     research = research_targets(settings, ctx.allowed_jurisdictions, ctx.excluded_countries)
     publishing = targets(settings, ctx.allowed_jurisdictions, ctx.excluded_countries)
@@ -256,7 +271,9 @@ def verified_publishers(ctx, settings: dict, records: dict, source: str) -> dict
     fresh_after = (date.fromisoformat(ctx.today) - timedelta(days=21)).isoformat()
     visits = sorted(sites, key=lambda host: assessments.get(host, {}).get("checked", ""))
     if replay:
-        visits = [host for host in visits if host not in assessments]
+        visits = [host for host in visits if host not in assessments or host in upgrades]
+    elif upgrades:
+        visits = [host for host in visits if host in upgrades]
     else:
         visits = [host for host in visits if assessments.get(host, {}).get("checked", "") <= fresh_after]
         visits = visits[:int(settings.get("publisher_checks_per_run", 60))]
@@ -284,8 +301,12 @@ def verified_publishers(ctx, settings: dict, records: dict, source: str) -> dict
             ctx.log.info("Affiliate publisher checks saved: %d of %d pending sites", checked, len(visits))
 
     # Reconstruct matches from completed checks, including batches saved by a previous run.
+    # Earlier audience matches could come from privacy or help notices. Rebuild
+    # this verifier's rows from checked evidence while preserving older curated records.
+    evidence = {key: row for key, row in evidence.items()
+                if "market_evidence" not in row["extra"] or row["extra"].get("audience_version") == 2}
     for host, result in assessments.items():
-        if not result["role_url"]:
+        if not result["role_url"] or result.get("audience_version") != 2:
             continue
         for code, market in result["markets"].items():
             if code not in research:
@@ -300,7 +321,7 @@ def verified_publishers(ctx, settings: dict, records: dict, source: str) -> dict
                                 "affiliate_feed": "publisher_disclosure", "compensation": "Referral commission (model unspecified)",
                                 "jurisdiction_basis": market["basis"], "role_evidence": "Commission on qualifying player referrals",
                                 "role_evidence_link": result["role_url"], "market_evidence_link": market["url"],
-                                "market_evidence": market["text"], "evidence_checked": result["checked"], "igaming_evidence_only": True})
+                                "market_evidence": market["text"], "audience_version": 2, "evidence_checked": result["checked"], "igaming_evidence_only": True})
             evidence[key] = row.to_dict()
     published, research_only = {}, {}
     for key, row in evidence.items():

@@ -277,10 +277,16 @@ def _search(ctx, provider: str, key: str, query: str, language: str, domain: str
     raise ValueError("unexpected search response")
 
 
+def pending_audience_reviews(state):
+    return {host for host, result in state.get("publisher_assessments", {}).items()
+            if result.get("role_url") and result.get("audience_version", 1) < 2}
+
+
 def discover_web(ctx, settings: dict) -> None:
     """Search a bounded part of the query plan and retain results across runs."""
     state = load_state(ctx.data_dir)
-    if state.get("markets") and not state.get("saved_publisher_replay") and settings.get("publisher_checks_per_run"):
+    if (settings.get("publisher_checks_per_run") and
+            ((state.get("markets") and not state.get("saved_publisher_replay")) or pending_audience_reviews(state))):
         ctx.log.info("Rechecking saved affiliate leads with the new verifier; skipping paid search")
         return
     providers = {name: key for name, env in (("Brave", "BRAVE_SEARCH_API_KEY"), ("Tavily", "TAVILY_API_KEY"))
