@@ -1,11 +1,20 @@
 import json
 import logging
+import socket
 from unittest.mock import Mock
 
 import requests
 
-from regtracker.sources.affiliate_search import PORTALS, PORTAL_QUEUE, discover_portal_leads, kva_publisher
-from regtracker.sources.affiliate_web import discover_web, load_state, result_leads, search_tabs, search_tasks, targets
+import pytest
+
+from regtracker.sources.affiliate_public_http import PublicPublisherClient, _public_ip
+from regtracker.sources.affiliate_publishers import check_candidate, commission_trigger, market_evidence
+from regtracker.sources.affiliate_search import (
+    AFFPAPA, PORTALS, PORTAL_QUEUE, affpapa_page, discover_portal_leads, kva_publisher, qmra_publishers,
+)
+from regtracker.sources.affiliate_web import (
+    discover_web, load_state, research_targets, result_leads, search_tabs, search_tasks, targets,
+)
 from regtracker.sources.base import Context
 
 
@@ -94,8 +103,8 @@ def test_public_publisher_discovery_uses_market_hints_and_keeps_complete_queue(t
     assert session.get.call_args.args[0] == PORTALS + "page/2/"
     settings = {"markets": {"GB": "en", "SE": "sv"}}
     tabs = search_tabs(ctx, [], settings)
-    assert tabs["Affiliate search coverage"][1][-1] == 0
-    assert tabs["Affiliate search coverage"][2][-1] == 1
+    assert tabs["Affiliate search coverage"][1][0] == "United Kingdom"
+    assert tabs["Affiliate search coverage"][1][7] == 1
     assert [row[0] for row in tabs["Affiliate leads"][1:]] == ["United Kingdom", "Market to verify"]
     qualified = [{"name": "Existing name", "jurisdiction": "GB", "website": "https://www.example.co.uk/",
                   "extra": {"vertical": "Affiliates"}}]
@@ -104,3 +113,76 @@ def test_public_publisher_discovery_uses_market_hints_and_keeps_complete_queue(t
     session.get.side_effect = [Mock(status_code=200, content=first.encode()), Mock(status_code=503)]
     discover_portal_leads(ctx)
     assert path.read_bytes() == baseline and ctx.source_warnings
+
+
+def test_offshore_market_research_and_reading_later_web_result_pages(tmp_path, monkeypatch):
+    settings = {"markets": {"GB": "en", "KM": "fr"}, "queries_per_run": 1,
+                "expand_existing_markets": True, "search_all_markets": True}
+    assert "KM" in research_targets(settings, {"GB"}, {"PA"})
+    assert "PA" not in research_targets(settings, {"GB"}, {"PA"})
+    assert set(targets(settings, {"GB"}, {"PA"})) == {"GB"}
+    jobs = search_tasks({"KM": "fr"}, deep=True)
+    assert any("Comoros" in query and "casino" in query for _, _, _, query, _ in jobs)
+    assert any(site == "instagram.com" for *_, site in jobs)
+    session = Mock()
+    session.get.return_value.json.return_value = {"web": {"results": [
+        {"url": f"https://publisher{i}.test/", "title": "Sportsbook comparison",
+         "description": "We earn a commission when readers sign up with a sportsbook."} for i in range(20)
+    ]}}
+    ctx = Context({}, session, "2026-12-08", tmp_path, {"PA"}, logging.getLogger("affiliate-test"),
+                  allowed_jurisdictions={"GB"})
+    monkeypatch.setenv("BRAVE_SEARCH_API_KEY", "test-key")
+    monkeypatch.delenv("TAVILY_API_KEY", raising=False)
+    discover_web(ctx, settings)
+    assert load_state(tmp_path)["result_pages"]["GB:0"] == 1
+    assert load_state(tmp_path)["markets"]["GB"]["publisher1.test"]["score"] == 3
+    assert session.get.call_args.kwargs["params"]["offset"] == 0
+
+
+def test_direct_disclosure_requires_paid_gambling_referrals_and_market_evidence(monkeypatch):
+    from regtracker.sources import affiliate_publishers
+
+    url = "https://publisher.test/"
+    disclosure = url + "advertiser-disclosure"
+    home = '<p>We review operators for Irish players.</p><a href="/advertiser-disclosure">Advertiser disclosure</a>'
+    proof = "<p>We may earn a commission when readers register at a casino using our referral links.</p>"
+    assert commission_trigger(proof)
+    assert not commission_trigger(proof.replace("register", "click"))
+    assert not commission_trigger("<p>Join our affiliate program to earn a commission.</p>" + proof)
+    assert not market_evidence("<p>We do not accept US residents.</p>", "US")
+    site = Mock()
+    site.read.side_effect = lambda page: (page, {url: home, disclosure: proof}[page])
+    monkeypatch.setattr(affiliate_publishers, "PublicPublisherClient", lambda _: site)
+    row = {"code": "IE", "host": "publisher.test", "name": "Example", "url": url, "urls": [url],
+           "certificate": ""}
+    record = check_candidate(row, "igm_acceptance_affiliates", "2026-12-08")
+    assert record.extra["role_evidence_link"] == disclosure
+    assert record.extra["market_evidence_link"] == url
+    assert record.extra["jurisdiction_basis"] == "Publisher-stated target market"
+    assert check_candidate({**row, "code": "GB"}, "igm_acceptance_affiliates", "2026-12-08") is None
+
+
+def test_publisher_transport_rejects_private_addresses_and_offsite_redirects(monkeypatch):
+    monkeypatch.setattr(socket, "getaddrinfo", lambda *_a, **_kw: [(0, 0, 0, "", ("127.0.0.1", 443))])
+    with pytest.raises(ValueError, match="public addresses"):
+        _public_ip("publisher.test")
+    with pytest.raises(ValueError, match="public HTTPS"):
+        PublicPublisherClient("https://publisher.test:444/")
+    client = PublicPublisherClient("https://publisher.test/")
+    with pytest.raises(ValueError, match="off-site"):
+        client._request("https://internal.test/robots.txt", 1)
+
+
+def test_public_ranked_publisher_directory_and_market_certificate():
+    listing = "https://dash2.affpapa.com/profile/04e1b64d-a702-4932-9638-8eb05357a02e"
+    markup = (f'<article class="dir_card"><a href="{listing}">Publisher</a>'
+              '<img src="/images/flags/ca.svg">'
+              '<a class="site_link" href="https://publisher.test/">publisher.test</a></article>'
+              '<link rel="next" href="/best-igaming-affiliates/pages/2/">')
+    rows, following = affpapa_page(markup, AFFPAPA)
+    assert rows[0]["markets"] == ["CA"] and rows[0]["website"] == "https://publisher.test/"
+    assert following == AFFPAPA + "pages/2/"
+    cert = "https://qmra.eu/publisher-a-trusted-qmra-website-for-the-canadian-ontario-market/"
+    markup = ('<a href="https://publisher.test/"><img src="publisher.svg"></a>'
+              f'<a href="{cert}">View QMRA Certificate</a>')
+    assert qmra_publishers(markup, "https://qmra.eu/members/affiliates/")[cert]["markets"] == ["CA"]
