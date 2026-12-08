@@ -5,7 +5,7 @@ import html
 import json
 import re
 from functools import lru_cache
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, timedelta
 from pathlib import Path
 from time import monotonic
@@ -255,38 +255,53 @@ def verified_publishers(ctx, settings: dict, records: dict, source: str) -> dict
     checks = state.setdefault("publisher_checks", {})
     fresh_after = (date.fromisoformat(ctx.today) - timedelta(days=21)).isoformat()
     visits = sorted(sites, key=lambda host: assessments.get(host, {}).get("checked", ""))
-    if not replay:
+    if replay:
+        visits = [host for host in visits if host not in assessments]
+    else:
         visits = [host for host in visits if assessments.get(host, {}).get("checked", "") <= fresh_after]
         visits = visits[:int(settings.get("publisher_checks_per_run", 60))]
-    deadline = monotonic() + float(settings.get("publisher_minutes", 3)) * 60
+    # Leave time for the rest of the source inside its 12-minute workflow limit.
+    minutes = 7 if replay else float(settings.get("publisher_minutes", 3))
+    deadline = monotonic() + minutes * 60
     checked = confirmed = 0
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        for start in range(0, len(visits), 6):
-            if not replay and monotonic() >= deadline:
+    workers = 12 if replay else 6
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for start in range(0, len(visits), workers * 2):
+            if monotonic() >= deadline:
                 break
-            batch = visits[start:start + 6]
-            jobs = [pool.submit(assess_publisher, sites[h], research, ctx.today) for h in batch]
-            for host, job in zip(batch, jobs):
-                result = assessments[host] = job.result()
+            batch = visits[start:start + workers * 2]
+            jobs = {pool.submit(assess_publisher, sites[h], research, ctx.today): h for h in batch}
+            for job in as_completed(jobs):
+                host = jobs[job]
+                result = job.result()
+                result["website"] = sites[host]["urls"][0]
+                assessments[host] = result
                 checked += 1
+                confirmed += len(result["markets"]) if result["role_url"] else 0
                 for hint in sites[host]["hints"]:
                     checks[f"{hint}:{host}"] = ctx.today
-                if not result["role_url"]:
-                    continue
-                for code, market in result["markets"].items():
-                    key = f"{source}:publisher:{host}:{code}"
-                    previous = evidence.get(key, {})
-                    name = market["name"] or previous.get("name") or host
-                    row = Record(key=key, source=source, jurisdiction=code, name=name, regulator="", active=True,
-                                 status_detail="Publisher identifies a paid referral relationship",
-                                 website=sites[host]["urls"][0], licence_type="No gambling licence recorded",
-                                 extra={"vertical": "Affiliates", "igaming_category": "Affiliate",
-                                        "affiliate_feed": "publisher_disclosure", "compensation": "Referral commission (model unspecified)",
-                                        "jurisdiction_basis": market["basis"], "role_evidence": "Commission on qualifying player referrals",
-                                        "role_evidence_link": result["role_url"], "market_evidence_link": market["url"],
-                                        "market_evidence": market["text"], "evidence_checked": ctx.today, "igaming_evidence_only": True})
-                    evidence[key] = row.to_dict()
-                    confirmed += 1
+            save_state(ctx.data_dir, state)
+            ctx.log.info("Affiliate publisher checks saved: %d of %d pending sites", checked, len(visits))
+
+    # Reconstruct matches from completed checks, including batches saved by a previous run.
+    for host, result in assessments.items():
+        if not result["role_url"]:
+            continue
+        for code, market in result["markets"].items():
+            if code not in research:
+                continue
+            key = f"{source}:publisher:{host}:{code}"
+            previous = evidence.get(key, {})
+            name = market["name"] or previous.get("name") or host
+            row = Record(key=key, source=source, jurisdiction=code, name=name, regulator="", active=True,
+                         status_detail="Publisher identifies a paid referral relationship",
+                         website=result.get("website") or f"https://{host}/", licence_type="No gambling licence recorded",
+                         extra={"vertical": "Affiliates", "igaming_category": "Affiliate",
+                                "affiliate_feed": "publisher_disclosure", "compensation": "Referral commission (model unspecified)",
+                                "jurisdiction_basis": market["basis"], "role_evidence": "Commission on qualifying player referrals",
+                                "role_evidence_link": result["role_url"], "market_evidence_link": market["url"],
+                                "market_evidence": market["text"], "evidence_checked": result["checked"], "igaming_evidence_only": True})
+            evidence[key] = row.to_dict()
     published, research_only = {}, {}
     for key, row in evidence.items():
         code = row["jurisdiction"]
@@ -297,7 +312,7 @@ def verified_publishers(ctx, settings: dict, records: dict, source: str) -> dict
         else:
             research_only[key] = row
     state["research_evidence"] = research_only
-    if replay:
+    if replay and sites.keys() <= assessments.keys():
         state["saved_publisher_replay"] = ctx.today
     state["publisher_scan"] = {"checked": checked, "confirmed": confirmed, "candidates": len(sites), "last_run": ctx.today}
     save_state(ctx.data_dir, state)
