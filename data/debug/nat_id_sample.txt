@@ -8,13 +8,13 @@ type values: [('', 23)]
 first lines:
 '(binary)'
 
-url: https://www.ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Documents/Daftar%20Penyelenggara%20ITSK%20Posisi%2023%20November%202026.pdf
-bytes: 4073053  starts: b'%PDF-1.4'
+url: https://www.ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Documents/Daftar%20Penyelenggara%20ITSK%20Posisi%2002%20Desember%202026.pdf
+bytes: 5077885  starts: b'%PDF-1.4'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
-data rows: 20  kept: 20
-type values: [('', 20)]
+data rows: 21  kept: 21
+type values: [('', 21)]
 first lines:
 '(binary)'
 
