@@ -8,7 +8,7 @@ import requests
 import pytest
 
 from regtracker.sources.affiliate_public_http import PublicPublisherClient, _public_ip
-from regtracker.sources.affiliate_publishers import check_candidate, commission_trigger, market_evidence
+from regtracker.sources.affiliate_publishers import assess_publisher, commission_trigger, market_evidence
 from regtracker.sources.affiliate_search import (
     AFFPAPA, PORTALS, PORTAL_QUEUE, affpapa_page, discover_portal_leads, kva_publisher, qmra_publishers,
 )
@@ -180,13 +180,19 @@ def test_direct_disclosure_requires_paid_gambling_referrals_and_market_evidence(
     site = Mock()
     site.read.side_effect = lambda page: (page, {url: home, disclosure: proof}[page])
     monkeypatch.setattr(affiliate_publishers, "PublicPublisherClient", lambda _: site)
-    row = {"code": "IE", "host": "publisher.test", "name": "Example", "url": url, "urls": [url],
-           "certificate": ""}
-    record = check_candidate(row, "igm_acceptance_affiliates", "2026-12-08")
-    assert record.extra["role_evidence_link"] == disclosure
-    assert record.extra["market_evidence_link"] == url
-    assert record.extra["jurisdiction_basis"] == "Publisher-stated target market"
-    assert check_candidate({**row, "code": "GB"}, "igm_acceptance_affiliates", "2026-12-08") is None
+    row = {"host": "publisher.test", "urls": [url], "hints": {"GB"}, "certificates": {}}
+    result = assess_publisher(row, {"GB", "IE"}, "2026-12-08")
+    assert result["role_url"] == disclosure
+    assert set(result["markets"]) == {"IE"}
+    assert result["markets"]["IE"]["url"] == url
+    assert result["markets"]["IE"]["basis"] == "Publisher-stated target market"
+    assert not market_evidence("<p>New Jersey players use this service.</p>", "JE")
+    assert market_evidence('<a href="/">USA - New Jersey</a>', "US")
+    assert commission_trigger("<p>We receive a commission from sportsbooks.</p>"
+                              "<p>Readers register through our links at a partner casino.</p>")
+    assert not commission_trigger("<p>We receive a flat fee for placements.</p>"
+                                  "<p>Readers register through our links at a partner casino.</p>")
+    assert not commission_trigger("<p>We earn no commission when you register through our casino links.</p>")
 
 
 def test_publisher_transport_rejects_private_addresses_and_offsite_redirects(monkeypatch):
