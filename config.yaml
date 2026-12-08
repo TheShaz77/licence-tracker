@@ -71,6 +71,30 @@ sources:
       brand: ThinkMarkets DIFC
       activity: Arranging Deals in Investments
       product: https://www.thinkmarkets.com/ae/support/who-we-are/
+    - reference: F009856
+      url: https://www.dfsa.ae/public-register/firms/fortrade-difc-limited
+      website: https://www.fortrade.com/
+      brand: Fortrade
+      activity: Dealing in Investments as Principal
+      product: https://www.fortrade.com/wp-content/uploads/legal/DFSA/Client_Agreement.pdf
+    - reference: F005651
+      url: https://www.dfsa.ae/public-register/firms/plus500ae-ltd
+      website: https://www.plus500.com/en-ae/
+      brand: Plus500
+      activity: Arranging Deals in Investments
+      product: https://cdn-main.plus500.com/Regulatory/DFSA/default/default/CFD/1776948854/6/UserAgreement.pdf
+    - reference: F003742
+      url: https://www.dfsa.ae/public-register/firms/axicorp-financial-services-pty-ltd
+      website: https://www.axi.com/
+      brand: Axi
+      activity: Arranging Deals in Investments
+      product: https://axidocs.s3.amazonaws.com/media/dfsa/axicorp-difc-retail-fx-disclosure.pdf
+    - reference: F000048
+      url: https://www.dfsa.ae/public-register/firms/henyep-capital-markets-difc-limited
+      website: https://www.hycmdifc.com/en
+      brand: HYCM
+      activity: Arranging Deals in Investments
+      product: https://www.hycmdifc.com/en/products/equities
   cfd_ae_fsra:
     enabled: true
     min_hours: 48
