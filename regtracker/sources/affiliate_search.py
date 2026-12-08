@@ -8,6 +8,7 @@ from html import unescape
 from urllib.parse import urljoin, urlsplit
 
 from ..http import RateLimiter, crawl_delay, robots_allowed
+from ..countries import COUNTRY_NAMES
 from ..model import Record, norm_key
 from ..store import load_snapshot
 from .national import decode_bytes
@@ -19,6 +20,14 @@ DIRECTORIES = {
 _LINKS = re.compile(r"""<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>(.*?)</a>""", re.I | re.S)
 _HEADING = re.compile(r"<h[12]\b[^>]*>(.*?)</h[12]>", re.I | re.S)
 _KVA_CODE = "https://kva.nl/wp-content/uploads/2026/03/KVA-Code-Versie-2026-1.pdf#page=5"
+PORTALS = "https://igamingindustry.org/portals/"
+PORTAL_QUEUE = "publisher_portal_leads.json"
+_COUNTRY_BY_NAME = {norm_key(name): code for code, name in COUNTRY_NAMES.items()}
+_QMRA_MARKETS = {
+    "argentinian": "AR", "australian": "AU", "canadianontario": "CA", "danish": "DK",
+    "de": "DE", "german": "DE", "greek": "GR", "italian": "IT", "polish": "PL",
+    "romanian": "RO", "spanish": "ES", "swedish": "SE", "uk": "GB",
+}
 
 
 def publisher_host(url: str) -> str:
@@ -52,6 +61,86 @@ def candidate_links(html: str, page: str, label: str) -> list[str]:
         if parsed.scheme == "https" and parsed.hostname == host and parsed.path != urlsplit(page).path:
             links.setdefault(url, None)
     return list(links)
+
+
+def qmra_market(url: str) -> str:
+    match = re.search(r"-for-the-([a-z-]+)-market/?$", urlsplit(url).path)
+    if not match:
+        return ""
+    tag = norm_key(match[1])
+    return _QMRA_MARKETS.get(tag) or _COUNTRY_BY_NAME.get(tag, "")
+
+
+def portal_page(markup: str, page: str) -> tuple[list[dict], str]:
+    """Read only the publisher directory, keeping its market tags as research hints."""
+    host = urlsplit(PORTALS).hostname
+    referrals = []
+    for card in markup.split('<div class="row">')[1:]:
+        heading = re.search(r"<h3\b[^>]*>(.*?)</h3>", card, re.I | re.S)
+        if not heading:
+            continue
+        title_link = _LINKS.search(heading[1])
+        if not title_link:
+            continue
+        href, title = title_link.groups()
+        listing = urljoin(page, unescape(href))
+        parsed = urlsplit(listing)
+        if (parsed.hostname != host or not re.fullmatch(r"/portals/[\w-]+/", parsed.path)
+                or parsed.scheme != "https"):
+            continue
+        # The tag container belongs to this row even when its trailing HTML includes navigation.
+        tags = card.partition('<div class="tags">')[2].partition("</div>")[0]
+        codes = sorted({_COUNTRY_BY_NAME[norm_key(_visible(label))]
+                        for link, label in _LINKS.findall(tags)
+                        if urlsplit(urljoin(page, link)).path.startswith("/market/")
+                        and norm_key(_visible(label)) in _COUNTRY_BY_NAME})
+        site = re.search(r'<(?:span|a) class="igi-site-(?:link|plain)"[^>]*>([^<]+)</(?:span|a)>', card)
+        domain = site[1].strip().lower().removeprefix("www.") if site else ""
+        referrals.append({"name": _visible(title), "listing": listing, "markets": codes, "domain": domain})
+    next_link = re.search(r'<link\s+rel="next"\s+href="([^"]+)"', markup)
+    next_page = urljoin(page, unescape(next_link[1])) if next_link else ""
+    if next_page:
+        parsed = urlsplit(next_page)
+        if (parsed.scheme != "https" or parsed.hostname != host or parsed.username
+                or not re.fullmatch(r"/portals/page/\d+/", parsed.path)):
+            raise ValueError("unexpected publisher directory pagination")
+    return referrals, next_page
+
+
+def discover_portal_leads(ctx) -> None:
+    """Refresh a key-free publisher queue, retaining the last complete scan on an outage."""
+    page = PORTALS
+    seen = set()
+    leads = {}
+    limiter = None
+    try:
+        while page:
+            if page in seen or len(seen) >= 20:
+                raise ValueError("publisher directory pagination did not finish")
+            if not robots_allowed(ctx.session, page):
+                raise ValueError("publisher directory disallowed by robots.txt")
+            if limiter is None:
+                limiter = RateLimiter(1 / max(1, crawl_delay(page)))
+            limiter.wait()
+            response = ctx.session.get(page, timeout=(5, 15), allow_redirects=False)
+            if response.status_code != 200:
+                raise ValueError(f"publisher directory returned HTTP {response.status_code}")
+            rows, next_page = portal_page(decode_bytes(response.content), page)
+            if not rows:
+                raise ValueError("no publisher profiles were recognised")
+            for row in rows:
+                leads[row["listing"]] = row
+            seen.add(page)
+            page = next_page
+    except (OSError, ValueError) as exc:
+        ctx.source_warnings.append(f"iGaming Industry publisher directory unavailable: {exc}")
+        return
+    path = ctx.data_dir / "debug" / PORTAL_QUEUE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(json.dumps(list(leads.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(path)
+    ctx.log.info("Publisher directory discovery: %d listings across %d pages", len(leads), len(seen))
 
 
 def kva_publisher(html: str) -> tuple[str, str] | None:

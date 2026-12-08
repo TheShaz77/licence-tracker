@@ -4,7 +4,7 @@ from __future__ import annotations
 import csv
 
 from ..model import Record, norm_key
-from .affiliate_search import certified_kva, discover_directory_leads, publisher_host
+from .affiliate_search import certified_kva, discover_directory_leads, discover_portal_leads, publisher_host
 from .base import Context, Source
 from .national import country_code
 
@@ -47,6 +47,7 @@ class AcceptanceAffiliatesSource(Source):
                 records[key] = decision
         if cfg.get("directory_discovery"):
             directories = discover_directory_leads(ctx)
+            discover_portal_leads(ctx)
             if "NL" not in ctx.excluded_countries and (
                     ctx.allowed_jurisdictions is None or "NL" in ctx.allowed_jurisdictions):
                 published = {publisher_host(r.website) for r in records.values() if r.jurisdiction == "NL"}
