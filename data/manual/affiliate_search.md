@@ -46,8 +46,13 @@ The direct search covers businesses outside both directories.
   first-person evidence of commission on action by a referred player at a
   gambling operator. A publisher-stated target market or a matching QMRA
   market certificate supplies the market evidence. The record cites both
-  sources and gives the date of the evidence check. Up to 60 publisher sites
-  are checked on each run, with new and previously unchecked markets first.
+  sources and gives the date of the evidence check. The verifier checks each publisher once across its saved search markets and
+  can publish an evidenced market that never appeared in the search results.
+  The first refresh with saved web leads rechecks the backlog without calling
+  a search provider. Subsequent refreshes check up to 60 sites, starting with
+  the least recently reviewed. The Affiliate leads tab shows whether a page
+  was accessible, whether paid referrals were verified, and which markets
+  have supporting evidence. Creator profiles and tracking links need manual review.
   The last verified evidence is retained when pages are unavailable.
 - The optional search-provider scan rotates across every non-excluded
   jurisdiction. It searches in English and in local languages where
