@@ -95,6 +95,24 @@ sources:
       brand: HYCM
       activity: Arranging Deals in Investments
       product: https://www.hycmdifc.com/en/products/equities
+    - reference: F004885
+      url: https://www.dfsa.ae/public-register/firms/hf-markets-difc-limited
+      website: https://www.hfmarkets.ae/
+      brand: HFM
+      activity: Dealing in Investments as Principal
+      product: https://static.hfmarkets.ae/assets/docs/trading-products/KID-shares-HFAE-en.pdf
+    - reference: F003484
+      url: https://www.dfsa.ae/public-register/firms/trading-point-mena-limited
+      website: https://www.xm.com/mena/
+      brand: XM
+      activity: Dealing in Investments as Principal
+      product: https://www.xm.com/mena/
+    - reference: F003269
+      url: https://www.dfsa.ae/public-register/firms/amana-financial-services-dubai-limited
+      website: https://amana.app/
+      brand: amana
+      activity: Dealing in Investments as Principal
+      product: https://amana-web.ams3.cdn.digitaloceanspaces.com/cms-media-prod/a2b471e98d50097d9e3e3ea12da5178d.pdf
   cfd_ae_fsra:
     enabled: true
     min_hours: 48
