@@ -136,6 +136,7 @@ sources:
       brand: AvaTrade
   igm_acceptance_affiliates: # Public paid-referral evidence and optional customer-acceptance entries
     enabled: true
+    timeout_minutes: 12
     file: manual/igaming_affiliates.csv
     affiliate_files:
     - manual/affiliate_disclosures.csv
@@ -144,8 +145,12 @@ sources:
     directory_discovery: true
     pgcb_discovery: true
     web_search:
-      queries_per_run: 24
-      leads_per_market: 300
+      expand_existing_markets: true
+      search_all_markets: true
+      queries_per_run: 30
+      leads_per_market: 400
+      publisher_checks_per_run: 60
+      publisher_minutes: 3
       markets:
         AR: es
         AT: de
@@ -154,6 +159,8 @@ sources:
         BR: pt
         CA: en
         CH: de
+        KM: fr
+        MU: fr
         CL: es
         CO: es
         CW: en
