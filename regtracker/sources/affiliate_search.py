@@ -22,6 +22,8 @@ _HEADING = re.compile(r"<h[12]\b[^>]*>(.*?)</h[12]>", re.I | re.S)
 _KVA_CODE = "https://kva.nl/wp-content/uploads/2026/03/KVA-Code-Versie-2026-1.pdf#page=5"
 PORTALS = "https://igamingindustry.org/portals/"
 PORTAL_QUEUE = "publisher_portal_leads.json"
+AFFPAPA = "https://affpapa.com/best-igaming-affiliates/"
+AFFPAPA_QUEUE = "affpapa_publisher_leads.json"
 _COUNTRY_BY_NAME = {norm_key(name): code for code, name in COUNTRY_NAMES.items()}
 _QMRA_MARKETS = {
     "argentinian": "AR", "australian": "AU", "canadianontario": "CA", "danish": "DK",
@@ -34,7 +36,7 @@ def publisher_host(url: str) -> str:
     """Compare publisher domains without merging distinct creator profiles."""
     parsed = urlsplit(url)
     host = (parsed.hostname or "").removeprefix("www.")
-    if host in {"youtube.com", "twitch.tv", "tiktok.com", "instagram.com", "kick.com"}:
+    if host in {"youtube.com", "twitch.tv", "tiktok.com", "instagram.com", "kick.com", "facebook.com", "x.com"}:
         parts = parsed.path.strip("/").split("/")
         if parts[0] == "watch" and host == "youtube.com":
             return host + parsed.path + "?" + parsed.query
@@ -71,6 +73,26 @@ def qmra_market(url: str) -> str:
     return _QMRA_MARKETS.get(tag) or _COUNTRY_BY_NAME.get(tag, "")
 
 
+def qmra_publishers(markup: str, page: str) -> dict:
+    """Pair each certificate with the publisher logo link beside it."""
+    publishers = {}
+    previous = ("", "")
+    for href, content in _LINKS.findall(markup):
+        if _visible(content) == "View QMRA Certificate" and "<img" in previous[1].lower():
+            listing = urljoin(page, unescape(href))
+            website = unescape(previous[0])
+            pub = urlsplit(website)
+            market = qmra_market(listing)
+            cert = urlsplit(listing)
+            if (market and cert.hostname == urlsplit(page).hostname and cert.scheme == "https"
+                    and pub.scheme == "https" and pub.hostname and pub.hostname != cert.hostname
+                    and not pub.username and not pub.password):
+                name = cert.path.strip("/").partition("-a-trusted-qmra-")[0].replace("-", " ").title()
+                publishers[listing] = {"name": name, "website": website, "markets": [market]}
+        previous = (href, content)
+    return publishers
+
+
 def portal_page(markup: str, page: str) -> tuple[list[dict], str]:
     """Read only the publisher directory, keeping its market tags as research hints."""
     host = urlsplit(PORTALS).hostname
@@ -96,20 +118,47 @@ def portal_page(markup: str, page: str) -> tuple[list[dict], str]:
                         and norm_key(_visible(label)) in _COUNTRY_BY_NAME})
         site = re.search(r'<(?:span|a) class="igi-site-(?:link|plain)"[^>]*>([^<]+)</(?:span|a)>', card)
         domain = site[1].strip().lower().removeprefix("www.") if site else ""
-        referrals.append({"name": _visible(title), "listing": listing, "markets": codes, "domain": domain})
+        direct = re.search(r'<a class="igi-site-link" href="([^"]+)"', card)
+        website = unescape(direct[1]) if direct else (f"https://{domain}/" if domain else "")
+        referrals.append({"name": _visible(title), "listing": listing, "markets": codes,
+                          "domain": domain, "website": website})
+    return referrals, _directory_next(markup, page, r"/portals/page/\d+/")
+
+
+def affpapa_page(markup: str, page: str) -> tuple[list[dict], str]:
+    referrals = []
+    for card in re.findall(r'<article class="dir_card">(.+?)</article>', markup, re.S):
+        profile = next(((url, name) for url, inner in _LINKS.findall(card)
+                        if re.fullmatch(r"https://dash2\.affpapa\.com/profile/[0-9a-f-]{36}", url)
+                        and (name := _visible(inner)) and name != "Message"), None)
+        if not profile:
+            continue
+        website = re.search(r'<a class="site_link" href="([^"]+)"', card)
+        website = unescape(website[1]) if website else ""
+        try:
+            domain = publisher_host(website)
+        except ValueError:
+            domain = website = ""
+        codes = {code.upper() for code in re.findall(r"/images/flags/([a-z]{2})\.svg", card)
+                 if code.upper() in COUNTRY_NAMES}
+        referrals.append({"name": profile[1], "listing": profile[0], "markets": sorted(codes),
+                          "domain": domain, "website": website})
+    return referrals, _directory_next(markup, page, r"/best-igaming-affiliates/pages/\d+/")
+
+
+def _directory_next(markup: str, page: str, path_pattern: str) -> str:
     next_link = re.search(r'<link\s+rel="next"\s+href="([^"]+)"', markup)
     next_page = urljoin(page, unescape(next_link[1])) if next_link else ""
     if next_page:
         parsed = urlsplit(next_page)
-        if (parsed.scheme != "https" or parsed.hostname != host or parsed.username
-                or not re.fullmatch(r"/portals/page/\d+/", parsed.path)):
+        if (parsed.scheme != "https" or parsed.netloc != urlsplit(page).netloc
+                or not re.fullmatch(path_pattern, parsed.path)):
             raise ValueError("unexpected publisher directory pagination")
-    return referrals, next_page
+    return next_page
 
 
-def discover_portal_leads(ctx) -> None:
+def _discover_publisher_directory(ctx, page, parser, queue, name) -> None:
     """Refresh a key-free publisher queue, retaining the last complete scan on an outage."""
-    page = PORTALS
     seen = set()
     leads = {}
     limiter = None
@@ -125,7 +174,7 @@ def discover_portal_leads(ctx) -> None:
             response = ctx.session.get(page, timeout=(5, 15), allow_redirects=False)
             if response.status_code != 200:
                 raise ValueError(f"publisher directory returned HTTP {response.status_code}")
-            rows, next_page = portal_page(decode_bytes(response.content), page)
+            rows, next_page = parser(decode_bytes(response.content), page)
             if not rows:
                 raise ValueError("no publisher profiles were recognised")
             for row in rows:
@@ -133,14 +182,22 @@ def discover_portal_leads(ctx) -> None:
             seen.add(page)
             page = next_page
     except (OSError, ValueError) as exc:
-        ctx.source_warnings.append(f"iGaming Industry publisher directory unavailable: {exc}")
+        ctx.source_warnings.append(f"{name} publisher directory unavailable: {exc}")
         return
-    path = ctx.data_dir / "debug" / PORTAL_QUEUE
+    path = ctx.data_dir / "debug" / queue
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(list(leads.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(path)
-    ctx.log.info("Publisher directory discovery: %d listings across %d pages", len(leads), len(seen))
+    ctx.log.info("%s publisher directory: %d listings across %d pages", name, len(leads), len(seen))
+
+
+def discover_portal_leads(ctx) -> None:
+    _discover_publisher_directory(ctx, PORTALS, portal_page, PORTAL_QUEUE, "iGaming Industry")
+
+
+def discover_affpapa_leads(ctx) -> None:
+    _discover_publisher_directory(ctx, AFFPAPA, affpapa_page, AFFPAPA_QUEUE, "AffPapa")
 
 
 def kva_publisher(html: str) -> tuple[str, str] | None:
@@ -222,7 +279,8 @@ def discover_directory_leads(ctx) -> dict[str, list[str]]:
                 raise RuntimeError("directory disallowed by robots.txt")
             response = ctx.session.get(page, timeout=(8, 20))
             response.raise_for_status()
-            links = candidate_links(decode_bytes(response.content), page, label)
+            markup = decode_bytes(response.content)
+            links = candidate_links(markup, page, label)
             if not links:
                 raise RuntimeError("no affiliate certificate links")
         except Exception as exc:
@@ -230,7 +288,8 @@ def discover_directory_leads(ctx) -> dict[str, list[str]]:
             continue  # retain the previous successful discovery file
         target = ctx.data_dir / "debug" / f"{source}_affiliate_leads.json"
         target.parent.mkdir(parents=True, exist_ok=True)
-        rows = [{"discovery_source": page, "listing": url,
+        publishers = qmra_publishers(markup, page) if source == "qmra" else {}
+        rows = [{"discovery_source": page, "listing": url, **publishers.get(url, {}),
                  "status": "Needs paid referral and jurisdiction evidence"} for url in links]
         temporary = target.with_suffix(".tmp")
         temporary.write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8")

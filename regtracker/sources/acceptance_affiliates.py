@@ -4,7 +4,9 @@ from __future__ import annotations
 import csv
 
 from ..model import Record, norm_key
-from .affiliate_search import certified_kva, discover_directory_leads, discover_portal_leads, publisher_host
+from .affiliate_search import (
+    certified_kva, discover_affpapa_leads, discover_directory_leads, discover_portal_leads, publisher_host,
+)
 from .base import Context, Source
 from .national import country_code
 
@@ -48,6 +50,8 @@ class AcceptanceAffiliatesSource(Source):
         if cfg.get("directory_discovery"):
             directories = discover_directory_leads(ctx)
             discover_portal_leads(ctx)
+            if cfg.get("web_search", {}).get("publisher_checks_per_run"):
+                discover_affpapa_leads(ctx)
             if "NL" not in ctx.excluded_countries and (
                     ctx.allowed_jurisdictions is None or "NL" in ctx.allowed_jurisdictions):
                 published = {publisher_host(r.website) for r in records.values() if r.jurisdiction == "NL"}
@@ -58,6 +62,9 @@ class AcceptanceAffiliatesSource(Source):
         if cfg.get("web_search"):
             from .affiliate_web import discover_web
             discover_web(ctx, cfg["web_search"])
+            if cfg["web_search"].get("publisher_checks_per_run"):
+                from .affiliate_publishers import verified_publishers
+                records.update(verified_publishers(ctx, cfg["web_search"], records, self.name))
         ctx.log.info("%s: %d entries", self.label, len(records))
         return list(records.values())
 
