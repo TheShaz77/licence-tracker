@@ -306,7 +306,11 @@ def cmd_run(args, cfg, data_dir) -> int:
     # doesn't fit is left for the next run. Any one source is stopped after `source_timeout_minutes`.
     t0 = time.monotonic()
     budget = float(cfg.get("run_budget_minutes", 140)) * 60
-    sources = enabled_sources(cfg, args.sources, ctx.allowed_jurisdictions)
+    if args.sources == "snapshots":
+        sources = []
+        status.append("Republished from saved register snapshots")
+    else:
+        sources = enabled_sources(cfg, args.sources, ctx.allowed_jurisdictions)
     if not args.sources:
         lists = ("nat_", "cfd_", "igm_", "us_", "wiki_banks")
         sources = [s for s in sources if not s.name.startswith(lists)] + sorted(
@@ -563,7 +567,7 @@ def main(argv=None) -> int:
     p.add_argument("-v", "--verbose", action="store_true")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
-    r.add_argument("--sources")
+    r.add_argument("--sources", help="Comma-separated source names, or 'snapshots' to republish saved records")
     r.add_argument("--no-sheets", action="store_true")
     r.add_argument("--no-email", action="store_true")
     r.add_argument("--no-contacts", action="store_true", help="skip register/Wikidata contact lookups")
