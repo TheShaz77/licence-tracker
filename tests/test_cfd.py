@@ -371,6 +371,16 @@ def test_trading_names_and_dbas_receive_do_not_touch_flag(tmp_path):
     assert "matched dba" in records[1]["flag_reason"]
 
 
+def test_short_dnt_names_require_the_listed_spelling(tmp_path):
+    from regtracker.flags import DNC, Flagger
+    (tmp_path / "do_not_contact.txt").write_text("Z9 Limited\nT2\n")
+    f = Flagger(root=tmp_path)
+    assert f.flag("z9 limited")[0] == DNC
+    assert f.flag("t2")[0] == DNC
+    assert f.flag("Z9 Partners") is None
+    assert f.flag("Z9 LLC") is None
+
+
 def test_austrac_vasp_source_reads_legal_and_trading_names(tmp_path):
     import logging
     from regtracker.sources.austrac_vasp import AUSTRACVASPSource
