@@ -68,10 +68,12 @@ class Flagger:
         names = [l.strip() for l in dnc_file.read_text(encoding="utf-8").splitlines()] if dnc_file.exists() else []
         names = [n for n in names if n and n.lower() != "account name"]
         self.dnc_names = names
+        self.short_names = {}
         for n in names:
             reason = f"On the do-not-contact list ({n})"
             k = _key(n)
             if len(k) < 3:
+                self.short_names[n.casefold()] = (DNC, reason)
                 continue
             self.exact.setdefault(k, (DNC, reason))
             w = _words(n)
@@ -104,7 +106,7 @@ class Flagger:
         if not name:
             return None
         k = _key(name)
-        hit = self.exact.get(k) if len(k) >= 3 else None
+        hit = self.exact.get(k) if len(k) >= 3 else self.short_names.get(name.strip().casefold())
         low = _clean(name).lower()
         best = None
         if hit:
