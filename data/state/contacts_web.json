@@ -5291,6 +5291,11 @@
 "name": "Pettitt Limited",
 "period": "2025-12-31"
 },
+"ch:04592821": {
+"employees": 5,
+"name": "Attijariwafa Limited",
+"period": "2025-12-31"
+},
 "ch:04593589": {
 "employees": 3,
 "name": "CASHDOWN RACING LIMITED",
@@ -5946,9 +5951,9 @@
 "period": "2025-05-31"
 },
 "ch:04765553": {
-"employees": 14,
+"employees": 15,
 "name": "Interbacs Ltd",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:04765957": {
 "employees": 7,
@@ -32632,6 +32637,11 @@
 "employees": 8,
 "name": "Shree Krishna Uk Enterprises Ltd",
 "period": "2026-02-28"
+},
+"ch:10060132": {
+"employees": 1,
+"name": "TIBERUS SERVEN LIMITED",
+"period": "2026-03-31"
 },
 "ch:10063965": {
 "employees": 2,
@@ -87262,6 +87272,11 @@
 "name": "O'KANE SUPERMARKETS LIMITED",
 "period": "2026-05-31"
 },
+"ch:NI053639": {
+"employees": 2,
+"name": "FINANCIAL FORESIGHT (NI) LIMITED",
+"period": "2026-03-31"
+},
 "ch:NI068339": {
 "employees": 3,
 "name": "Abbey Financial Services (N.I.) Limited",
@@ -87603,7 +87618,7 @@
 "ch:OC313455": {
 "employees": 0,
 "name": "PROMETHEAN INVESTMENTS LLP",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:OC316957": {
 "employees": 0,
@@ -87909,8 +87924,8 @@
 "currency": "GBP",
 "employees": 0,
 "name": "Sargasso Partners LLP",
-"period": "2025-03-31",
-"revenue": 233068.0
+"period": "2026-03-31",
+"revenue": 1005813.0
 },
 "ch:OC450508": {
 "employees": 0,
@@ -87955,6 +87970,11 @@
 "employees": 0,
 "name": "SCYLD Capital LLP",
 "period": "2025-12-31"
+},
+"ch:OC457099": {
+"employees": 1,
+"name": "Haverstock Capital LLP",
+"period": "2026-03-31"
 },
 "ch:OC457716": {
 "employees": 1,
@@ -93447,7 +93467,7 @@
 "period": "2025-03-31",
 "revenue": 3229304.0
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-07.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-08.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -93527,6 +93547,7 @@
 "Accounts_Bulk_Data-2026-12-03.zip",
 "Accounts_Bulk_Data-2026-12-04.zip",
 "Accounts_Bulk_Data-2026-12-05.zip",
+"Accounts_Bulk_Data-2026-12-08.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -119598,6 +119619,19 @@
 "v": 2,
 "website": "https://aib.ie/fxcentre/resource-centre/regulatory-information/london-branch"
 },
+"site:aibets.co.za": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "0800006008",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://aibets.co.za"
+},
 "site:aibgb.co.uk": {
 "checked": "2026-11-11",
 "email": "",
@@ -122719,6 +122753,20 @@
 "v": 2,
 "website": "http://anna.money"
 },
+"site:ansys.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://ansys.synopsys.com",
+"linkedin": "https://www.linkedin.com/company/ansys-inc",
+"note": "",
+"pages": 5,
+"phone": "4318444626797",
+"phone_from": "firm website",
+"v": 2,
+"website": "http://www.Ansys.com"
+},
 "site:ant-intl.com": {
 "checked": "2026-11-12",
 "email": "pr@ant-intl.com",
@@ -123214,6 +123262,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://apostaganha.bet.br"
+},
+"site:apostas-desportivas.pt": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.apostas-desportivas.pt"
 },
 "site:apostou.bet.br": {
 "checked": "2026-11-12",
@@ -124030,6 +124091,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://argentavantis.com"
+},
+"site:argentinacasino.org": {
+"checked": "2026-12-09",
+"email": "support@argentinacasino.org",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "+553342097862",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://argentinacasino.org/divulgacion-de-afiliados"
 },
 "site:argentiq.xyz": {
 "checked": "2026-12-03",
@@ -125964,6 +126038,32 @@
 "v": 2,
 "website": "https://www.ausglobaluk.com"
 },
+"site:aussiecasinosguide.com": {
+"checked": "2026-12-09",
+"email": "editor@aussiecasinosguide.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "1800858858",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://aussiecasinosguide.com/affiliate-disclosure"
+},
+"site:aussportstipping.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.aussportstipping.com"
+},
 "site:australianretirementtrust.com.au": {
 "checked": "2026-12-03",
 "email": "info@australianretirementtrust.com.au",
@@ -126052,6 +126152,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.auto-star.com"
+},
+"site:automatenspiele.org": {
+"checked": "2026-12-09",
+"email": "kontakt@automatenspiele.org",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.automatenspiele.org"
 },
 "site:automaticsystemsltd.mu": {
 "checked": "2026-12-03",
@@ -129789,6 +129902,19 @@
 "v": 2,
 "website": "https://www.bbvauk.com"
 },
+"site:bcad.it": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "800558822",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bcad.it"
+},
 "site:bcash.eu": {
 "checked": "2026-11-12",
 "email": "info@bcash.eu",
@@ -130834,6 +130960,19 @@
 "v": 2,
 "website": "https://www.berylluscapital.com"
 },
+"site:bestaustraliancasinosites.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bestaustraliancasinosites.com/affiliate-disclosure"
+},
 "site:bestbuy.ca": {
 "checked": "2026-11-12",
 "email": "newsletter@e.bestbuy.ca",
@@ -130857,6 +130996,32 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.bestcurrency.ca"
+},
+"site:beste-bookmakers.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.beste-bookmakers.nl"
+},
+"site:bestecasinobonussen.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bestecasinobonussen.nl"
 },
 "site:besttransfer.com": {
 "checked": "2026-11-12",
@@ -130896,6 +131061,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://bet-channel.com"
+},
+"site:bet-experts.nl": {
+"checked": "2026-12-09",
+"email": "info@bet-experts.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bet-experts",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bet-experts.nl"
 },
 "site:bet25.dk": {
 "checked": "2026-11-14",
@@ -131000,6 +131178,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://bet99.com"
+},
+"site:betandeal.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/betandeal",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://betandeal.com"
 },
 "site:betano.bet.br": {
 "checked": "2026-11-12",
@@ -131120,6 +131311,17 @@
 "v": 2,
 "website": "https://www.betfair.it"
 },
+"site:betfans.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://betfans.nl"
+},
 "site:betfast.bet.br": {
 "checked": "2026-11-12",
 "email": "",
@@ -131172,6 +131374,19 @@
 "v": 2,
 "website": "https://betgorillas.bet.br"
 },
+"site:bethive.co.za": {
+"checked": "2026-12-09",
+"email": "info@bethive.co.za",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bethive.co.za"
+},
 "site:betinasia.com": {
 "checked": "2026-11-13",
 "email": "",
@@ -131207,6 +131422,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.betinia.es"
+},
+"site:betinireland.ie": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.betinireland.ie"
 },
 "site:betitaly.it": {
 "checked": "2026-11-14",
@@ -131262,6 +131490,19 @@
 "v": 2,
 "website": "https://betnacional.bet.br"
 },
+"site:betpack.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/betpack",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.betpack.com/countries/estonia"
+},
 "site:betpassion.it": {
 "checked": "2026-11-14",
 "email": "documenti@betpassion.it",
@@ -131299,6 +131540,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://betpontobet.bet.br"
+},
+"site:betsimpel.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 1,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://betsimpel.nl"
 },
 "site:betsson.bet.br": {
 "checked": "2026-11-12",
@@ -131350,6 +131604,19 @@
 "v": 2,
 "website": "https://betsson.fr"
 },
+"site:betstamp.com": {
+"checked": "2026-12-09",
+"email": "sales@betstamppro.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/betstamp",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.betstamp.com"
+},
 "site:bettafi.com": {
 "checked": "2026-11-11",
 "email": "investors@bettafi.com",
@@ -131363,6 +131630,45 @@
 "v": 2,
 "website": "https://www.bettafi.com"
 },
+"site:bettercollective.com": {
+"checked": "2026-12-09",
+"email": "hello@bettercollective.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/better-collective",
+"note": "",
+"pages": 1,
+"phone": "+4529919965",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bettercollective.com"
+},
+"site:bettergambling.co.uk": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bettergambling",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bettergambling.co.uk"
+},
+"site:bettergambling.ie": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bettergambling",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bettergambling.ie"
+},
 "site:betterpays.ca": {
 "checked": "2026-11-12",
 "email": "info@viewinadvisory.com",
@@ -131375,6 +131681,43 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.betterpays.ca"
+},
+"site:bettingpro.com.au": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bettingpro.com.au"
+},
+"site:bettingsider.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "800 800 40",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bettingsider.com"
+},
+"site:bettorform.ca": {
+"checked": "2026-12-09",
+"email": "info@bettorform.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bettorformca",
+"note": "",
+"pages": 1,
+"phone": "+18665312600",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bettorform.ca"
 },
 "site:betty.com": {
 "checked": "2026-11-13",
@@ -132160,6 +132503,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.bitbase.com.ar"
+},
+"site:bitbase.es": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bitbase.es"
 },
 "site:bitbrex.net": {
 "checked": "2026-11-11",
@@ -133000,6 +133356,19 @@
 "v": 2,
 "website": "https://www.blackjackballroom.eu"
 },
+"site:blackjackonline.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.blackjackonline.nl"
+},
 "site:blackmoorip.com": {
 "checked": "2026-11-14",
 "email": "enquiry@blackmoorip.com",
@@ -133359,6 +133728,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.blockchain.com"
+},
+"site:blockforia.com": {
+"checked": "2026-12-09",
+"email": "support@blockforia.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://blockforia.com"
 },
 "site:blockfort.io": {
 "checked": "2026-11-12",
@@ -134394,6 +134776,32 @@
 "v": 2,
 "website": "https://bontopay.com"
 },
+"site:bonusfinder.co.uk": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/bonusfinder",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.bonusfinder.co.uk"
+},
+"site:bonusoracle.com": {
+"checked": "2026-12-09",
+"email": "editorial@bonusoracle.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "0800 1372700",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://bonusoracle.com/be-de"
+},
 "site:bookfolio.net": {
 "checked": "2026-11-11",
 "email": "",
@@ -134822,13 +135230,14 @@
 "website": "https://www.bourneparkcapital.com"
 },
 "site:boursedirect.fr": {
-"checked": "2026-11-10",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
 "note": "ConnectTimeout",
 "pages": 0,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "http://www.boursedirect.fr"
 },
 "site:boursorama.com": {
@@ -135342,13 +135751,14 @@
 "website": "https://www.brbcapital.co.uk"
 },
 "site:brci.ro": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
 "note": "ConnectTimeout",
 "pages": 0,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://www.brci.ro"
 },
 "site:brcm.co.uk": {
@@ -136419,6 +136829,19 @@
 "v": 2,
 "website": "https://buddii.com.au"
 },
+"site:buffalowildwings.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.buffalowildwings.com"
+},
 "site:bugamoney.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -136763,6 +137186,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://buyeasy.app"
+},
+"site:buyntrade.io": {
+"checked": "2026-12-09",
+"email": "support@buyntrade.io",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.buyntrade.io/en"
 },
 "site:bv.com.br": {
 "checked": "2026-11-11",
@@ -137849,6 +138285,19 @@
 "v": 2,
 "website": "https://www.canadaexchangehouse.com"
 },
+"site:canadalegalbetting.com": {
+"checked": "2026-12-09",
+"email": "contact@canadalegalbetting.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://canadalegalbetting.com/affiliate"
+},
 "site:canadalife.co.uk": {
 "checked": "2026-11-11",
 "email": "groupcsc@canadalife.co.uk",
@@ -138777,6 +139226,19 @@
 "v": 2,
 "website": "https://www.cardiful.com"
 },
+"site:cardinalpath.com": {
+"checked": "2026-12-09",
+"email": "sales@cardinalpath.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/cardinal-path",
+"note": "",
+"pages": 2,
+"phone": "1 480 285 1622",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.cardinalpath.com"
+},
 "site:cardnpay.com": {
 "checked": "2026-11-12",
 "email": "info@indiantypefoundry.com",
@@ -139370,6 +139832,30 @@
 "v": 2,
 "website": "https://casino.gambyl.com"
 },
+"site:casino.guru": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casino.guru"
+},
+"site:casino.nl": {
+"checked": "2026-12-09",
+"email": "hello@casino.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/casino-nl",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casino.nl"
+},
 "site:casinoaction.dk": {
 "checked": "2026-11-14",
 "email": "",
@@ -139381,6 +139867,58 @@
 "v": 2,
 "website": "https://casinoaction.dk"
 },
+"site:casinoalpha.ca": {
+"checked": "2026-12-09",
+"email": "legal@casinoalpha.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/casinoalpha",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinoalpha.ca"
+},
+"site:casinoalpha.com": {
+"checked": "2026-12-09",
+"email": "support@casinoalpha.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/casinoalpha",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinoalpha.com/nz"
+},
+"site:casinoalpha.ie": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/casinoalpha",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinoalpha.ie/advertiser-disclosure"
+},
+"site:casinoapp.com.se": {
+"checked": "2026-12-09",
+"email": "press@casinoapp.com.se",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinoapp.com.se"
+},
 "site:casinobarcelona.es": {
 "checked": "2026-11-12",
 "email": "",
@@ -139391,6 +139929,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.casinobarcelona.es"
+},
+"site:casinobernie.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casinobernie.com"
 },
 "site:casinocalavera.com": {
 "checked": "2026-11-13",
@@ -139404,6 +139953,45 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://casinocalavera.com"
+},
+"site:casinodealen.se": {
+"checked": "2026-12-09",
+"email": "support@casinodealen.se",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinodealen.se"
+},
+"site:casinofolks.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinofolks.com/affiliate-disclosure"
+},
+"site:casinogaming.co.za": {
+"checked": "2026-12-09",
+"email": "partners@casinogaming.co.za",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casinogaming.co.za"
 },
 "site:casinogranmadridtv.eshttps:": {
 "checked": "2026-11-12",
@@ -139440,6 +140028,45 @@
 "v": 2,
 "website": "https://casinohouse.dk"
 },
+"site:casinohubreview.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "08088020133",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casinohubreview.com/affiliate-disclosure"
+},
+"site:casinoireland.com": {
+"checked": "2026-12-09",
+"email": "info@casinoireland.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinoireland.com"
+},
+"site:casinoluck.com": {
+"checked": "2026-12-09",
+"email": "admin@betiton.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casinoluck.com/en-ie"
+},
 "site:casinomarca.eshttps:": {
 "checked": "2026-11-12",
 "email": "",
@@ -139450,6 +140077,46 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.casinomarca.eshttps://www.casinomarbella.eshttps://www.marcacasino.eshttps://marcaapuestas.eshttps://apuestas.marca.es"
+},
+"site:casinonieuws.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/53408559",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casinonieuws.nl"
+},
+"site:casinoreviews.nl": {
+"checked": "2026-12-09",
+"email": "info@onlinecasinoground.nl",
+"email_from": "firm website",
+"employees": 10,
+"final_url": "https://www.onlinecasinoground.nl/online-casino-nederland",
+"linkedin": "https://www.linkedin.com/company/80284104",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinoreviews.nl"
+},
+"site:casinosikten.se": {
+"checked": "2026-12-09",
+"email": "info@casinosikten.se",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://casinosikten.se"
 },
 "site:casinosofmauritius.mu": {
 "checked": "2026-12-03",
@@ -139463,6 +140130,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.casinosofmauritius.mu"
+},
+"site:casinotopplisten.com": {
+"checked": "2026-12-09",
+"email": "contact@casinotopplisten.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.casinotopplisten.com"
 },
 "site:casinoveneziaonline.it": {
 "checked": "2026-11-14",
@@ -139654,6 +140334,17 @@
 "v": 2,
 "website": "https://www.catalystcapital.com"
 },
+"site:catenamedia.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.catenamedia.com"
+},
 "site:caterallen.co.uk": {
 "checked": "2026-11-07",
 "email": "",
@@ -139831,6 +140522,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.cazenovecapital.com"
+},
+"site:cazinoonlineromania.ro": {
+"checked": "2026-12-09",
+"email": "info@cazinoonlineromania.ro",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.cazinoonlineromania.ro"
 },
 "site:cbcx.co.uk": {
 "checked": "2026-11-11",
@@ -141655,6 +142359,17 @@
 "v": 2,
 "website": "https://www.childrenwithcancer.org.uk"
 },
+"site:chilecasinoguide.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://chilecasinoguide.com/informacion-de-afiliados"
+},
 "site:chilternadvisors.com": {
 "checked": "2026-11-13",
 "email": "research@chilternadvisors.com",
@@ -142245,13 +142960,16 @@
 "website": "https://www.citibank.pl"
 },
 "site:citicbank.com": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "95558@citicbank.com",
 "email_from": "firm website",
+"employees": 0,
+"linkedin": "",
 "note": "",
 "pages": 4,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://www.citicbank.com"
 },
 "site:citicourtandco.com": {
@@ -143471,6 +144189,17 @@
 "v": 2,
 "website": "http://www.codapayments.com"
 },
+"site:codere.it": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectTimeout",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.codere.it"
+},
 "site:codex.xyz": {
 "checked": "2026-11-11",
 "email": "contact@codex.xyz",
@@ -144388,6 +145117,30 @@
 "v": 2,
 "website": "https://www.companionfinancial.co.uk"
 },
+"site:compare.bet": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.compare.bet/es"
+},
+"site:comparipari.com": {
+"checked": "2026-12-09",
+"email": "contact@comparipari.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "0974751313",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.comparipari.com"
+},
 "site:compass-fs.co.uk": {
 "checked": "2026-11-12",
 "email": "info@compass-fs.co.uk",
@@ -144473,6 +145226,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.comtrading.corp.com"
+},
+"site:comunidad-digital-ar.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://comunidad-digital-ar.com"
 },
 "site:concedus.com": {
 "checked": "2026-11-12",
@@ -145295,6 +146059,19 @@
 "v": 2,
 "website": "https://corporate.publix.com"
 },
+"site:corporate.stevenhills.mu": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/stevenhills",
+"note": "",
+"pages": 3,
+"phone": "+2302165555",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://corporate.stevenhills.mu"
+},
 "site:corporateavenue.co.uk": {
 "checked": "2026-11-11",
 "email": "admin@corporateavenue.co.uk",
@@ -145614,6 +146391,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.covercy.com"
+},
+"site:covers.com": {
+"checked": "2026-12-09",
+"email": "support@covers.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/2632327",
+"note": "",
+"pages": 3,
+"phone": "+18008409677",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.covers.com"
 },
 "site:covestium.co.uk": {
 "checked": "2026-11-12",
@@ -148965,6 +149755,19 @@
 "v": 2,
 "website": "https://www.destekbank.com"
 },
+"site:deucescracked.com": {
+"checked": "2026-12-09",
+"email": "support@deucescracked.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "18005224700",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.deucescracked.com/sports-betting/us/new-jersey"
+},
 "site:deusxpay.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -150199,6 +151002,19 @@
 "v": 2,
 "website": "https://www.doto.com"
 },
+"site:doublecoconut.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/doublecoconut",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.doublecoconut.com"
+},
 "site:dourada.com.br": {
 "checked": "2026-11-11",
 "email": "",
@@ -150313,6 +151129,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.dragoncapital.com"
+},
+"site:dragonhouse.co.nz": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://dragonhouse.co.nz"
 },
 "site:drakefinancial.com": {
 "checked": "2026-11-12",
@@ -151079,6 +151908,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.earnr.co.uk"
+},
+"site:eastjourney.com.au": {
+"checked": "2026-12-09",
+"email": "disclosure@eastjourney.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://eastjourney.com.au/affiliate"
 },
 "site:eastwestbank.com": {
 "checked": "2026-11-12",
@@ -152183,6 +153025,17 @@
 "v": 2,
 "website": "https://www.eldorado.ar"
 },
+"site:eldoradocasino.eshttps:": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.eldoradocasino.eshttps://www.mrgreen.es"
+},
 "site:elective.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -152346,6 +153199,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://elmwoodasset.com"
+},
+"site:elparley.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.elparley.com"
 },
 "site:elpmarkets.com": {
 "checked": "2026-11-17",
@@ -152814,6 +153680,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://endl.io"
+},
+"site:energyaustralia.com.au": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.energyaustralia.com.au"
 },
 "site:enfuce.com": {
 "checked": "2026-11-11",
@@ -153993,6 +154870,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://eternumpay.com"
+},
+"site:etfc.com.tw": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectTimeout",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.etfc.com.tw"
 },
 "site:ethembacapital.com": {
 "checked": "2026-11-13",
@@ -156572,6 +157460,19 @@
 "v": 2,
 "website": "https://www.fillipfleet.com"
 },
+"site:fimainio.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "0800100101",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://fimainio.com"
+},
 "site:fimmcapital.com": {
 "checked": "2026-11-12",
 "email": "david.malka@fimmcapital.com",
@@ -158919,6 +159820,19 @@
 "v": 2,
 "website": "https://www.foodpanda.sg"
 },
+"site:footballbet.com": {
+"checked": "2026-12-09",
+"email": "contact@footballbet.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.footballbet.com"
+},
 "site:foracon.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -159598,6 +160512,19 @@
 "v": 2,
 "website": "https://freeremit.com"
 },
+"site:freespins.fun": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.freespins.fun"
+},
 "site:freexcambio.com.br": {
 "checked": "2026-11-11",
 "email": "contato@freexcambio.com.br",
@@ -159767,6 +160694,19 @@
 "v": 2,
 "website": "https://frstransfer.com"
 },
+"site:fruityslots.com": {
+"checked": "2026-12-09",
+"email": "support@fruityslots.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/fruity-slots",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://fruityslots.com"
+},
 "site:fs-bank.de": {
 "checked": "2026-11-12",
 "email": "info@fs-bank.de",
@@ -159818,6 +160758,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.fstech.net"
+},
+"site:ftddigital.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://ftddigital.com"
 },
 "site:ftdsystem.com": {
 "checked": "2026-12-03",
@@ -159900,6 +160853,17 @@
 "v": 2,
 "website": "https://www.fubon.com/banking/personal/index.htm"
 },
+"site:fuegocasino.eshttps:": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://Fuegocasino.eshttps://www.platincasino.es"
+},
 "site:fuggerbank.de": {
 "checked": "2026-11-12",
 "email": "info@fuggerbank.de",
@@ -159925,6 +160889,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.fulcrumasset.com"
+},
+"site:full-house.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.full-house.nl"
 },
 "site:fullsteam.com": {
 "checked": "2026-11-11",
@@ -160806,6 +161783,58 @@
 "v": 2,
 "website": "https://www.gambitcf.com"
 },
+"site:gambleons.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://gambleons.com/ad-disclosure"
+},
+"site:gambleontario.ca": {
+"checked": "2026-12-09",
+"email": "sales@gambleontario.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "18665312600",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gambleontario.ca"
+},
+"site:gambling.com": {
+"checked": "2026-12-09",
+"email": "example@gmail.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/gambling-com",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gambling.com"
+},
+"site:gamblingngo.com": {
+"checked": "2026-12-09",
+"email": "info@gamblingngo.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/gamblingngo-com",
+"note": "",
+"pages": 2,
+"phone": "+356 2546 9000",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://gamblingngo.com/betting-sites/malta"
+},
 "site:gamehero.ai": {
 "checked": "2026-11-13",
 "email": "",
@@ -160972,6 +162001,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://gaulbridge.com"
+},
+"site:gazetabrasil.com.br": {
+"checked": "2026-12-09",
+"email": "redacao@gazetabrasil.com.br",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://gazetabrasil.com.br"
 },
 "site:gbbank.co.uk": {
 "checked": "2026-11-11",
@@ -161540,6 +162582,17 @@
 "v": 2,
 "website": "http://www.genobank.de"
 },
+"site:gentoomedia.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gentoomedia.com"
+},
 "site:genybet.fr": {
 "checked": "2026-11-12",
 "email": "mediation@anj.fr",
@@ -162043,6 +163096,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://getzorion.com/en"
+},
+"site:gfai.com.br": {
+"checked": "2026-12-09",
+"email": "dpo@casa-chinesa-cassino-br1.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gfai.com.br"
 },
 "site:gffm.com": {
 "checked": "2026-11-11",
@@ -163528,6 +164594,19 @@
 "v": 2,
 "website": "https://www.goin.app"
 },
+"site:gokken.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gokken.com"
+},
 "site:gold-touch.io": {
 "checked": "2026-11-13",
 "email": "",
@@ -164158,6 +165237,20 @@
 "v": 2,
 "website": "https://gratapayments.com"
 },
+"site:gratisgokken.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"final_url": "https://www.gokkastenxl.nl",
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "00318003701503",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.gratisgokken.nl"
+},
 "site:gratogana.eshttps:": {
 "checked": "2026-12-03",
 "email": "",
@@ -164244,6 +165337,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.grayde.com"
+},
+"site:great.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://great.com"
 },
 "site:greatamericanuk.com": {
 "checked": "2026-11-12",
@@ -164958,6 +166064,19 @@
 "v": 2,
 "website": "http://www.guidedogs.org.uk"
 },
+"site:guidoo.com.br": {
+"checked": "2026-12-09",
+"email": "contact@guidoo.com.br",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://guidoo.com.br"
+},
 "site:guildwell.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -165356,6 +166475,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.hanabank.com"
+},
+"site:hanabimarkets.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectTimeout",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.hanabimarkets.com"
 },
 "site:handelsbanken.co.uk": {
 "checked": "2026-11-11",
@@ -166856,6 +167986,17 @@
 "v": 2,
 "website": "https://www.hfm.com/sc/en"
 },
+"site:hfmarkets.ae": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.hfmarkets.ae"
+},
 "site:hfmarkets.co.uk": {
 "checked": "2026-11-11",
 "email": "",
@@ -167290,6 +168431,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://hitpayapp.com/sg"
+},
+"site:hittaspelbolag.se": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://hittaspelbolag.se"
 },
 "site:hivelio.com": {
 "checked": "2026-11-12",
@@ -168474,6 +169628,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.hycm.co.uk"
+},
+"site:hycmdifc.com": {
+"checked": "2026-12-09",
+"email": "contactus@hycmdifc.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "971-4-363-7200",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.hycmdifc.com/en"
 },
 "site:hymans.co.uk": {
 "checked": "2026-11-13",
@@ -172009,6 +173176,19 @@
 "v": 2,
 "website": "https://www.ircp.com"
 },
+"site:irelandcasino.ie": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "1800936725",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://irelandcasino.ie"
+},
 "site:iremitx.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -173490,13 +174670,16 @@
 "website": "http://www.jtcgroup.com"
 },
 "site:jubaexpress.com": {
-"checked": "2026-11-06",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
+"employees": 0,
+"linkedin": "",
 "note": "",
 "pages": 1,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://jubaexpress.com"
 },
 "site:jubcap.com": {
@@ -173987,6 +175170,17 @@
 "v": 2,
 "website": "https://www.kansonservices.co.uk"
 },
+"site:kansspel.nu": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://kansspel.nu"
+},
 "site:kantor.ca": {
 "checked": "2026-11-12",
 "email": "kantor@kantor.ca",
@@ -174141,6 +175335,43 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.kashing.co.uk"
+},
+"site:kasiinoekspert.ee": {
+"checked": "2026-12-09",
+"email": "info@adlinn.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://kasiinoekspert.ee/en/casinos/casinos-with-sportsbook"
+},
+"site:kasinohai.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.kasinohai.com"
+},
+"site:kasinokamut.fi": {
+"checked": "2026-12-09",
+"email": "info@kasinokamut.fi",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://kasinokamut.fi"
 },
 "site:kasippillaiandsons.com": {
 "checked": "2026-11-12",
@@ -175063,6 +176294,19 @@
 "v": 2,
 "website": "https://www.kingandshaxsonethical.co.uk/home.aspx"
 },
+"site:kingcasinobonus.ie": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/king-casino-bonus",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://kingcasinobonus.ie"
+},
 "site:kingdom.bank": {
 "checked": "2026-11-07",
 "email": "info@kingdom.bank",
@@ -175814,6 +177058,19 @@
 "v": 2,
 "website": "https://konduit.ca"
 },
+"site:kongebonus.com": {
+"checked": "2026-12-09",
+"email": "info@kongebonus.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/kongebonus",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.kongebonus.com"
+},
 "site:koolpay.digital": {
 "checked": "2026-11-12",
 "email": "",
@@ -176311,6 +177568,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://kripton.ar"
+},
+"site:kroger.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.kroger.com"
 },
 "site:kroll.com": {
 "checked": "2026-11-11",
@@ -177618,6 +178886,19 @@
 "v": 2,
 "website": "https://www.la-francaise.com"
 },
+"site:laapuesta.co": {
+"checked": "2026-12-09",
+"email": "contacto@laapuesta.co",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://laapuesta.co"
+},
 "site:labanquepostale.fr": {
 "checked": "2026-11-13",
 "email": "dpo.exercicesdedroits@labanquepostale.fr",
@@ -177695,6 +178976,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.ladanexpress.net"
+},
+"site:ladybet.cz": {
+"checked": "2026-12-09",
+"email": "press@ladybet.cz",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://ladybet.cz"
 },
 "site:lakestar.com": {
 "checked": "2026-11-14",
@@ -178513,6 +179807,19 @@
 "v": 2,
 "website": "https://www.leekbs.co.uk"
 },
+"site:legaalnederlandscasino.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.legaalnederlandscasino.nl"
+},
 "site:legalandgeneral.com": {
 "checked": "2026-11-11",
 "email": "investments@landg.com",
@@ -178525,6 +179832,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.legalandgeneral.com"
+},
+"site:legalegoksites.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "08002400022",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.legalegoksites.nl"
 },
 "site:legendtrading.com": {
 "checked": "2026-11-12",
@@ -178813,6 +180133,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.letrade.ca"
+},
+"site:letsbetcanada.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "1-866-531-2600",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://letsbetcanada.com"
 },
 "site:levexpress.co.uk": {
 "checked": "2026-11-11",
@@ -179394,6 +180727,27 @@
 "v": 2,
 "website": "https://www.linebank.com.tw"
 },
+"site:lineups.com": {
+"checked": "2026-12-09",
+"email": "info@lineups.com",
+"email_from": "firm website",
+"employees": 0,
+"licence_page": "https://www.lineups.com/about/license/",
+"linkedin": "",
+"note": "",
+"pages": 5,
+"phone": "+17029416632",
+"phone_from": "firm website",
+"us_licence_states": [
+"CT",
+"MI",
+"NJ",
+"PA",
+"WV"
+],
+"v": 2,
+"website": "https://www.lineups.com"
+},
 "site:lingotto.com": {
 "checked": "2026-11-11",
 "email": "lingottoir@lingotto.com",
@@ -179528,6 +180882,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.linkworldspay.com"
+},
+"site:linqero.com": {
+"checked": "2026-12-09",
+"email": "info@linqero.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.linqero.com"
 },
 "site:linx.fi": {
 "checked": "2026-11-11",
@@ -179698,6 +181065,19 @@
 "v": 2,
 "website": "https://www.littlelives.com"
 },
+"site:littlestarmedia.com": {
+"checked": "2026-12-09",
+"email": "hello@goodengine.xyz",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.littlestarmedia.com"
+},
 "site:live2invest.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -179708,6 +181088,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://live2invest.com"
+},
+"site:livebettingnl.nl": {
+"checked": "2026-12-09",
+"email": "info@livebettingnl.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://livebettingnl.nl"
 },
 "site:liveflow.io": {
 "checked": "2026-11-11",
@@ -180699,6 +182092,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.luckia.es"
+},
+"site:luckybet-eesti.com": {
+"checked": "2026-12-09",
+"email": "info@luckybet-eesti.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.luckybet-eesti.com"
 },
 "site:luckychan.ca": {
 "checked": "2026-11-12",
@@ -182729,6 +184135,19 @@
 "v": 2,
 "website": "https://mastertransfer.co.uk"
 },
+"site:matchmoney.com.gr": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.matchmoney.com.gr"
+},
 "site:matchsecurities.com": {
 "checked": "2026-11-17",
 "email": "support@matchsecurities.com",
@@ -183538,6 +184957,19 @@
 "v": 2,
 "website": "https://www.mekskymoney.com"
 },
+"site:melhoresdeportugal.pt": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://melhoresdeportugal.pt"
+},
 "site:melioracapital.co.uk": {
 "checked": "2026-11-14",
 "email": "",
@@ -183649,6 +185081,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.mendener-bank.de"
+},
+"site:meneercasino.com": {
+"checked": "2026-12-09",
+"email": "info@meneercasino.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/meneer-casino",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://meneercasino.com"
 },
 "site:mentomarkets.com": {
 "checked": "2026-11-17",
@@ -184688,13 +186133,16 @@
 "website": "http://www.millenning.com"
 },
 "site:millenniumbcp.pt": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
-"note": "ConnectTimeout",
-"pages": 0,
-"phone": "",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/millenniumbcp",
+"note": "",
+"pages": 3,
+"phone": "2351210052424",
 "phone_from": "firm website",
+"v": 2,
 "website": "http://www.millenniumbcp.pt"
 },
 "site:millenniumeurope.com": {
@@ -187116,6 +188564,19 @@
 "v": 2,
 "website": "https://www.mps.it"
 },
+"site:mr-gamble.com": {
+"checked": "2026-12-09",
+"email": "info@mr-gamble.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/mr-gamble",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://mr-gamble.com/en"
+},
 "site:mrc-pay.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -187303,6 +188764,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.mtcexchange.uk"
+},
+"site:mtch.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/matchgroup",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://mtch.com"
 },
 "site:mtf.integral.com": {
 "checked": "2026-11-13",
@@ -187960,6 +189434,19 @@
 "v": 2,
 "website": "https://mybloome.com"
 },
+"site:mybookmakers.nl": {
+"checked": "2026-12-09",
+"email": "info@mybookmakers.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "+46 (0) 70-4836870",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://mybookmakers.nl"
+},
 "site:mybtc.ca": {
 "checked": "2026-11-12",
 "email": "help@mybtc.ca",
@@ -188221,6 +189708,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://mykazza.com"
+},
+"site:mylotteriesplay.it": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectTimeout",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.mylotteriesplay.it"
 },
 "site:mymaamarkets.com": {
 "checked": "2026-11-17",
@@ -188548,6 +190046,19 @@
 "v": 2,
 "website": "https://MYZENBASE.COM"
 },
+"site:mzansiwins.co.za": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "0800006008",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://mzansiwins.co.za"
+},
 "site:n": {
 "checked": "2026-11-12",
 "email": "",
@@ -188718,6 +190229,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.nala.com"
+},
+"site:nalqero.com": {
+"checked": "2026-12-09",
+"email": "info@nalqero.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.nalqero.com"
 },
 "site:nanhuafinancial.co.uk": {
 "checked": "2026-12-03",
@@ -189792,6 +191316,19 @@
 "v": 2,
 "website": "https://www.nets.eu"
 },
+"site:nettcasino.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://nettcasino.com"
+},
 "site:netwin.it": {
 "checked": "2026-11-14",
 "email": "",
@@ -189939,6 +191476,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.newbury.co.uk"
+},
+"site:newcasinos.com": {
+"checked": "2026-12-09",
+"email": "kontakt@newcasinos.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.newcasinos.com/ch-de"
 },
 "site:newcastle.co.uk": {
 "checked": "2026-11-12",
@@ -190096,6 +191646,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.newtonim.com"
+},
+"site:newzealandcasinos.nz": {
+"checked": "2026-12-09",
+"email": "support@newzealandcasinos.nz",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://newzealandcasinos.nz"
 },
 "site:nexbitpay.com": {
 "checked": "2026-12-03",
@@ -190588,6 +192151,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.nigeljbarker.com"
+},
+"site:nightrush.com": {
+"checked": "2026-12-09",
+"email": "info@nightrush.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/nightrushcom",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.nightrush.com/en/online-casinos/gibraltar"
 },
 "site:nihaopay.com": {
 "checked": "2026-11-12",
@@ -191199,6 +192775,19 @@
 "v": 2,
 "website": "https://nomoro.io"
 },
+"site:nomos-pay.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.nomos-pay.com"
+},
 "site:nomura-asset.co.uk": {
 "checked": "2026-11-11",
 "email": "",
@@ -191328,13 +192917,16 @@
 "website": "https://www.nordea.co.uk/en/professional"
 },
 "site:nordea.com": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/nordea",
 "note": "",
 "pages": 4,
 "phone": "+358 9 165 48302",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://www.nordea.com"
 },
 "site:nordea.dk": {
@@ -192628,6 +194220,19 @@
 "v": 2,
 "website": "https://nyotafinancial.com"
 },
+"site:nzonlinepokies.co.nz": {
+"checked": "2026-12-09",
+"email": "admin@nzonlinepokies.co.nz",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "+64 9 353 7223",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.nzonlinepokies.co.nz"
+},
 "site:o-bank.com": {
 "checked": "2026-11-14",
 "email": "ir@o-bank.com",
@@ -192997,6 +194602,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.oddo-bhf.com/fr"
+},
+"site:oddschecker.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.oddschecker.com"
 },
 "site:odeabank.com.tr": {
 "checked": "2026-11-12",
@@ -193455,6 +195071,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.olb.de"
+},
+"site:olbg.com": {
+"checked": "2026-12-09",
+"email": "support@olbg.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/olbg",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.olbg.com"
 },
 "site:oldfieldpartners.com": {
 "checked": "2026-11-13",
@@ -194181,6 +195810,19 @@
 "v": 2,
 "website": "https://onesourcevirtual.com"
 },
+"site:onetime.nl": {
+"checked": "2026-12-09",
+"email": "hello@onetime.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/onetimenl",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.onetime.nl"
+},
 "site:onetrading.com": {
 "checked": "2026-11-12",
 "email": "support@onetrading.com",
@@ -194217,6 +195859,19 @@
 "phone_from": "firm website",
 "website": "http://www.oney.com"
 },
+"site:online-casinos.com": {
+"checked": "2026-12-09",
+"email": "info@online-casinos.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/online-casinos-com",
+"note": "",
+"pages": 3,
+"phone": "+359882634802",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.online-casinos.com"
+},
 "site:online-service-corp.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -194252,6 +195907,45 @@
 "v": 2,
 "website": "https://online.unitedkash.com"
 },
+"site:onlinecasino1.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.onlinecasino1.nl"
+},
+"site:onlinecasino24.nl": {
+"checked": "2026-12-09",
+"email": "info@onlinecasino24.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "08002400022",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.onlinecasino24.nl"
+},
+"site:onlinecasinoground.nl": {
+"checked": "2026-12-09",
+"email": "info@onlinecasinoground.nl",
+"email_from": "firm website",
+"employees": 10,
+"linkedin": "https://www.linkedin.com/company/80284104",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.onlinecasinoground.nl"
+},
 "site:onlinepaymentplatform.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -194264,6 +195958,32 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.onlinepaymentplatform.com"
+},
+"site:onlinepoker.se": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.onlinepoker.se"
+},
+"site:onlineslots.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://onlineslots.nl"
 },
 "site:onlink.africa": {
 "checked": "2026-11-12",
@@ -194314,6 +196034,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.onstmettinger-bank.de"
+},
+"site:ontariobetguide.com": {
+"checked": "2026-12-09",
+"email": "info@ontariobetguide.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ontariobetguide.com"
 },
 "site:ontariocorp.llc": {
 "checked": "2026-11-12",
@@ -194456,6 +196189,19 @@
 "v": 2,
 "website": "https://www.openbank.es"
 },
+"site:openbookies.com": {
+"checked": "2026-12-09",
+"email": "contact@openbookies.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://openbookies.com"
+},
 "site:opendue.ar": {
 "checked": "2026-12-03",
 "email": "support+argentina@due.network",
@@ -194516,6 +196262,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.operis.com"
+},
+"site:oplichting.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/oplichting-com",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.oplichting.com"
 },
 "site:opofinance.com": {
 "checked": "2026-11-11",
@@ -196458,6 +198217,19 @@
 "v": 2,
 "website": "https://parex.finance"
 },
+"site:parisportifgain.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://parisportifgain.com"
+},
 "site:parityfx.com": {
 "checked": "2026-11-11",
 "email": "info@parityfx.com",
@@ -197357,6 +199129,72 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://payceler.com"
+},
+"site:paychex.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"licence_page": "https://www.paychex.com/human-resources/workers-compensation",
+"linkedin": "https://www.linkedin.com/company/paychex",
+"note": "",
+"pages": 4,
+"phone": "8337298200",
+"phone_from": "firm website",
+"us_licence_states": [
+"AK",
+"AL",
+"AR",
+"AZ",
+"CA",
+"CO",
+"CT",
+"DE",
+"FL",
+"GA",
+"HI",
+"IA",
+"ID",
+"IL",
+"IN",
+"KS",
+"KY",
+"LA",
+"MA",
+"MD",
+"ME",
+"MI",
+"MN",
+"MO",
+"MS",
+"MT",
+"NC",
+"ND",
+"NE",
+"NH",
+"NJ",
+"NM",
+"NV",
+"NY",
+"OH",
+"OK",
+"OR",
+"PA",
+"RI",
+"SC",
+"SD",
+"TN",
+"TX",
+"UT",
+"VA",
+"VT",
+"WA",
+"WI",
+"WV",
+"WY"
+],
+"v": 2,
+"website": "http://www.paychex.com"
 },
 "site:paychip.ca": {
 "checked": "2026-11-12",
@@ -200300,6 +202138,19 @@
 "v": 2,
 "website": "https://picar.live"
 },
+"site:pickswise.com": {
+"checked": "2026-12-09",
+"email": "general@pickswise.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.pickswise.com"
+},
 "site:picpay.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -200915,6 +202766,19 @@
 "v": 2,
 "website": "https://plaude.io"
 },
+"site:playcasino.com": {
+"checked": "2026-12-09",
+"email": "support@playcasino.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/playcasino",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.playcasino.com/es/casinos-online-en-colombia"
+},
 "site:playnumbersgame.com": {
 "checked": "2026-11-13",
 "email": "",
@@ -201086,6 +202950,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://pluspay.one"
+},
+"site:pluto.markets": {
+"checked": "2026-12-09",
+"email": "support@pluto.markets",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/pluto-markets",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://pluto.markets"
 },
 "site:plutos.de": {
 "checked": "2026-11-12",
@@ -201272,6 +203149,19 @@
 "v": 2,
 "website": "https://www.pointra.com"
 },
+"site:pokernews.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.pokernews.com"
+},
 "site:pokerstars.dk": {
 "checked": "2026-11-14",
 "email": "",
@@ -201306,6 +203196,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://pokerstars.fr"
+},
+"site:pokerstars.it": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.pokerstars.it"
 },
 "site:pokowave.com": {
 "checked": "2026-11-12",
@@ -203222,6 +205123,19 @@
 "v": 2,
 "website": "https://www.punjabmoneyexchange.com"
 },
+"site:puntguide.com.au": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "1800858858",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://puntguide.com.au"
+},
 "site:puprime.com": {
 "checked": "2026-11-11",
 "email": "info@puprime.com",
@@ -204602,6 +206516,19 @@
 "v": 2,
 "website": "https://www.rac.co.uk"
 },
+"site:race.com.au": {
+"checked": "2026-12-09",
+"email": "admin@race.com.au",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://race.com.au"
+},
 "site:rach.finance": {
 "checked": "2026-11-12",
 "email": "hi@rach.finance",
@@ -205069,6 +206996,19 @@
 "v": 2,
 "website": "http://www.raiba-seenplatte.de"
 },
+"site:raiba-smue-stauden.de": {
+"checked": "2026-12-09",
+"email": "info@raiba-smue-stauden.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/raiffeisenbank-schwabm%C3%BCnchen-stauden-eg",
+"note": "",
+"pages": 3,
+"phone": "082325090",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.raiba-smue-stauden.de"
+},
 "site:raiba-steingaden.de": {
 "checked": "2026-11-14",
 "email": "info@raiba-steingaden.de",
@@ -205386,6 +207326,19 @@
 "v": 2,
 "website": "https://raisinsoftware.org"
 },
+"site:raketech.com": {
+"checked": "2026-12-09",
+"email": "contact@raketech.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/raketech",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://raketech.com"
+},
 "site:rakmoneyexchange.com": {
 "checked": "2026-11-11",
 "email": "info@rakmoneyexchange.com",
@@ -205680,6 +207633,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://ratefer.com"
+},
+"site:ratetop10casinouk.co.uk": {
+"checked": "2026-12-09",
+"email": "contact@ratetop10casinouk.co.uk",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.ratetop10casinouk.co.uk/affiliate-disclosure"
 },
 "site:rathbones.com": {
 "checked": "2026-11-11",
@@ -206843,13 +208809,16 @@
 "website": "https://rcgforex.ca"
 },
 "site:rcibank.co.uk": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "hello@rcibank.co.uk",
 "email_from": "firm website",
+"employees": 0,
+"linkedin": "",
 "note": "",
-"pages": 2,
+"pages": 4,
 "phone": "+443456056050",
 "phone_from": "firm website",
+"v": 2,
 "website": "http://www.rcibank.co.uk"
 },
 "site:rcibs.com": {
@@ -208204,6 +210173,19 @@
 "v": 2,
 "website": "https://www.revcap.co.uk"
 },
+"site:revistaosabia.com": {
+"checked": "2026-12-09",
+"email": "contact@revistaosabia.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.revistaosabia.com"
+},
 "site:revolut.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -208329,6 +210311,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://rg-markets.com"
+},
+"site:rg.org": {
+"checked": "2026-12-09",
+"email": "support@rg.org",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/thergmedia",
+"note": "",
+"pages": 1,
+"phone": "1-866-531-2600",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://rg.org"
 },
 "site:rgare.com": {
 "checked": "2026-11-14",
@@ -208738,6 +210733,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://rivalo.bet.br"
+},
+"site:rivatrade.com": {
+"checked": "2026-12-09",
+"email": "support@rivatrade.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.rivatrade.com"
 },
 "site:river.com": {
 "checked": "2026-11-12",
@@ -209181,6 +211189,19 @@
 "v": 2,
 "website": "https://rock.one"
 },
+"site:rocketfuel.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://rocketfuel.com"
+},
 "site:rocketscash.com": {
 "checked": "2026-11-11",
 "email": "support@rocketscash.com",
@@ -209466,13 +211487,14 @@
 "website": "https://www.rothesay.com"
 },
 "site:rothschild-cie.fr": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
 "note": "ConnectTimeout",
 "pages": 0,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "http://www.rothschild-cie.fr"
 },
 "site:rothschildandco.com": {
@@ -209501,6 +211523,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.rottaler-raiba.de"
+},
+"site:rouletteonlinespelen.nl": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.rouletteonlinespelen.nl"
 },
 "site:roxbury-am.com": {
 "checked": "2026-11-14",
@@ -212188,6 +214223,17 @@
 "v": 2,
 "website": "https://www.securcapmu.com"
 },
+"site:securecoin.solutions": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectTimeout",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://securecoin.solutions"
+},
 "site:secureforceservice.com": {
 "checked": "2026-11-11",
 "email": "info@secureforceservice.com",
@@ -214292,13 +216338,16 @@
 "website": "https://simetriapay.ca"
 },
 "site:simplecoin.eu": {
-"checked": "2026-11-08",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/simplecoin",
 "note": "",
 "pages": 1,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://www.simplecoin.eu"
 },
 "site:simplepin.com": {
@@ -214489,6 +216538,30 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.sino.de"
+},
+"site:sisal.it": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.sisal.it"
+},
+"site:sitiscommesse.com": {
+"checked": "2026-12-09",
+"email": "info@sitiscommesse.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/sitiscommesse",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.sitiscommesse.com"
 },
 "site:siuuex.com": {
 "checked": "2026-11-12",
@@ -214777,6 +216850,19 @@
 "v": 2,
 "website": "https://www.skrill.com/en"
 },
+"site:skrillcasino.fi": {
+"checked": "2026-12-09",
+"email": "info@skrillcasino.fi",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "0800 100 101",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://skrillcasino.fi"
+},
 "site:skyboundcapital.com": {
 "checked": "2026-11-14",
 "email": "info@skyboundcapital.com",
@@ -214976,6 +217062,28 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://slots.bet365.eshttps://mobile.bet365.eshttps://casino.bet365.eshttps://www.bet365.eshttps://poker.bet365.es"
+},
+"site:slotstars.eshttps:": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://SlotStars.eshttps://www.bacanaplay.eshttps://www.gentingcasino.eshttps://www.megacasinos.eshttps://www.royale500.eshttps://www.44-aces.eshttps://www.geckoplay.eshttps://www.ahtigames.eshttps://www.swiftcasino.eshttps://www.regencycasino.eshttps://www.playtoro.eshttps://lordping.eshttps://www.PlayJango.eshttps://www.slotsmagic.eshttps://www.ice36.eshttps://www.LuckyVegas.eshttps://www.PlayKasino.eshttps://www.metalcasino.eshttps://www.lunacasino.eshttps://www.spingenie.eshttps://www.eucasino.eshttps://www.PrimeCasino.eshttps://www.slingocasino.eshttps://www.playuzu.es"
+},
+"site:slotstemple.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.slotstemple.com"
 },
 "site:sls-direkt.de": {
 "checked": "2026-11-12",
@@ -215368,6 +217476,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "http://www.smth.jp/en/index.html"
+},
+"site:snai.it": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.snai.it"
 },
 "site:snappay.ca": {
 "checked": "2026-11-12",
@@ -215796,6 +217915,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.solcasino.es"
+},
+"site:solcasino.eshttps:": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.solcasino.eshttps://sol.es"
 },
 "site:solertiacapitaladvisors.com": {
 "checked": "2026-11-14",
@@ -219211,13 +221341,16 @@
 "website": "https://spendthebits.com"
 },
 "site:speqtrus.com": {
-"checked": "2026-11-07",
-"email": "",
+"checked": "2026-12-09",
+"email": "office@speqtrus.com",
 "email_from": "firm website",
-"note": "ConnectTimeout",
-"pages": 0,
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://speqtrus.com"
 },
 "site:sperrer.de": {
@@ -220077,6 +222210,19 @@
 "v": 2,
 "website": "https://www.sportium.es"
 },
+"site:sportsbookreview.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.sportsbookreview.com"
+},
 "site:sportsengine.com": {
 "checked": "2026-11-11",
 "email": "",
@@ -220102,6 +222248,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.sportspay.com"
+},
+"site:sportwettenzentrale.de": {
+"checked": "2026-12-09",
+"email": "info@sportwettenzentrale.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "08001372700",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://sportwettenzentrale.de"
 },
 "site:sporty.bet.br": {
 "checked": "2026-11-12",
@@ -220344,6 +222503,17 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.squareup.com/gb/en"
+},
+"site:squawka.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.squawka.com"
 },
 "site:sr-bank.no": {
 "checked": "2026-11-12",
@@ -220684,6 +222854,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.stabyl.com"
+},
+"site:stackinsat.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://stackinsat.com"
 },
 "site:staddenforbes.com": {
 "checked": "2026-11-11",
@@ -222199,6 +224382,19 @@
 "v": 2,
 "website": "https://www.suntera.com"
 },
+"site:suomenkielisetnettikasinot.org": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.suomenkielisetnettikasinot.org"
+},
 "site:supa.red": {
 "checked": "2026-11-12",
 "email": "",
@@ -222441,6 +224637,19 @@
 "phone": "004687359000",
 "phone_from": "firm website",
 "website": "https://svea.com"
+},
+"site:svenskacasino.se": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://svenskacasino.se"
 },
 "site:svhealthinvestors.com": {
 "checked": "2026-11-13",
@@ -223324,6 +225533,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://tachyonix.info"
+},
+"site:tacobell.com": {
+"checked": "2026-12-09",
+"email": "rewards@tacobell.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/taco-bell",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.tacobell.com"
 },
 "site:tacpartners.com": {
 "checked": "2026-11-13",
@@ -225200,6 +227422,19 @@
 "v": 2,
 "website": "https://www.thankswp.com"
 },
+"site:thatsagoal.com": {
+"checked": "2026-12-09",
+"email": "editor@thatsagoal.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.thatsagoal.com"
+},
 "site:thaurus.com": {
 "checked": "2026-11-17",
 "email": "support@thaurus.com",
@@ -225312,6 +227547,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://thebalanceapp.com"
+},
+"site:theballiestable.co.za": {
+"checked": "2026-12-09",
+"email": "help@theballiestable.co.za",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "0800006008",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://theballiestable.co.za"
 },
 "site:theblock.co": {
 "checked": "2026-11-12",
@@ -226279,6 +228527,17 @@
 "v": 2,
 "website": "HTTPS://TILLPAYMENTS.COM"
 },
+"site:time2play.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "HTTP 403",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://time2play.com/ca-en"
+},
 "site:tinbox.app": {
 "checked": "2026-11-06",
 "email": "support@tinbox.app",
@@ -226929,6 +229188,32 @@
 "v": 2,
 "website": "https://toonieholding.com"
 },
+"site:top-casino.nl": {
+"checked": "2026-12-09",
+"email": "contact@top-casino.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/showcase/top-casino",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.top-casino.nl"
+},
+"site:top10casinosites.nl": {
+"checked": "2026-12-09",
+"email": "mike@top10casinosites.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/top10casinosites-nl",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.top10casinosites.nl"
+},
 "site:topconnectltd.co.uk": {
 "checked": "2026-11-11",
 "email": "hello@topconnectltd.co.uk",
@@ -227031,6 +229316,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.topstonecap.com"
+},
+"site:toptier-casino.com": {
+"checked": "2026-12-09",
+"email": "info@toptiercasinos.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://toptier-casino.com/it-it"
 },
 "site:topupmoneytransfer.com": {
 "checked": "2026-11-11",
@@ -228095,6 +230393,19 @@
 "v": 2,
 "website": "https://transferlow.com"
 },
+"site:transfermarkt.nl": {
+"checked": "2026-12-09",
+"email": "info@transfermarkt.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/transfermarkt-gmbh",
+"note": "",
+"pages": 2,
+"phone": "(040) 6704821-20",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.transfermarkt.nl"
+},
 "site:transfermate.com": {
 "checked": "2026-11-11",
 "email": "uk@transfermate.com",
@@ -228686,13 +230997,16 @@
 "website": "https://TRIO.COM.BR"
 },
 "site:triodos.co.uk": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/triodos-bank",
 "note": "",
 "pages": 4,
 "phone": "",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://www.triodos.co.uk"
 },
 "site:triodos.com": {
@@ -230227,13 +232541,16 @@
 "website": "https://www.ujjivansfb.bank.in"
 },
 "site:uk.abchina.com": {
-"checked": "2026-11-07",
+"checked": "2026-12-09",
 "email": "",
 "email_from": "firm website",
+"employees": 0,
+"linkedin": "",
 "note": "",
 "pages": 3,
 "phone": "+4402071548300",
 "phone_from": "firm website",
+"v": 2,
 "website": "https://www.uk.abchina.com"
 },
 "site:uk.adp.com": {
@@ -231410,6 +233727,19 @@
 "v": 2,
 "website": "https://urightcompany.com"
 },
+"site:us.brinks.com": {
+"checked": "2026-12-09",
+"email": "brinkscentralizedcare@brinks.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/brinks",
+"note": "",
+"pages": 2,
+"phone": "1-844-818-6210",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://us.brinks.com"
+},
 "site:usa.evelyn.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -232169,6 +234499,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.valuanalysis.com"
+},
+"site:valuebets.uk": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://valuebets.uk"
 },
 "site:valueplus.mu": {
 "checked": "2026-12-03",
@@ -233815,6 +236158,19 @@
 "v": 2,
 "website": "https://vell.net"
 },
+"site:vellaris-ca.com": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://vellaris-ca.com"
+},
 "site:vellis.financial": {
 "checked": "2026-11-12",
 "email": "",
@@ -234377,6 +236733,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.versus.es"
+},
+"site:versus.trade": {
+"checked": "2026-12-09",
+"email": "support@versus.trade",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/versus-trade",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://versus.trade"
 },
 "site:versusarthritis.org": {
 "checked": "2026-11-13",
@@ -235094,6 +237463,17 @@
 "v": 2,
 "website": "https://vitamoney.ca"
 },
+"site:vitawallet.ar": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.vitawallet.ar"
+},
 "site:vitesse.io": {
 "checked": "2026-11-11",
 "email": "",
@@ -235642,6 +238022,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.vobawhv.de"
+},
+"site:voetbalwedden.eu": {
+"checked": "2026-12-09",
+"email": "info@voetbalwedden.eu",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/voetbalwedden-eu",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://voetbalwedden.eu"
 },
 "site:voice-kink.co.uk": {
 "checked": "2026-11-11",
@@ -239042,6 +241435,19 @@
 "v": 2,
 "website": "https://www.wegopayglobal.com"
 },
+"site:welcomebonus.ca": {
+"checked": "2026-12-09",
+"email": "webmaster@welcomebonus.ca",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 1,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://welcomebonus.ca"
+},
 "site:welcometothejungle.com": {
 "checked": "2026-11-12",
 "email": "",
@@ -239401,6 +241807,19 @@
 "v": 2,
 "website": "https://www.wetradesc.com"
 },
+"site:wettsites.de": {
+"checked": "2026-12-09",
+"email": "info@wettsites.de",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://wettsites.de"
+},
 "site:weur.io": {
 "checked": "2026-11-08",
 "email": "",
@@ -239499,6 +241918,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.which.co.uk"
+},
+"site:whichbet.co.uk": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 3,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.whichbet.co.uk"
 },
 "site:whirelandplc.com": {
 "checked": "2026-11-12",
@@ -239666,6 +242098,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://WWW.WIISAPAY.COM"
+},
+"site:wijzerspelen.nl": {
+"checked": "2026-12-09",
+"email": "info@wijzerspelen.nl",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://wijzerspelen.nl"
 },
 "site:willdaywm.co.uk": {
 "checked": "2026-11-14",
@@ -240730,6 +243175,19 @@
 "v": 2,
 "website": "https://www.wrmgroup.net"
 },
+"site:wsn.com": {
+"checked": "2026-12-09",
+"email": "sales@wsn.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/world-sports-network",
+"note": "",
+"pages": 4,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.wsn.com"
+},
 "site:wsw-pm.de": {
 "checked": "2026-11-12",
 "email": "info@wsw-pm.de",
@@ -241422,6 +243880,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://www.xmtrading.com"
+},
+"site:xn--onlinecasinosterreich-sec.at": {
+"checked": "2026-12-09",
+"email": "support@casinova.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "",
+"note": "",
+"pages": 2,
+"phone": "01 544 13 57",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.xn--onlinecasinosterreich-sec.at"
 },
 "site:xorapay.com": {
 "checked": "2026-11-12",
@@ -242581,6 +245052,17 @@
 "v": 2,
 "website": "https://www.zebedeecapital.com"
 },
+"site:zebet.eshttps:": {
+"checked": "2026-12-09",
+"email": "",
+"email_from": "firm website",
+"note": "ConnectionError",
+"pages": 0,
+"phone": "",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.zebet.eshttps://www.zeturf.es"
+},
 "site:zebracambio.com.br": {
 "checked": "2026-11-11",
 "email": "sac@saygogroup.com.br",
@@ -242657,6 +245139,19 @@
 "phone_from": "firm website",
 "v": 2,
 "website": "https://zenbanq.com"
+},
+"site:zendesk.com": {
+"checked": "2026-12-09",
+"email": "ask.gcr@zendesk.com",
+"email_from": "firm website",
+"employees": 0,
+"linkedin": "https://www.linkedin.com/company/zendesk",
+"note": "",
+"pages": 3,
+"phone": "18888519456",
+"phone_from": "firm website",
+"v": 2,
+"website": "https://www.zendesk.com"
 },
 "site:zendrapp.com": {
 "checked": "2026-11-11",
@@ -243560,93 +246055,93 @@
 "website": "https://zyvest.com"
 },
 "wd:cc": {
-"AD": "2026-12-08",
-"AE": "2026-12-08",
-"AR": "2026-12-08",
-"AT": "2026-12-08",
-"AU": "2026-12-08",
-"AW": "2026-12-08",
-"BD": "2026-12-08",
-"BE": "2026-12-08",
-"BG": "2026-12-08",
-"BM": "2026-12-08",
-"BN": "2026-12-08",
-"BR": "2026-12-08",
-"BS": "2026-12-08",
-"BZ": "2026-12-08",
-"CA": "2026-12-08",
-"CH": "2026-12-08",
-"CL": "2026-12-08",
-"CO": "2026-12-08",
-"CR": "2026-12-08",
-"CW": "2026-12-08",
-"CY": "2026-12-08",
-"CZ": "2026-12-08",
-"DE": "2026-12-08",
-"DK": "2026-12-08",
-"DO": "2026-12-08",
-"EC": "2026-12-08",
-"EE": "2026-12-08",
-"EG": "2026-12-08",
-"ES": "2026-12-08",
-"ET": "2026-12-08",
-"FI": "2026-12-08",
-"FJ": "2026-12-08",
-"FR": "2026-12-08",
-"GB": "2026-12-08",
-"GE": "2026-12-08",
-"GG": "2026-12-08",
-"GM": "2026-12-08",
-"GR": "2026-12-08",
-"HK": "2026-12-08",
-"HR": "2026-12-08",
-"HU": "2026-12-08",
-"ID": "2026-12-08",
-"IE": "2026-12-08",
-"IM": "2026-12-08",
-"IN": "2026-12-08",
-"IS": "2026-12-08",
-"IT": "2026-12-08",
-"JE": "2026-12-08",
-"KR": "2026-12-08",
-"LI": "2026-12-08",
-"LT": "2026-12-08",
-"LU": "2026-12-08",
-"LV": "2026-12-08",
-"MC": "2026-12-08",
-"MD": "2026-12-08",
-"ME": "2026-12-08",
-"MN": "2026-12-08",
-"MT": "2026-12-08",
-"MU": "2026-12-08",
-"MW": "2026-12-08",
-"MY": "2026-12-08",
-"NA": "2026-12-08",
-"NG": "2026-12-08",
-"NL": "2026-12-08",
-"NO": "2026-12-08",
-"NZ": "2026-12-08",
-"OM": "2026-12-08",
-"PL": "2026-12-08",
-"PT": "2026-12-08",
-"RO": "2026-12-08",
-"RS": "2026-12-08",
-"SC": "2026-12-08",
-"SE": "2026-12-08",
-"SG": "2026-12-08",
-"SI": "2026-12-08",
-"SK": "2026-12-08",
-"SM": "2026-12-08",
-"TC": "2026-12-08",
-"TH": "2026-12-08",
-"TO": "2026-12-08",
-"TR": "2026-12-08",
-"TW": "2026-12-08",
-"US": "2026-12-08",
-"UY": "2026-12-08",
-"VC": "2026-12-08",
-"VG": "2026-12-08",
-"ZA": "2026-12-08"
+"AD": "2026-12-09",
+"AE": "2026-12-09",
+"AR": "2026-12-09",
+"AT": "2026-12-09",
+"AU": "2026-12-09",
+"AW": "2026-12-09",
+"BD": "2026-12-09",
+"BE": "2026-12-09",
+"BG": "2026-12-09",
+"BM": "2026-12-09",
+"BN": "2026-12-09",
+"BR": "2026-12-09",
+"BS": "2026-12-09",
+"BZ": "2026-12-09",
+"CA": "2026-12-09",
+"CH": "2026-12-09",
+"CL": "2026-12-09",
+"CO": "2026-12-09",
+"CR": "2026-12-09",
+"CW": "2026-12-09",
+"CY": "2026-12-09",
+"CZ": "2026-12-09",
+"DE": "2026-12-09",
+"DK": "2026-12-09",
+"DO": "2026-12-09",
+"EC": "2026-12-09",
+"EE": "2026-12-09",
+"EG": "2026-12-09",
+"ES": "2026-12-09",
+"ET": "2026-12-09",
+"FI": "2026-12-09",
+"FJ": "2026-12-09",
+"FR": "2026-12-09",
+"GB": "2026-12-09",
+"GE": "2026-12-09",
+"GG": "2026-12-09",
+"GM": "2026-12-09",
+"GR": "2026-12-09",
+"HK": "2026-12-09",
+"HR": "2026-12-09",
+"HU": "2026-12-09",
+"ID": "2026-12-09",
+"IE": "2026-12-09",
+"IM": "2026-12-09",
+"IN": "2026-12-09",
+"IS": "2026-12-09",
+"IT": "2026-12-09",
+"JE": "2026-12-09",
+"KR": "2026-12-09",
+"LI": "2026-12-09",
+"LT": "2026-12-09",
+"LU": "2026-12-09",
+"LV": "2026-12-09",
+"MC": "2026-12-09",
+"MD": "2026-12-09",
+"ME": "2026-12-09",
+"MN": "2026-12-09",
+"MT": "2026-12-09",
+"MU": "2026-12-09",
+"MW": "2026-12-09",
+"MY": "2026-12-09",
+"NA": "2026-12-09",
+"NG": "2026-12-09",
+"NL": "2026-12-09",
+"NO": "2026-12-09",
+"NZ": "2026-12-09",
+"OM": "2026-12-09",
+"PL": "2026-12-09",
+"PT": "2026-12-09",
+"RO": "2026-12-09",
+"RS": "2026-12-09",
+"SC": "2026-12-09",
+"SE": "2026-12-09",
+"SG": "2026-12-09",
+"SI": "2026-12-09",
+"SK": "2026-12-09",
+"SM": "2026-12-09",
+"TC": "2026-12-09",
+"TH": "2026-12-09",
+"TO": "2026-12-09",
+"TR": "2026-12-09",
+"TW": "2026-12-09",
+"US": "2026-12-09",
+"UY": "2026-12-09",
+"VC": "2026-12-09",
+"VG": "2026-12-09",
+"ZA": "2026-12-09"
 },
 "wd:lei:097900CAKA0000233454": {
 "checked": "2026-11-11",
@@ -256658,6 +259153,7 @@
 "br_bcb:60872504": "Q1424293",
 "br_bcb:90400888": "Q2882087",
 "cfd_ae_cma:CP-0000791": "Q141519939",
+"cfd_ae_dfsa:F003742": "Q137162596",
 "cfd_au:318232": "Q137162596",
 "cfd_ch:CHE-107.512.885": "Q113466339",
 "cfd_cy:ae31261": "Q113466714",
