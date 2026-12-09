@@ -721,7 +721,7 @@
 "ch:01256046": {
 "employees": 9,
 "name": "ELECTROCOIN AUTOMATICS LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:01263252": {
 "employees": 0,
@@ -2452,7 +2452,7 @@
 "ch:03233475": {
 "employees": 0,
 "name": "HEART OF KENT HOSPICE PROMOTIONS LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:03234484": {
 "employees": 5,
@@ -3325,6 +3325,11 @@
 "name": "PLANET TELECOM LIMITED",
 "period": "2025-08-31"
 },
+"ch:03826930": {
+"employees": 2,
+"name": "PGD STRATEGY LIMITED",
+"period": "2026-08-31"
+},
 "ch:03831972": {
 "employees": 19,
 "name": "The Ship Limited",
@@ -3817,7 +3822,7 @@
 "ch:04101449": {
 "employees": 1,
 "name": "HAMPSHIRE &amp; ISLE OF WIGHT OPPORTUNITY SOCIETY LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:04101628": {
 "employees": 2,
@@ -4966,6 +4971,11 @@
 "name": "Gunwharf News Ltd",
 "period": "2025-10-31"
 },
+"ch:04502952": {
+"employees": 4,
+"name": "ACE Money Transfer Limited",
+"period": "2025-12-31"
+},
 "ch:04503887": {
 "employees": 0,
 "name": "NORMANS NEWS LIMITED",
@@ -5571,9 +5581,9 @@
 "period": "2025-03-31"
 },
 "ch:04673787": {
-"employees": 7,
-"name": "A.J.AUTOMATIC MACHINE CO.LTD",
-"period": "2025-03-31"
+"employees": 8,
+"name": "A.J.Automatic Machine Co.Ltd",
+"period": "2026-03-31"
 },
 "ch:04675346": {
 "employees": 5,
@@ -12685,9 +12695,9 @@
 "period": "2026-01-31"
 },
 "ch:06832517": {
-"employees": 1,
-"name": "FTFT FINANCE UK LIMITED",
-"period": "2025-02-28"
+"employees": 0,
+"name": "Ftft Finance UK Limited",
+"period": "2026-02-28"
 },
 "ch:06833430": {
 "employees": 2,
@@ -20181,6 +20191,11 @@
 "ch:08111736": {
 "employees": 1,
 "name": "GRANTS PAYMENTSOLUTIONS LTD",
+"period": "2025-12-31"
+},
+"ch:08111867": {
+"employees": 7,
+"name": "KABAYAN CAPITAL LTD",
 "period": "2025-12-31"
 },
 "ch:08112976": {
@@ -41578,6 +41593,13 @@
 "name": "VARAHA LIMITED",
 "period": "2025-03-31"
 },
+"ch:11274910": {
+"currency": "GBP",
+"employees": 5,
+"name": "Rhodon Investment Management Limited",
+"period": "2026-03-31",
+"revenue": 2482260.0
+},
 "ch:11275264": {
 "employees": 0,
 "name": "PENNY LANE CREDIT SERVICES LTD",
@@ -46562,6 +46584,11 @@
 "employees": 1,
 "name": "G &amp; J SAMRA RETAIL LTD",
 "period": "2026-01-31"
+},
+"ch:11738020": {
+"employees": 32,
+"name": "HH Direct Marketing Ltd",
+"period": "2026-03-31"
 },
 "ch:11738296": {
 "employees": 0,
@@ -74544,7 +74571,7 @@
 "ch:14944124": {
 "employees": 0,
 "name": "Intergamesolutions Ltd",
-"period": "2025-06-30"
+"period": "2026-06-30"
 },
 "ch:14944229": {
 "employees": 5,
@@ -87727,6 +87754,11 @@
 "name": "BOSTON AND ALEXANDER LLP",
 "period": "2026-03-31"
 },
+"ch:OC355922": {
+"employees": 18,
+"name": "Highclere International Investors LLP",
+"period": "2026-03-31"
+},
 "ch:OC359992": {
 "employees": 0,
 "name": "HANSON PEAK LLP",
@@ -93467,7 +93499,7 @@
 "period": "2025-03-31",
 "revenue": 3229304.0
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-08.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-09.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -93548,6 +93580,7 @@
 "Accounts_Bulk_Data-2026-12-04.zip",
 "Accounts_Bulk_Data-2026-12-05.zip",
 "Accounts_Bulk_Data-2026-12-08.zip",
+"Accounts_Bulk_Data-2026-12-09.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -101275,6 +101308,1130 @@
 "revenue_year": "2016",
 "sites": [
 "https://www.itau.com.br"
+]
+},
+"q:Q142437069": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://validvent.com"
+]
+},
+"q:Q142437071": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.osl.com/eu"
+]
+},
+"q:Q142437072": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.bingx.eu"
+]
+},
+"q:Q142437074": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.belayer.bg"
+]
+},
+"q:Q142437075": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://altcoins.bg"
+]
+},
+"q:Q142437076": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://digitalassist.bg"
+]
+},
+"q:Q142437077": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.ffdigital.eu"
+]
+},
+"q:Q142437081": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.pelicaneu.com"
+]
+},
+"q:Q142437083": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.noemon.finance"
+]
+},
+"q:Q142437084": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.j2tx.com"
+]
+},
+"q:Q142437085": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.daskkrypto.eu"
+]
+},
+"q:Q142437086": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.nagax.com/eu"
+]
+},
+"q:Q142437087": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://em.ron.in"
+]
+},
+"q:Q142437088": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.krypto-knight.com"
+]
+},
+"q:Q142437091": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.noemon.tech"
+]
+},
+"q:Q142437092": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.crypto.unlimit.com"
+]
+},
+"q:Q142437093": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.complycrypto.eu"
+]
+},
+"q:Q142437094": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://tothemoon.com"
+]
+},
+"q:Q142437095": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://solidgate.com/casp"
+]
+},
+"q:Q142437097": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.aquillanummus.com"
+]
+},
+"q:Q142437098": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.cloverum.com"
+]
+},
+"q:Q142437100": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.invity.io"
+]
+},
+"q:Q142437103": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.pluso.cz"
+]
+},
+"q:Q142437104": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://coinero.cz"
+]
+},
+"q:Q142437105": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.goldengate.cz"
+]
+},
+"q:Q142437106": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://bit.plus"
+]
+},
+"q:Q142437107": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.simplecoin.eu"
+]
+},
+"q:Q142437108": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.altlift.cz"
+]
+},
+"q:Q142437128": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.crossmint.com"
+]
+},
+"q:Q142437129": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.criptan.com"
+]
+},
+"q:Q142437131": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://minos.global"
+]
+},
+"q:Q142437132": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.prosegurcrypto.com"
+]
+},
+"q:Q142437133": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://iqana.io"
+]
+},
+"q:Q142437134": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://fazilcrypto.com/es"
+]
+},
+"q:Q142437135": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://cryptopocket.io"
+]
+},
+"q:Q142437136": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.goin.app"
+]
+},
+"q:Q142437162": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.bcash.eu"
+]
+},
+"q:Q142437163": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.xeniosblockchaingroup.com"
+]
+},
+"q:Q142437164": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.capitalwallet.com/eu"
+]
+},
+"q:Q142437165": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://electrocoin.eu/hr"
+]
+},
+"q:Q142437166": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://whitely.hr/hr"
+]
+},
+"q:Q142437169": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.bitstore.net"
+]
+},
+"q:Q142437171": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://kriptomat.hr"
+]
+},
+"q:Q142437172": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.inkapital.hr"
+]
+},
+"q:Q142437173": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.interactivebrokers.ie"
+]
+},
+"q:Q142437174": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://myntkaup.is"
+]
+},
+"q:Q142437175": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://WWW.CHECKSIG.COM"
+]
+},
+"q:Q142437176": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://coinflip.tech/it-IT"
+]
+},
+"q:Q142437177": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://riv-digital.it"
+]
+},
+"q:Q142437178": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.conio.com"
+]
+},
+"q:Q142437180": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.sella.it"
+]
+},
+"q:Q142437181": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://cryptosmart.it"
+]
+},
+"q:Q142437182": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://youngplatform.com"
+]
+},
+"q:Q142437183": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://hodli.com"
+]
+},
+"q:Q142437184": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.hercle.financial"
+]
+},
+"q:Q142437185": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.youhodler.eu"
+]
+},
+"q:Q142437186": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.wydencapital.com/en"
+]
+},
+"q:Q142437188": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.celsion-finance.com"
+]
+},
+"q:Q142437189": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.rulematch.com/europe"
+]
+},
+"q:Q142437192": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.bitcoinsuisse.com"
+]
+},
+"q:Q142437193": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.sygnum.com/eu"
+]
+},
+"q:Q142437194": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://smartvalor.com/en"
+]
+},
+"q:Q142437196": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://kaiserpartner.bank"
+]
+},
+"q:Q142437197": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.paymonade.tech"
+]
+},
+"q:Q142437198": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://myriadcapital.lt"
+]
+},
+"q:Q142437199": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.newrails.xyz"
+]
+},
+"q:Q142437200": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://blueemi.com"
+]
+},
+"q:Q142437206": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.swissquote.com/en-lu/private"
+]
+},
+"q:Q142437207": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.b2c2.com"
+]
+},
+"q:Q142437210": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://stokr.io"
+]
+},
+"q:Q142437211": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.sc.com"
+]
+},
+"q:Q142437212": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://bitflyer.com/en-eu"
+]
+},
+"q:Q142437214": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.bridge.xyz"
+]
+},
+"q:Q142437215": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.enum8.com"
+]
+},
+"q:Q142437217": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://ripple.com"
+]
+},
+"q:Q142437218": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://paybis.com"
+]
+},
+"q:Q142437224": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://neverless.com"
+]
+},
+"q:Q142437225": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://eu.backpack.exchange"
+]
+},
+"q:Q142437226": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.twino.eu/en"
+]
+},
+"q:Q142437227": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.kangaexchange.eu"
+]
+},
+"q:Q142437228": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://hfinance.eu"
+]
+},
+"q:Q142437229": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.bleap.finance"
+]
+},
+"q:Q142437230": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://nodu.fi"
+]
+},
+"q:Q142437231": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.hansepay.de"
+]
+},
+"q:Q142437232": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://noah.com/en/eu"
+]
+},
+"q:Q142437238": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://cc.com.mt"
+]
+},
+"q:Q142437242": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://bequant.pro"
+]
+},
+"q:Q142437243": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.figma.com/design/mQlpK97GfMFNAlXToGX4oq/VSC-Landing?node-id=0-1&t=OZ977XpGYqyBbDWr-1"
+]
+},
+"q:Q142437244": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://sbm.bank"
+]
+},
+"q:Q142437254": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.akj.com"
+]
+},
+"q:Q142437255": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.tyrmarkets.net/no"
+]
+},
+"q:Q142437257": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://barebitcoin.no"
+]
+},
+"q:Q142437258": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://nbx.com"
+]
+},
+"q:Q142437259": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://bisonbank.com"
+]
+},
+"q:Q142437261": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.gatehub.net"
+]
+},
+"q:Q142437262": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.iconomi.com"
+]
+},
+"q:Q142437263": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://okazio.sk"
+]
+},
+"q:Q142437365": {
+"checked": "2026-12-09",
+"linkedin": "https://www.linkedin.com/company/advanced-telecom-services-s-r-o",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.atspraha.cz/en",
+"https://www.atspraha.cz"
+]
+},
+"q:Q142437635": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://mtf.perpetuals.com"
+]
+},
+"q:Q142437636": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.anycoin.cz"
+]
+},
+"q:Q142437639": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.penning.io"
+]
+},
+"q:Q142437640": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.lunar.app/dk/privat/krypto"
+]
+},
+"q:Q142437641": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://gc.exchange"
+]
+},
+"q:Q142437642": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.northstake.dk"
+]
+},
+"q:Q142437643": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.coinify.com"
+]
+},
+"q:Q142437645": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.januar.com"
+]
+},
+"q:Q142437646": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.safelynx.io"
+]
+},
+"q:Q142437647": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://lightyear.com"
+]
+},
+"q:Q142437648": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://eu.lightspark.com"
+]
+},
+"q:Q142437651": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://http://www.opendue.com"
+]
+},
+"q:Q142437658": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.openpayd.com"
+]
+},
+"q:Q142437712": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://whitebit.eu"
+]
+},
+"q:Q142437713": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.capital.com"
+]
+},
+"q:Q142437716": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.damex.io"
+]
+},
+"q:Q142437717": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://bvnk.com"
+]
+},
+"q:Q142437718": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://Olmipay.com"
+]
+},
+"q:Q142437719": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://stablemint.io"
+]
+},
+"q:Q142437720": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://strike.me/en-GB"
+]
+},
+"q:Q142437722": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://legion.cc"
+]
+},
+"q:Q142437803": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": []
+},
+"q:Q142437805": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.falconx.io"
+]
+},
+"q:Q142437806": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://xcoins.com/en"
+]
+},
+"q:Q142437807": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.everest.org"
+]
+},
+"q:Q142437821": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://floin.com"
+]
+},
+"q:Q142437822": {
+"checked": "2026-12-09",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"https://www.k33.com"
 ]
 },
 "q:Q1425085": {
@@ -259159,10 +260316,14 @@
 "cfd_cy:ae31261": "Q113466714",
 "cfd_cy:ae33701": "Q75203366",
 "cfd_cy:ae3492": "Q65122080",
+"cfd_cy:ae40591": "Q142437097",
 "cfd_cy:ae40592": "Q75203373",
 "cfd_cy:ae42340": "Q137779118",
 "cfd_cy:ae45049": "Q141519947",
+"cfd_cy:ae48231": "Q142437081",
+"cfd_cy:ae50116": "Q142437083",
 "cfd_cy:ae50619": "Q141987271",
+"cfd_cy:ae51349": "Q142437635",
 "cfd_cy:ae52079": "Q110461223",
 "cfd_cy:ae5633": "Q133815052",
 "cfd_eu:0W2PZJM8XOY22M4GG883": "Q1183542",
@@ -259184,8 +260345,10 @@
 "cfd_eu:213800VKA8OF2G91X349": "Q113464357",
 "cfd_eu:213800W1NGBLERUS6M39": "Q108570679",
 "cfd_eu:23B6332KMR0JIZLJG565": "Q131539850",
+"cfd_eu:25490004TC93R2OKW073": "Q142437083",
 "cfd_eu:2549000MXQ8UZM1BF851": "Q131553687",
 "cfd_eu:2549007H11SP7GCXGN21": "Q131553718",
+"cfd_eu:254900BBBJZF2IE8EN54": "Q142437647",
 "cfd_eu:254900DOHD6ZQSF7GZ43": "Q131553692",
 "cfd_eu:254900GTP4UXQO1UMI36": "Q137779176",
 "cfd_eu:254900LOGSLNAC8P4T19": "Q131553691",
@@ -259228,6 +260391,7 @@
 "cfd_eu:391200CDQ7X2QTQZL888": "Q21036462",
 "cfd_eu:391200DZOPWUHRZZM418": "Q1589571",
 "cfd_eu:391200EGNWPBM3RJ5882": "Q29019822",
+"cfd_eu:391200EKTIW0OR813R66": "Q142437238",
 "cfd_eu:391200EXQ8RMJF0SLW44": "Q18628887",
 "cfd_eu:391200GMTVGSRN2HEJ21": "Q124398497",
 "cfd_eu:391200IEV1ZDPNC0US12": "Q2307353",
@@ -259525,6 +260689,7 @@
 "cfd_eu:529900DLAJ534R7YPF91": "Q22915306",
 "cfd_eu:529900DOO8VDUMU17A39": "Q16219358",
 "cfd_eu:529900DPL9DTMHQAME41": "Q1787809",
+"cfd_eu:529900DPOQPLDSF3R482": "Q142437196",
 "cfd_eu:529900DRQG5K51MKI862": "Q1347636",
 "cfd_eu:529900DSJ4S9VXG0FS94": "Q1455437",
 "cfd_eu:529900DTJBS7IK0LHB77": "Q1575597",
@@ -259969,6 +261134,7 @@
 "cfd_eu:529900ZW3QH424NY3959": "Q16295290",
 "cfd_eu:5493000IQQ05Y25L0V92": "Q114587086",
 "cfd_eu:5493000LM0MZ4JPMGM90": "Q1277898",
+"cfd_eu:5493001B9LDFCQUY9273": "Q142437173",
 "cfd_eu:5493004I3LZM39BWHQ75": "Q325789",
 "cfd_eu:54930056IRBXK0Q1FP96": "Q9598744",
 "cfd_eu:5493005A90DEIXLTT406": "Q28877433",
@@ -259993,6 +261159,7 @@
 "cfd_eu:549300JB1P61FUTPEZ75": "Q12778981",
 "cfd_eu:549300JXFHK9ZR8N7I05": "Q17415828",
 "cfd_eu:549300LO6BJXOY8V8320": "Q17749878",
+"cfd_eu:549300M2IHOB9P5WE714": "Q142437206",
 "cfd_eu:549300M4RJ55T8T60N04": "Q17749877",
 "cfd_eu:549300NBLHT5Z7ZV1241": "Q2023224",
 "cfd_eu:549300ND1MQ8SNNYMJ22": "Q2205755",
@@ -260008,6 +261175,7 @@
 "cfd_eu:549300U4LIZV0REEQQ46": "Q5139377",
 "cfd_eu:549300UE2ZF21B02QG64": "Q3633730",
 "cfd_eu:549300UYJKOXE3HB8L79": "Q93360302",
+"cfd_eu:549300V4H4USWZUCE073": "Q142437259",
 "cfd_eu:549300VRM6G42M8OWN49": "Q7573575",
 "cfd_eu:549300XG5LFGN1IGYC71": "Q113466695",
 "cfd_eu:549300YE00MPPHROSI62": "Q113466562",
@@ -260125,6 +261293,7 @@
 "cfd_eu:969500ZO0UK0ACQQHO98": "Q115580228",
 "cfd_eu:9845002A8BS4B6869B79": "Q141987271",
 "cfd_eu:98450068F88BDF3E8D32": "Q137779130",
+"cfd_eu:984500856AF4DF5FAT57": "Q142437226",
 "cfd_eu:984500A7AA88D8EFFQ20": "Q110461223",
 "cfd_eu:984500AA963ED2BA8460": "Q137779191",
 "cfd_eu:9KOGW2C2FCIOJQ7FF485": "Q341100",
@@ -260219,6 +261388,7 @@
 "ch_sro_lists:sofit:arkfiduciaire": "Q141877666",
 "eba:10055700": "Q7689088",
 "eba:16573117": "Q141409609",
+"eba:38891294": "Q142437645",
 "eba:914766451": "Q71713475",
 "eba:BE_NBB!0455530509": "Q2488681",
 "eba:BE_NBB!0744908035": "Q97142699",
@@ -260226,6 +261396,7 @@
 "eba:CZ_CNB!01615165": "Q85115623",
 "eba:CZ_CNB!01729462": "Q67815094",
 "eba:CZ_CNB!02690446": "Q130556887",
+"eba:CZ_CNB!03058417": "Q142437106",
 "eba:CZ_CNB!03328074": "Q116892924",
 "eba:CZ_CNB!04111648": "Q67805176",
 "eba:CZ_CNB!04621611": "Q133445159",
@@ -260233,11 +261404,13 @@
 "eba:CZ_CNB!05021910": "Q67803372",
 "eba:CZ_CNB!05531047": "Q67814841",
 "eba:CZ_CNB!05835526": "Q116892987",
+"eba:CZ_CNB!06523269": "Q142437103",
 "eba:CZ_CNB!06823921": "Q130555658",
 "eba:CZ_CNB!06890601": "Q102265581",
 "eba:CZ_CNB!07093331": "Q98931416",
 "eba:CZ_CNB!10669205": "Q116893051",
 "eba:CZ_CNB!15058751": "Q41568244",
+"eba:CZ_CNB!22369775": "Q142437100",
 "eba:CZ_CNB!24186457": "Q67813195",
 "eba:CZ_CNB!24717444": "Q67812760",
 "eba:CZ_CNB!24807842": "Q116890880",
@@ -260262,6 +261435,7 @@
 "eba:CZ_CNB!27088936": "Q58206402",
 "eba:CZ_CNB!27179907": "Q54967895",
 "eba:CZ_CNB!27406971": "Q54965940",
+"eba:CZ_CNB!27635007": "Q142437365",
 "eba:CZ_CNB!27802221": "Q54965242",
 "eba:CZ_CNB!28880293": "Q54981575",
 "eba:CZ_CNB!29044570": "Q54935593",
@@ -260285,6 +261459,10 @@
 "eba:DK_DFSA!22002": "Q28888546",
 "eba:DK_DFSA!22024": "Q29526255",
 "eba:ES_BE!6911": "Q139677996",
+"eba:ES_BE!6947": "Q142437803",
+"eba:ES_BE!6948": "Q142437131",
+"eba:ES_BE!6949": "Q142437128",
+"eba:ES_BE!6951": "Q142437129",
 "eba:FI_FIN_FSA!01165106": "Q965268",
 "eba:FI_FIN_FSA!14756079": "Q3359335",
 "eba:FI_FIN_FSA!24028702": "Q137188612",
@@ -260318,6 +261496,7 @@
 "eba:FR_ACPR!90786": "Q124817800",
 "eba:FT00103719": "Q21750286",
 "eba:FT00112298": "Q110516569",
+"eba:FT00114425": "Q142437258",
 "eba:HR_HNB!IEN110": "Q470696",
 "eba:HR_HNB!IEN116": "Q131892091",
 "eba:HR_HNB!IPP410": "Q131892091",
@@ -260328,19 +261507,37 @@
 "eba:IE_CBI!C496936": "Q137779171",
 "eba:IE_CBI!C526524": "Q137779172",
 "eba:IE_CBI!C570624": "Q137779170",
+"eba:LU_CSSF!W00000019": "Q142437215",
+"eba:LU_CSSF!W00000021": "Q142437217",
 "eba:LU_CSSF!W00000022": "Q137779180",
+"eba:LU_CSSF!W00000023": "Q142437211",
+"eba:LU_CSSF!W00000024": "Q142437214",
 "eba:LU_CSSF!Z00000012": "Q137779179",
+"eba:LU_CSSF!Z00000016": "Q142437212",
 "eba:LU_CSSF!Z00000024": "Q140065663",
 "eba:LU_CSSF!Z00000031": "Q137779181",
+"eba:LU_CSSF!Z00000033": "Q142437210",
+"eba:LV_FCMC!1024": "Q142437225",
+"eba:LV_FCMC!1030": "Q142437230",
+"eba:LV_FCMC!1044": "Q142437232",
+"eba:LV_FCMC!1045": "Q142437224",
 "eba:LV_FCMC!1052": "Q137779183",
 "eba:LV_FCMC!396": "Q4993620",
 "eba:LV_FCMC!534": "Q104427158",
 "eba:LV_FCMC!566": "Q125200649",
 "eba:MT_MFSA!BCML8": "Q137779187",
+"eba:MT_MFSA!BPL6": "Q142437242",
+"eba:MT_MFSA!CTL7": "Q142437806",
+"eba:MT_MFSA!DDL": "Q142437716",
 "eba:MT_MFSA!FDML": "Q133815048",
+"eba:MT_MFSA!FLIM10": "Q142437805",
 "eba:MT_MFSA!GTEC": "Q137779186",
 "eba:MT_MFSA!MLIM17": "Q137779188",
+"eba:MT_MFSA!NOB": "Q142437717",
+"eba:MT_MFSA!ODSL": "Q142437658",
+"eba:MT_MFSA!OLMI": "Q142437718",
 "eba:MT_MFSA!PAP": "Q130238956",
+"eba:MT_MFSA!SMIN": "Q142437719",
 "eba:MT_MFSA!ZBL": "Q133815050",
 "eba:NL_DNB!F0003": "Q111355785",
 "eba:NL_DNB!F0038": "Q95552428",
@@ -260350,6 +261547,7 @@
 "eba:NL_DNB!R193684": "Q137779200",
 "eba:NL_DNB!R194916": "Q133814920",
 "eba:PSD_EMI!IT_BI!06874351007": "Q3909459",
+"eba:PSD_EMI!IT_BI!10942550962": "Q142437184",
 "eba:PSD_EMI!MT_MFSA!MFT": "Q131385439",
 "eba:PSD_EPI!SK_NBS!35763469": "Q540733",
 "eba:PSD_PI!SK_NBS!46955208": "Q96138900",
@@ -260357,6 +261555,7 @@
 "eba:SE_FINA!45505": "Q16325128",
 "eba:SE_FINA!48601": "Q10692298",
 "eba:SI_BS!5014018000": "Q1335433",
+"eba:VDE28851": "Q142437243",
 "fca:1026147": "Q297410",
 "fca:1033971": "Q18662",
 "fca:1041191": "Q7993544",
@@ -260860,45 +262059,84 @@
 "igm_us:91743": "Q509255",
 "igm_us:91861": "Q752941",
 "igm_us:92092": "Q28971925",
+"mica:097900CAKA0000233454": "Q142437263",
 "mica:097900CAKA0000249459": "Q137779213",
 "mica:097900CAKA0000269926": "Q137779212",
 "mica:097900CAKA0000272448": "Q137779210",
 "mica:0W2PZJM8XOY22M4GG883": "Q1183542",
+"mica:213800186TP6OZSHUV17": "Q142437084",
 "mica:2138002QAMX8PPKSO715": "Q137779184",
 "mica:21380045KC28948FNE32": "Q137779118",
 "mica:2138005C815T9EZU4C75": "Q137779117",
+"mica:2138005EFA978Y43G944": "Q142437635",
+"mica:21380099RT73NFBYS559": "Q142437244",
+"mica:2138009N1SHZPPM84705": "Q142437163",
 "mica:213800GIFQMSV7HROS23": "Q133815052",
+"mica:213800HAR45C9K18O294": "Q142437211",
 "mica:213800HFC5G4V293BN91": "Q137779142",
 "mica:213800IMKAUV5KW28586": "Q11171029",
+"mica:213800IWLH982X74LO71": "Q142437098",
 "mica:213800K35A9YPYDQKB81": "Q137779181",
+"mica:213800P6PW4AOVYZ8K05": "Q142437254",
 "mica:213800QBQVHWRBHJTA89": "Q137779168",
+"mica:213800V83W83UL8WR118": "Q142437087",
+"mica:213800VHQNZ72RU8CW51": "Q142437164",
 "mica:213800W1NGBLERUS6M39": "Q108570679",
+"mica:213800Y834JOMU87Z285": "Q142437242",
+"mica:213800ZWEHNKOCS3AC78": "Q142437658",
+"mica:25490004TC93R20KW073": "Q142437083",
+"mica:2549000KEHDV2LWRRZ45": "Q142437217",
 "mica:2549005CVR5HH70FDO07": "Q133815048",
+"mica:2549005P20R5UTQWNB80": "Q142437229",
 "mica:254900641D8KNHUZYX24": "Q137779164",
 "mica:2549008CBASK5Q680X12": "Q137779131",
+"mica:254900BBBJZF2IE8EN54": "Q142437647",
 "mica:254900BBV7FA7LUG5913": "Q137779182",
+"mica:254900ERDZ4CZ5IF7P56": "Q142437712",
 "mica:254900FESD7AF56FOQ37": "Q133815050",
 "mica:254900GTP4UXQO1UMI36": "Q137779176",
+"mica:254900J8O1555O3B2T92": "Q142437093",
+"mica:254900JFRZG8P67ZHI74": "Q142437091",
+"mica:254900K8AF5VMJFMZN69": "Q142437085",
 "mica:254900KXWAZ3B1340G26": "Q133814918",
+"mica:254900MVWQXMF77YZP65": "Q142437214",
+"mica:254900OPT54E6SDS6P25": "Q142437722",
+"mica:254900S52YR70F0BK713": "Q142437166",
+"mica:254900S56908SP1E8O53": "Q142437194",
+"mica:254900TM3KOYH0SY8V19": "Q142437641",
+"mica:254900XFMACGD0L7AI73": "Q142437200",
 "mica:254900XTUI35BGIBXP21": "Q137779156",
+"mica:254900YI6BJ1QQQZIY62": "Q142437095",
+"mica:259400JCJJ78A4ZCXP93": "Q142437227",
+"mica:259400LUESNGU5XM2J49": "Q142437218",
 "mica:31570000GC0U68O6PA08": "Q137779211",
 "mica:3157002JBFAI478MD587": "Q1718069",
 "mica:3157005QCM6Y91CUV844": "Q130557391",
+"mica:3157008PWKP5LP7AR251": "Q142437107",
 "mica:3157009R9J4OHLL5NY32": "Q67815431",
 "mica:315700DWN9FHXPPTHD55": "Q141622347",
+"mica:315700GXG7KIZFLV9R66": "Q142437103",
+"mica:315700I7V6W7BLAI9Z32": "Q142437106",
 "mica:315700J0QGFRKN11MF15": "Q116894763",
 "mica:3912000K5NAA00M4HH04": "Q137779138",
 "mica:391200236O6D9SGBE882": "Q124439920",
 "mica:3912005CEQV0XYGFEO78": "Q137779143",
 "mica:3912009ZGE8258OMPE28": "Q133815055",
 "mica:391200CC11KVFA4HGG45": "Q124394804",
+"mica:391200DN4V2D0IBP3S36": "Q142437186",
+"mica:391200EKTIW0OR813R66": "Q142437238",
 "mica:391200IJ3B1IP7993O16": "Q137779124",
 "mica:391200LACJ601I2ONV49": "Q137779139",
 "mica:391200LUYJY880GPSY38": "Q137779140",
 "mica:391200N0BYCZF2F43264": "Q137779129",
 "mica:391200TWGO2RBL7WG010": "Q19310978",
+"mica:391200Z1YA45VPMIGP98": "Q142437821",
+"mica:485100CIMEOMSMFT8G48": "Q142437262",
+"mica:485100FKB79GMCXY4P55": "Q142437261",
 "mica:485100OLL2HA92JDWC71": "Q137779208",
 "mica:485100UM87L7ILR4L484": "Q137779207",
+"mica:5067009TZLDD94Q3W662": "Q142437192",
+"mica:506700NPCDRP5LN89R92": "Q142437193",
 "mica:529900032TYR45XIEW79": "Q137779122",
 "mica:5299000CFIYPHBDCD952": "Q2531641",
 "mica:5299000TZ4OSOOGU1120": "Q137779133",
@@ -260928,6 +262166,7 @@
 "mica:5299009EELDZG8AZOX61": "Q2506398",
 "mica:5299009IFX1XTKDY4568": "Q105475811",
 "mica:529900A0WHA0NVXY0G45": "Q137779126",
+"mica:529900AAZRC5LYVR7134": "Q142437197",
 "mica:529900AOIGZIIUZHID69": "Q19965666",
 "mica:529900AOT7DX392W5U75": "Q18286864",
 "mica:529900APX10RF2PBTB22": "Q15133379",
@@ -260940,6 +262179,7 @@
 "mica:529900CNL32BATSBXF59": "Q56419996",
 "mica:529900DCW7IO492RBC56": "Q2531816",
 "mica:529900DLAJ534R7YPF91": "Q22915306",
+"mica:529900DPOQPLDSF3R482": "Q142437196",
 "mica:529900DXTOU2U9IZDY54": "Q2506474",
 "mica:529900E9AS5RG8YBF660": "Q15852337",
 "mica:529900EXG2PM316ISO63": "Q1204498",
@@ -260972,9 +262212,11 @@
 "mica:529900OSVFQK3XISEQ85": "Q137779206",
 "mica:529900P0204W9HA8JP36": "Q137779123",
 "mica:529900P8OKWO25XE4251": "Q18333291",
+"mica:529900PEBGKH34UTD845": "Q142437189",
 "mica:529900PEKQWL9DDI8J02": "Q119856465",
 "mica:529900Q4W1LSVUCO8L66": "Q24288522",
 "mica:529900QH6TWSXWH0XM44": "Q137779173",
+"mica:529900QHHMJYY9QSAC33": "Q142437188",
 "mica:529900R1I4GVDN3WN882": "Q1253915",
 "mica:529900RC04FR9EHUT228": "Q133815053",
 "mica:529900S5P5N8SBXTZG56": "Q14945774",
@@ -260996,22 +262238,41 @@
 "mica:529900ZMDTSQYEYCKL45": "Q137779141",
 "mica:529900ZW3QH424NY3959": "Q16295290",
 "mica:5493000LM0MZ4JPMGM90": "Q7096483",
+"mica:5493001B9LDFCQUY9273": "Q142437173",
+"mica:5493004WNVZP9EMYI834": "Q142437258",
 "mica:54930056IRBXK0Q1FP96": "Q9598744",
+"mica:549300746K71T6YJCV41": "Q142437135",
 "mica:54930079HJ1JTMKTW637": "Q137779132",
 "mica:5493007WZ7IFULIL8G21": "Q109391386",
 "mica:549300CQ9NLEHMRCU505": "Q17624732",
 "mica:549300ET4IUR6RCZOL84": "Q137779120",
 "mica:549300I48OJHSE9OZS95": "Q137779116",
+"mica:549300I7OIUB41P86L19": "Q142437180",
 "mica:549300LZMQXXYV4JJ603": "Q137779119",
+"mica:549300M2IHOB9P5WE714": "Q142437206",
 "mica:549300OL514RA0SXJJ44": "Q132775437",
 "mica:549300OOZDNZ3F2XJW21": "Q133814921",
 "mica:549300U4LIZV0REEQQ46": "Q5139377",
+"mica:549300V4H4USWZUCE073": "Q142437259",
 "mica:549300XG5LFGN1IGYC71": "Q113466695",
 "mica:549300XIBGTJ0PLIEO72": "Q137779179",
 "mica:549300Y6TSD1DUCXD871": "Q137779135",
+"mica:549300ZCGZNVDA6R3Y84": "Q142437097",
+"mica:59800G0P3PV13KLX615": "Q142437132",
 "mica:635400NEDOJDEJEQZQ77": "Q137779166",
+"mica:6367008S3JL8VVP6T689": "Q142437822",
+"mica:636700BAJ82J2GWSP231": "Q142437174",
 "mica:636700PBO692C1R9V561": "Q137779121",
+"mica:636700PFX3CY9R033H73": "Q142437257",
+"mica:648800CZ0UN5M4WVZ402": "Q142437231",
+"mica:64880741U1SN9TUWJ897": "Q142437100",
+"mica:648812ZREA1B126B8G06": "Q142437228",
+"mica:64882N0ABXS71817AI18": "Q142437074",
+"mica:648851FOKWX4PG639059": "Q142437077",
 "mica:6488907MV9XAA08E4E40": "Q137779177",
+"mica:64889KAWPMO81X649843": "Q142437636",
+"mica:6488C2PNI17093U2YA18": "Q142437225",
+"mica:6488O0OC79779MZX1E44": "Q142437648",
 "mica:69940000HAL9ODW3IMO22": "Q137779199",
 "mica:699400TPXCI7R4A0NG65": "Q137779192",
 "mica:6B2PBRV1FCJDMR45RZ53": "Q941020",
@@ -261034,52 +262295,119 @@
 "mica:743700CHRVVP342JOA67": "Q137779150",
 "mica:743700GULNWPBLJ7A022": "Q137779148",
 "mica:743700PZG5RRF7SA4Q58": "Q137779147",
+"mica:747800O0P6DFI8RSKT10": "Q142437172",
+"mica:747800R015JVW1T4WZ71": "Q142437165",
 "mica:7CUNS533WID6K7DGFI87": "Q847225",
 "mica:7KDSOB6Z0X4S67TMX170": "Q137779174",
 "mica:7LTWFZYICNSX8D621K86": "Q66048",
+"mica:81560042B094A85D8F89": "Q142437176",
+"mica:8156006C715AAACC5D19": "Q142437175",
+"mica:815600C7E86B02BBE483": "Q142437181",
+"mica:815600DCB0E8882D2314": "Q142437177",
+"mica:815600F1E30AAB016171": "Q142437182",
 "mica:851WYGNLUQLFZBSYGB56": "Q157617",
+"mica:8755007GZKOS1VJ6BZ82": "Q142437076",
+"mica:875500ONK4E5XGIP7O24": "Q142437199",
+"mica:8945000EH59XYZHK0B92": "Q142437178",
+"mica:8945001TKX2A5OJMNR45": "Q142437071",
+"mica:89450026TTLUZJV1XM36": "Q142437651",
 "mica:89450036UW3ID72T1M84.": "Q137779167",
+"mica:8945004PZEJSSPTTVB16": "Q142437108",
 "mica:894500C1QM5XBU31PT95": "Q137779134",
+"mica:894500FFZOA2AVGYOA88": "Q142437092",
+"mica:894500I5LYET12OFII30": "Q142437185",
 "mica:894500ISUYBQF9I7BE66": "Q137779183",
 "mica:894500IY99QLL9M0SR28": "Q137779178",
 "mica:894500KQLQQYOD1PPX55": "Q137779189",
 "mica:894500LM6DICD790FQ34": "Q137779157",
 "mica:894500QKMN1PCG2V7U40": "Q137779209",
 "mica:894500R5KSX3ZKIHSA46": "Q137779162",
+"mica:894500R6HJP62BZX4M89": "Q142437198",
 "mica:894500RKZ3TVTPIF7V84": "Q137779154",
 "mica:894500ZVOL3A9LO8LN34": "Q137779196",
 "mica:95980056YZ3H2T2ADP41": "Q141489221",
+"mica:9598005WW6HZ4V82BZ26": "Q142437134",
+"mica:9598007R5LSUJLGLS853": "Q142437803",
+"mica:959800AZN23P7F30C189": "Q142437129",
+"mica:959800AZT2DVBLZQY241": "Q142437133",
+"mica:959800B6XCG14MKLTJ51": "Q142437128",
+"mica:959800BLRZ4Z36U5HK79": "Q142437136",
+"mica:959800U0R44NN5DJC930": "Q142437131",
 "mica:9695003EKRFOMYXJQL11": "Q137779159",
 "mica:969500D241WXU9J7MI33": "Q50258367",
 "mica:969500DBF3ZL9U0KUA51": "Q137779153",
 "mica:969500E5GFHK2RKF8251": "Q60965629",
 "mica:969500FX8K40ZDW4F377": "Q137779160",
+"mica:969500OA6NVZB5BXAB29": "Q142437207",
 "mica:969500PQYLQG3CSJ5041": "Q137779155",
 "mica:969500PTJJZTCE0I3B60": "Q137779158",
 "mica:969500QH6WD4FO79B261": "Q106506759",
 "mica:969500VA4A8CRCS2N988": "Q16669345",
+"mica:9845000E4A7414709361": "Q142437639",
+"mica:98450010C0CB6A4E8A79": "Q142437642",
 "mica:9845001DD90AF543DC90": "Q137779188",
+"mica:9845002BEC2C588CC678": "Q142437069",
 "mica:9845003B8462B18FHE35": "Q110516569",
 "mica:9845003D98SCC2851458": "Q137779163",
+"mica:9845003F777K7DFF4E96": "Q142437646",
 "mica:98450043FB90T6REA408": "Q137779172",
+"mica:984500457TABOA3BZ224": "Q142437720",
 "mica:9845004E55FCFA069549": "Q137779214",
 "mica:9845005X9B7N610K0093": "Q133815054",
+"mica:9845006074DB79BFA392": "Q142437104",
+"mica:984500640Z8ADE893D04": "Q142437717",
+"mica:98450065E59FDCD93R40": "Q142437230",
 "mica:98450066Q3A1G1A4T786": "Q137779169",
+"mica:984500678DAPX7H3BC86": "Q142437255",
 "mica:98450068F88BDF3E8D32": "Q137779130",
+"mica:9845006A6CAABE4C0347": "Q142437171",
+"mica:9845006D4F5D2E5F8554": "Q142437183",
 "mica:9845007FA1A8E1DE3989": "Q137779165",
+"mica:984500856AF4DF5FAT57": "Q142437226",
+"mica:9845008E8QA4CCFE5F68": "Q142437716",
+"mica:9845008O5EQ5A4B63R72": "Q142437224",
+"mica:98450091A6D61FB36406": "Q142437806",
+"mica:9845009846V10FGD4840": "Q142437094",
 "mica:9845009F15A5B9FD7F45": "Q137779151",
+"mica:9845009Q9DDAE03FDE38": "Q142437643",
+"mica:984500A43E7FFC73CR76": "Q142437645",
+"mica:984500A64C0EA64BC554": "Q142437719",
 "mica:984500AA963ED2BA8460": "Q137779191",
+"mica:984500AEBA8A0HQ44988": "Q142437184",
+"mica:984500BA521C5EMR1D63": "Q142437210",
+"mica:984500C0OE94NDA81B62": "Q142437105",
+"mica:984500C3A855AC77FE74": "Q142437807",
+"mica:984500C46B3B7B69Y904": "Q142437713",
+"mica:984500C5A9YK55041179": "Q142437162",
+"mica:984500CFB88366E9B834": "Q142437215",
+"mica:984500D4465EFA89EF38": "Q142437212",
 "mica:984500D6A0F945BB5A15": "Q137779186",
+"mica:984500DCB2AF415E5Y71": "Q142437086",
+"mica:984500DD714F66B77454": "Q142437640",
 "mica:984500DEID7B03J77118": "Q133815047",
 "mica:984500EBA2E9980CDD80": "Q137779185",
+"mica:984500EBL33F46CBF732": "Q142437081",
 "mica:984500F14CA4571AAC11": "Q137779180",
+"mica:984500F4C47H19274320": "Q142437232",
+"mica:984500F6A0762F9LA923": "Q142437805",
 "mica:984500F75CJ82D8B7D76": "Q137779170",
+"mica:984500F9M4XF7C5E5E25": "Q142437718",
+"mica:984500FBAE2EDEF1C317": "Q142437075",
 "mica:984500FD0NZ8949F4363": "Q137779171",
+"mica:984500G149054BADD925": "Q142437072",
+"mica:984500G55775959B9C37": "Q142437243",
+"mica:984500I2EA955E934537": "Q142437088",
+"mica:984500NB7D12BC5B4A79": "Q142437169",
 "mica:K8MS7FD7N5Z2WQ51AZ71": "Q806189",
 "mica_emt:213800W1NGBLERUS6M39": "Q108570679",
+"mica_emt:254900MVWQXMF77YZP65": "Q142437214",
+"mica_emt:254900XFMACGD0L7AI73": "Q142437200",
+"mica_emt:549300V4H4USWZUCE073": "Q142437259",
 "mica_emt:724500GVWT7QULV8CR59": "Q137779197",
+"mica_emt:875500AX7AO0XVYSQD64": "Q142437199",
 "mica_emt:9695002I9DJHZ3449O66": "Q131552879",
 "mica_emt:969500FX8K40ZDW4F377": "Q137779160",
+"mica_emt:984500A64C0EA64BC554": "Q142437719",
 "nat_ad:andorrabancagrcolreigsa": "Q11905472",
 "nat_ad:crditandorrsa": "Q132795665",
 "nat_ar:30659863789": "Q122274886",
@@ -261196,6 +262524,8 @@
 "nat_lt:303259527": "Q123472020",
 "nat_lt:303423510": "Q137779177",
 "nat_lt:304888494": "Q131825133",
+"nat_lt:305270426": "Q142437199",
+"nat_lt:305682465": "Q142437200",
 "nat_lt:306056667": "Q124407400",
 "nat_lt:306127160": "Q137779178",
 "nat_lt:306377915": "Q137779176",
