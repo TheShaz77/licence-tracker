@@ -1,13 +1,17 @@
-  json 200    29758 bytes  https://www.bankofcanada.ca/rps-api/cif2/registry-decisions/enforcement/list/
+  json 200    29759 bytes  https://www.bankofcanada.ca/rps-api/cif2/registry-decisions/enforcement/list/
 registered: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/
-  json 200  1219078 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
-  entries: 1888 from matching data, 1887 in the table -> using data
-  first entry raw: {"main_trade_name": "Khiza Financial", "en_legal_name": "", "fr_legal_name": "Villard Kiza", "head_office_country": "Canada", "status": "Registered", "created_on": "2024-11-01 14:19:44", "registration_date": "2026-04-13", "has_violations": 0, "id": "e72fdf53-5c98-ef11-8a69-6045bd5e516b", "group_label": "registered"}
+  json 200  1227294 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
+  entries: 1912 from matching data, 1912 in the table -> using data
+  first entry raw: {"main_trade_name": "", "en_legal_name": "", "fr_legal_name": "GT FINANCE INC", "head_office_country": "Canada", "status": "Registered", "created_on": "2025-03-16 20:04:35", "registration_date": "2026-04-21", "has_violations": 0, "id": "d9d038e1-a102-f011-bae3-002248b21bff", "group_label": "registered"}
 applicant: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/
-  json 200  1219078 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
-  entries: 0 from matching data, 432 in the table -> using table
+  json 200  1227294 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
+  entries: 0 from matching data, 419 in the table -> using table
   first entry raw: {"Legal name": "100 Exchange Inc.", "Main trade name": "100 Exchange", "Head office country": "Canada", "Date of application": "2026-08-07", "detail_link": "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=79c0381b-9192-f111-b8dc-70a8a50df491"}
-status / group values (counted per page): {'registered / Registered': 1888, '- / -': 432}
+status / group values (counted per page): {'registered / Registered': 1912, '- / -': 419}
 detail page patterns: {'registered': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/psp-registry-details/?account_id={id}', 'applicant': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id={id}'}
-firms by status: {'registered': 1888, 'applicant': 432}
-detail pages: 0 fetched this run, 0 still to do, 2330 done in total
+firms by status: {'registered': 1912, 'applicant': 419}
+detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=da4d1f18-a6e1-f111-84ea-70a8a50dbdd9: {"v": 2, "email": "", "website": "", "seen": "2026-12-08", "phone": "", "city": "Taichung", "address": "", "legal": "1001438135 ONTARIO INC.", "trade": "", "status": ""}
+  json 200      769 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/da4d1f18-a6e1-f111-84ea-70a8a50dbdd9
+detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=3cb73b6a-ade1-f111-84ea-000d3a0c9521: {"v": 2, "email": "", "website": "", "seen": "2026-12-08", "phone": "", "city": "Kaohsiung", "address": "", "legal": "1001438141 ONTARIO INC.", "trade": "", "status": ""}
+  json 200      770 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/3cb73b6a-ade1-f111-84ea-000d3a0c9521
+detail pages: 14 fetched this run, 0 still to do, 2344 done in total

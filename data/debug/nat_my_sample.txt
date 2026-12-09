@@ -1,5 +1,5 @@
 url: https://www.bnm.gov.my/non-bank-e-money-issuers
-bytes: 258316  starts: b'\r\n<!DOCT'
+bytes: 258306  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'Name of Institution', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['No.', 'Name of Institution', 'Type of Institution']
@@ -16,7 +16,7 @@ first lines:
 '        <link rel="icon" href="/media/3rkexamg/bnm-shield-white-bg.png?rmode=pad&amp;width=64&amp;height=64&amp;v=1dd48168b720a10" type="image/png" />'
 
 url: https://www.bnm.gov.my/regulations/fsp-directory/msb-licensees
-bytes: 230405  starts: b'\r\n<!DOCT'
+bytes: 230399  starts: b'\r\n<!DOCT'
 error: RuntimeError("MY: no name column found; headers are ['No.', 'Business Registration Number', 'Full Address', 'State', 'Premises', 'Status of premises', 'Type of money services business']")
 columns used: None
 headers: None
@@ -33,7 +33,7 @@ first lines:
 '        <link rel="icon" href="/media/3rkexamg/bnm-shield-white-bg.png?rmode=pad&amp;width=64&amp;height=64&amp;v=1dd48168b720a10" type="image/png" />'
 
 url: https://www.bnm.gov.my/regulations/fsp-directory
-bytes: 258316  starts: b'\r\n<!DOCT'
+bytes: 258306  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'Name of Institution', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['No.', 'Name of Institution', 'Type of Institution']
@@ -70,7 +70,7 @@ first lines:
 '(binary)'
 
 url: https://www.bnm.gov.my/principal-msb-licensees
-bytes: 230405  starts: b'\r\n<!DOCT'
+bytes: 230399  starts: b'\r\n<!DOCT'
 error: RuntimeError("MY: no name column found; headers are ['No.', 'Business Registration Number', 'Full Address', 'State', 'Premises', 'Status of premises', 'Type of money services business']")
 columns used: None
 headers: None
@@ -87,7 +87,7 @@ first lines:
 '        <link rel="icon" href="/media/3rkexamg/bnm-shield-white-bg.png?rmode=pad&amp;width=64&amp;height=64&amp;v=1dd48168b720a10" type="image/png" />'
 
 url: https://www.bnm.gov.my/regulations/fsp-directory?p_p_id=com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_approved_payment_system_operators
-bytes: 258316  starts: b'\r\n<!DOCT'
+bytes: 258306  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'Name of Institution', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['No.', 'Name of Institution', 'Type of Institution']

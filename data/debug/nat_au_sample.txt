@@ -1,5 +1,5 @@
 url: https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions
-bytes: 404624  starts: b'<!DOCTYP'
+bytes: 401758  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'Entity Name', 'type': 'section', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['Entity Name', 'section']
