@@ -1,10 +1,10 @@
 url: https://gamingcommission.ca/interactive-gaming/permit-holders/
-bytes: 150998  starts: b'<!doctyp'
+bytes: 150627  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'OPERATOR', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': 'URL', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['OPERATOR', 'URL']
-data rows: 217  kept: 52
-type values: [('', 217)]
+data rows: 214  kept: 52
+type values: [('', 214)]
 first lines:
 '<!doctype html>'
 '<html lang="en-US">'
@@ -16,7 +16,7 @@ first lines:
 '<!-- The SEO Framework by Sybre Waaijer -->'
 
 url: https://gamingcommission.ca/interactive-gaming/permit-holders/
-bytes: 150998  starts: b'<!doctyp'
+bytes: 150627  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'CASINO SOFTWARE PROVIDER AUTHORIZATION HOLDER', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['CASINO SOFTWARE PROVIDER AUTHORIZATION HOLDER']

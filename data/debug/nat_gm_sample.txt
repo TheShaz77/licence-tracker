@@ -1,5 +1,5 @@
 url: https://www.cbg.gm/list-of-licensed-banks
-bytes: 43795  starts: b'<!DOCTYP'
+bytes: 43912  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': '(guessed) Commercial Bank', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'Address', 'end': None, 'exclude': None, 'require': None}
 headers: ['Commercial Bank', 'Address', 'Contact Details']
@@ -16,7 +16,7 @@ first lines:
 '<link href="/plugins/revolution/css/layers.css" rel="stylesheet" type="text/css">'
 
 url: https://www.cbg.gm/list-of-approved-bureaus
-bytes: 58438  starts: b'<!DOCTYP'
+bytes: 58555  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': '(guessed) Forex Bureau', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'Address', 'end': None, 'exclude': None, 'require': None}
 headers: ['Forex Bureau', 'Address', 'Contact Details']
@@ -33,7 +33,7 @@ first lines:
 '<link href="/plugins/revolution/css/layers.css" rel="stylesheet" type="text/css">'
 
 url: https://www.cbg.gm/list-of-licensed-microfinance-institutions
-bytes: 52437  starts: b'<!DOCTYP'
+bytes: 52554  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'Name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'Address', 'end': None, 'exclude': None, 'require': None}
 headers: ['Name', 'Address', 'Contact', 'section']

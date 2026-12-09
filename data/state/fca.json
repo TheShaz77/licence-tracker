@@ -4321,6 +4321,35 @@
 "status_detail": "FCA Authorised; may deal in CFDs, spread bets, rolling spot forex (retail clients)",
 "website": ""
 },
+"1056752": {
+"_enriched": true,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "16974324",
+"phone": "+447501263398",
+"postcode": "SW1V 4QG",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1056752",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "EIP London Ltd",
+"passports": "",
+"reference": "1056752",
+"register_url": "https://register.fca.org.uk/s/search?q=1056752&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "01/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
+"website": ""
+},
 "1056754": {
 "_enriched": true,
 "active": true,
@@ -4408,6 +4437,35 @@
 "status_detail": "FCA Authorised; may deal in CFDs (professional clients only)",
 "website": "www.capelasset.com"
 },
+"1058254": {
+"_enriched": true,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "14416235",
+"phone": "+442037862136",
+"postcode": "EC4N 7BE",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1058254",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "Smartmoney Dealing Limited",
+"passports": "",
+"reference": "1058254",
+"register_url": "https://register.fca.org.uk/s/search?q=1058254&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "01/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs (professional clients only)",
+"website": ""
+},
 "1058594": {
 "_enriched": true,
 "active": true,
@@ -4465,6 +4523,35 @@
 "status_date": "01/12/2026",
 "status_detail": "FCA Authorised; may deal in CFDs, spread bets, rolling spot forex (professional clients only)",
 "website": "www.dymonasia.com"
+},
+"1060196": {
+"_enriched": true,
+"active": true,
+"city": "Chipping Norton",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "OC458487",
+"phone": "+447851880670",
+"postcode": "OX7 3LD",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1060196",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "STADIAKA CAPITAL LLP",
+"passports": "",
+"reference": "1060196",
+"register_url": "https://register.fca.org.uk/s/search?q=1060196&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "08/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
+"website": "www.stadiaka.com"
 },
 "106054": {
 "_enriched": true,
@@ -88901,7 +88988,7 @@
 },
 "last_cfd_recheck": "2026-12-06",
 "last_full_recheck": "",
-"last_wide_frontier": "2026-12-02",
+"last_wide_frontier": "2026-12-09",
 "max_frn_seen": 1068140,
 "seed": {
 "checked": 1151401,
@@ -91213,7 +91300,7 @@
 "website": "www.photonpay.com/uk"
 },
 "1043609": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91240,7 +91327,7 @@
 "website": "www.odola.com"
 },
 "1044552": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91267,7 +91354,7 @@
 "website": ""
 },
 "1045688": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91294,7 +91381,7 @@
 "website": ""
 },
 "1047222": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91321,7 +91408,7 @@
 "website": "www.remitly.com"
 },
 "1047531": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91348,7 +91435,7 @@
 "website": "www.nsave.com"
 },
 "1050385": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91375,7 +91462,7 @@
 "website": "www.computershare.com"
 },
 "1051568": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91402,7 +91489,7 @@
 "website": "www.aspireapp.com"
 },
 "1052174": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91429,7 +91516,7 @@
 "website": "www.marex.com"
 },
 "1052569": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "Marlow",
@@ -91455,8 +91542,35 @@
 "status_detail": "Authorised Payment Institution (firm status: See full details)",
 "website": "www.zovel.com"
 },
+"1053980": {
+"_checked": "2026-12-09",
+"_enriched": 2,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"companies_house": "17060183",
+"phone": "",
+"postcode": "W1D 2LG"
+},
+"jurisdiction": "GB",
+"key": "fca:1053980",
+"lei": "",
+"licence_type": "Authorised EMI",
+"name": "YAPILY FINANCIAL SERVICES LTD",
+"passports": "",
+"reference": "1053980",
+"register_url": "https://register.fca.org.uk/s/search?q=1053980&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca",
+"status": "Active",
+"status_date": "03/12/2026",
+"status_detail": "Authorised Electronic Money Institution (firm status: Registered)",
+"website": "www.yapily.com"
+},
 "1055683": {
-"_checked": "2026-12-08",
+"_checked": "2026-12-09",
 "_enriched": 2,
 "active": true,
 "city": "",
