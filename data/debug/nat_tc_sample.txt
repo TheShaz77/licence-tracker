@@ -1,5 +1,5 @@
 url: https://www.tcifsc.tc/banks-licensed-banks
-bytes: 306002  starts: b'<!doctyp'
+bytes: 311026  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'Name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': 'Website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'Address', 'end': None, 'exclude': None, 'require': None}
 headers: ['Name', 'Address', 'Website']
@@ -16,7 +16,7 @@ first lines:
 "        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],"
 
 url: https://www.tcifsc.tc/money-transmitters-licensed-money-transmitters
-bytes: 304958  starts: b'<!doctyp'
+bytes: 309982  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']

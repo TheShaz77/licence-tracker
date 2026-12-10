@@ -1,5 +1,5 @@
 url: https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=12043
-bytes: 209832  starts: b'\r\n<!DOCT'
+bytes: 211397  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'Name of the Authorised Entity', 'type': 'Payment System Authorised', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['Sr. No.', 'Name of the Authorised Entity', 'Address of the Principal Office', 'Payment System Authorised', 'Date of issue of Authorisation & Validity Period (given in brackets)']

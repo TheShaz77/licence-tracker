@@ -1,10 +1,10 @@
 url: https://www.bcsm.sm/registro-soggetti-autorizzati-imprese-finanziarie-sammarinesi?hsLang=it
-bytes: 56629  starts: b'<!doctyp'
+bytes: 56098  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': 'date', 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'date']
-data rows: 12  kept: 8
-type values: [('', 8)]
+data rows: 11  kept: 7
+type values: [('', 7)]
 first lines:
 '<!doctype html><html lang="it"><head>'
 '    <meta charset="utf-8">'
@@ -16,12 +16,12 @@ first lines:
 '        font-family: "Lato";'
 
 url: https://www.bcsm.sm/registro-dei-prestatori-di-servizi-di-pagamento?hsLang=it
-bytes: 62718  starts: b'<!doctyp'
+bytes: 61883  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': 'date', 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'date']
-data rows: 11  kept: 11
-type values: [('', 11)]
+data rows: 10  kept: 10
+type values: [('', 10)]
 first lines:
 '<!doctype html><html lang="it"><head>'
 '    <meta charset="utf-8">'
