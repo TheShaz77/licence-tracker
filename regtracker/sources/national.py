@@ -27,6 +27,7 @@ from __future__ import annotations
 import csv
 import gzip
 import io
+import os
 import re
 import unicodedata
 
@@ -845,6 +846,41 @@ def parse_file(raw: bytes, spec: dict, country: str, regulator: str) -> tuple:
     return list(out.values()), info
 
 
+def render_registry_shell(ctx: Context, url: str, raw: bytes) -> bytes:
+    """Render a public JavaScript app shell only after a successful direct read."""
+    import requests
+    from ..http import robots_allowed
+    from urllib.parse import urlsplit
+
+    key = os.environ.get("FIRECRAWL_API_KEY")
+    if not key or not url.startswith("https://"):
+        return raw
+    page = decode_bytes(raw)
+    shell = re.search(r"""<app-root\b[^>]*>\s*</app-root>|<div\b[^>]*\bid=["'](?:app|root|__next)["'][^>]*>\s*</div>""", page, re.I)
+    if not shell or not re.search(r"<script\b[^>]*\bsrc=", page, re.I):
+        return raw
+    if _bot_wall(page) or re.search(r"sucuri_cloudproxy|captcha|cf-chl-|access denied|type=[\"']password", page, re.I):
+        return raw
+    if not robots_allowed(ctx.session, url, "FirecrawlAgent") or not robots_allowed(ctx.session, url):
+        return raw
+    response = requests.post("https://api.firecrawl.dev/v2/scrape",
+                             headers={"Authorization": f"Bearer {key}"},
+                             json={"url": url, "formats": ["rawHtml"], "proxy": "basic",
+                                   "maxAge": 0, "timeout": 30000},
+                             timeout=(5, 40), allow_redirects=False)
+    response.raise_for_status()
+    payload = response.json()
+    data = payload.get("data") or {}
+    meta = data.get("metadata") or {}
+    rendered = data.get("rawHtml")
+    if (not payload.get("success") or not isinstance(rendered, str) or not rendered.strip()
+            or meta.get("statusCode") != 200 or _bot_wall(rendered)
+            or urlsplit(meta.get("url") or url).netloc != urlsplit(url).netloc):
+        raise RuntimeError("Firecrawl returned no verified registry page")
+    ctx.log.info("Rendered public registry page with Firecrawl: %s", url)
+    return rendered.encode("utf-8")
+
+
 class NationalSource(Source):
     """One country's own register."""
 
@@ -993,15 +1029,37 @@ class NationalSource(Source):
         first_url = spec["url"].replace("{page}", str(start))
         if not robots_allowed(ctx.session, first_url):
             return [], {}, RuntimeError(f"{first_url} is disallowed by robots.txt"), b""
+        # WordPress registers (e.g. the Egyptian FRA) explicitly mark the current and
+        # last numbered pages. Different pages may contain identical firms.
+        last_number = None
         for n in range(most):
-            url = spec["url"].replace("{page}", str(start + n * step))
+            number = start + n * step
+            url = spec["url"].replace("{page}", str(number))
+            if not robots_allowed(ctx.session, url):
+                return [], info, RuntimeError(f"page {number} is disallowed by robots.txt"), raw
             try:
                 raw = self._get(ctx, url, _accept(spec))
             except Exception as e:
-                if pages:
-                    break           # past the last page
-                return [], {}, e, b""
+                if pages and last_number is None and getattr(getattr(e, "response", None), "status_code", None) in (404, 410):
+                    break
+                return [], info, RuntimeError(f"page {number}: {e}"), b""
             pages += 1
+            page_html = decode_bytes(raw)
+            current = re.search(r'<span\b[^>]*class=["\']page-numbers current["\'][^>]*>\s*(\d+)\s*</span>', page_html, re.I)
+            if current or last_number is not None:
+                if not current or int(current[1]) != number:
+                    return [], info, RuntimeError(f"expected register page {number}; pagination did not match"), raw
+                links = re.findall(r'<a\b[^>]*class=["\']page-numbers["\'][^>]*>\s*(\d+)\s*</a>', page_html, re.I)
+                last_number = max([last_number or number, number, *map(int, links)])
+                try:
+                    got, info = parse_file(raw, self._spec({**spec, "url": url}), self.country, self.regulator)
+                except Exception as e:
+                    return [], info, RuntimeError(f"page {number}: {e}"), raw
+                for rec in got:
+                    out.setdefault(rec.key, rec)
+                if number == last_number:
+                    break
+                continue
             marks = set(marker.findall(decode_bytes(raw))) if marker else set()
             if not marks:
                 marks = {hashlib.sha1(raw).hexdigest()}
@@ -1018,6 +1076,8 @@ class NationalSource(Source):
                 got = []        # a page with none of the wanted licence types
             for rec in got:
                 out.setdefault(rec.key, rec)
+        if last_number is not None and number < last_number:
+            return [], info, RuntimeError(f"stopped at page {number} of {last_number}"), raw
         if not out:
             return [], info, RuntimeError(f"no firms matched on {pages} pages"), raw
         status[label] = f"ok: {len(out)} firms from {pages} pages"
@@ -1122,12 +1182,24 @@ class NationalSource(Source):
                     ctx.log.info("%s: %s saved for inspection (probe, %d linked pages)", self.name, label, n)
                     continue
                 try:
-                    got, info = parse_file(raw, self._spec(spec), self.country, self.regulator)
-                    if not got and spec.get("empty_pattern") and re.search(spec["empty_pattern"], decode_bytes(raw), re.I):
-                        # the register says it has no firms of this kind ("no entity registered")
+                    try:
+                        got, info = parse_file(raw, self._spec(spec), self.country, self.regulator)
+                        if not got and not (spec.get("empty_pattern") and
+                                            re.search(spec["empty_pattern"], decode_bytes(raw), re.I)):
+                            raise RuntimeError("no firms matched")
+                    except Exception:
+                        if (spec.get("post_json") or spec.get("apex_irr") or spec.get("ckan_package")
+                                or spec.get("format") not in {"html_table", "text_regex", "text_names"}):
+                            raise
+                        rendered = render_registry_shell(ctx, spec["url"], raw)
+                        if rendered == raw:
+                            raise
+                        raw = rendered
+                        got, info = parse_file(raw, self._spec(spec), self.country, self.regulator)
+                    if not got:
+                        if not spec.get("empty_pattern") or not re.search(spec["empty_pattern"], decode_bytes(raw), re.I):
+                            raise RuntimeError("no firms matched")
                         status[label] = "register is empty (the regulator lists no firms of this type)"
-                    elif not got:
-                        raise RuntimeError("no firms matched")
                 except Exception as e:
                     err = e
                     problems.append(f"{label}: {e}")
