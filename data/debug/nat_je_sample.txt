@@ -6,7 +6,7 @@ headers: ['Title', 'Url', 'Type', 'IconUrl', 'ImageUrl', 'ImageAlt', 'Image2Url'
 data rows: 20  kept: 20
 type values: [('Regulated entities', 20)]
 first lines:
-'{"Results":[{"Title":"Barclays Bank plc, Jersey Branch","Url":"/industry/regulated-entities/entity/7262","Type":"Regulated entities","IconUrl":null,"ImageUrl":null,"ImageAlt":null,"Image2Url":null,"Image2Alt":null,"Summary":"","Date":null,"NewWindow":false,"PageBranding":null,"Rank":2.5970418,"DateT'
+'{"Results":[{"Title":"Barclays Bank plc, Jersey Branch","Url":"/industry/regulated-entities/entity/7262","Type":"Regulated entities","IconUrl":null,"ImageUrl":null,"ImageAlt":null,"Image2Url":null,"Image2Alt":null,"Summary":"","Date":null,"NewWindow":false,"PageBranding":null,"Rank":2.5972962,"DateT'
 
 url: https://www.jerseyfsc.org/umbraco/api/RegulatedEntitiesSearch/GetResults
 bytes: 14439  starts: b'{"Result'
@@ -16,7 +16,7 @@ headers: ['Title', 'Url', 'Type', 'IconUrl', 'ImageUrl', 'ImageAlt', 'Image2Url'
 data rows: 28  kept: 28
 type values: [('Regulated entities', 28)]
 first lines:
-'{"Results":[{"Title":"Afex Offshore Limited","Url":"/industry/regulated-entities/entity/72297","Type":"Regulated entities","IconUrl":null,"ImageUrl":null,"ImageAlt":null,"Image2Url":null,"Image2Alt":null,"Summary":"","Date":null,"NewWindow":false,"PageBranding":null,"Rank":3.3671784,"DateTime":"0001'
+'{"Results":[{"Title":"Afex Offshore Limited","Url":"/industry/regulated-entities/entity/72297","Type":"Regulated entities","IconUrl":null,"ImageUrl":null,"ImageAlt":null,"Image2Url":null,"Image2Alt":null,"Summary":"","Date":null,"NewWindow":false,"PageBranding":null,"Rank":3.3675568,"DateTime":"0001'
 
 url: https://www.jerseyfsc.org/umbraco/api/VaspEntitiesSearch/GetResults
 bytes: 8031  starts: b'{"Result'

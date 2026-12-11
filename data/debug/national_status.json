@@ -5,13 +5,13 @@
   "AFA register - e-money institutions": "register is empty (the regulator lists no firms of this type)",
   "AFA register - payment institutions": "ok: 2 firms",
   "AFA register - specialised non-bank credit institutions": "ok: 1 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "AE": {
   "CBUAE register": "ok: 240 firms",
   "DFSA firms": "disabled: discovery probe (current jurisdictions/data only)",
   "VARA register page": "ok: 62 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "AR": {
   "BCRA EFT networks": "ok: 3 firms",
@@ -24,13 +24,13 @@
   "BCRA payment account providers": "ok: 237 firms",
   "BCRA payment initiators": "ok: 5 firms",
   "CNV register of virtual asset service providers (PSAV)": "ok: 83 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "AU": {
   "APRA authorised deposit-taking institutions and purchased payment facilities": "ok: 126 firms",
   "ASIC Australian credit licensees": "ok: 4300 firms",
   "ASIC Australian financial services licensees": "ok: 6568 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "AU (CFD)": {
   "Advanced Markets Ltd - AFSL 444649": "ok: 1 firms",
@@ -54,30 +54,30 @@
   "Totality Wealth Limited (formerly Saxo Capital Markets (Australia)) - AFSL 280372": "ok: 1 firms",
   "Trademax Australia Limited - AFSL 436416": "ok: 1 firms",
   "Zero Markets Australia Pty Ltd - AFSL 313016": "ok: 1 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "AW": {
   "CBA institutions under supervision": "read failed: no firms matched",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "BD": {
   "BB mobile financial services providers": "ok: 14 firms",
   "BB payment system operators": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "www.bb.org.bd homepage": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "BM (CFD)": {
   "CMC Markets Bermuda Limited - BMA investment business licence": "ok: 1 firms",
   "IG International Limited - BMA investment business licence": "ok: 1 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "BN": {
   "BDCB list of licensees (banks, finance companies, payment system operators, money changers, remitters)": "ok: 54 firms from 15 pages",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "BR (iGaming)": {
   "Brazil - companies authorised for fixed-odds betting and online games (SPA)": "ok: 76 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "BS": {
   "CBOB supervised institutions - banks": "ok: 35 firms",
@@ -85,11 +85,11 @@
   "CBOB supervised institutions - money transmission service providers": "ok: 5 firms",
   "SCB register of digital asset businesses (DARE Act)": "ok: 35 firms",
   "SCB registrant / licensee search (probe)": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "BS (CFD)": {
   "SCB registered securities firms (SIA) - dealing / CFD trading": "ok: 76 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "BT": {
   "RMA licensed institutions": "probe saved earlier this week",
@@ -101,17 +101,17 @@
   "Central Bank of Belize - international banks": "ok: 3 firms",
   "Central Bank of Belize - payment service providers": "ok: 1 firms",
   "Central Bank of Belize - remittance service providers": "ok: 4 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "CA (iGaming)": {
   "Kahnawake casino software provider authorizations": "ok: 2 firms",
   "Kahnawake client provider authorizations (operators and their sites)": "ok: 52 firms",
   "Ontario registered internet gaming operators (probe)": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "CH (CFD)": {
   "FINMA securities firms": "ok: 76 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "CL": {
   "CMF fintech register (Registro de Prestadores de Servicios Financieros) (probe)": "disabled: discovery probe (current jurisdictions/data only)",
@@ -120,7 +120,7 @@
   "CMF register - non-bank prepaid card issuers (e-money)": "ok: 15 firms",
   "CMF register - payment card operators (acquirers)": "ok: 10 firms",
   "CMF register - savings and credit cooperatives": "ok: 7 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "CN": {
   "date": "2026-11-18",
@@ -136,7 +136,7 @@
   "SFC establecimientos bancarios": "ok: 550 firms",
   "SFC homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "SFC low-value payment system operators": "ok: 22 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "CR": {
   "Datos sobre Entidades Fiscalizadas": "disabled: discovery probe (current jurisdictions/data only)",
@@ -144,7 +144,7 @@
   "Entidades Supervisadas (2)": "disabled: discovery probe (current jurisdictions/data only)",
   "SUGEF exchange houses": "ok: 1 firms",
   "SUGEF supervised entities list": "ok: 18 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "CV": {
   "BCV homepage": "probe saved earlier this week",
@@ -152,15 +152,15 @@
  },
  "CW (iGaming)": {
   "Curacao - CGA online gaming licence registry (PDF)": "ok: 305 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "CY (CFD)": {
   "Cyprus Investment Firms (CIFs) - ESMA register, as reported by CySEC": "ok: 309 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "DE (iGaming)": {
   "Germany - GGL whitelist (online sports betting, slots, poker, casino)": "ok: 62 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "DJ": {
   "BCD homepage": "probe saved earlier this week",
@@ -168,13 +168,13 @@
  },
  "DK (iGaming)": {
   "Denmark - licensed gambling operators": "ok: 45 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "DO": {
   "SB financial intermediation entities (banks, savings and loan, credit corporations)": "ok: 46 firms from 5 pages",
   "SB foreign exchange and remittance agents": "ok: 39 firms from 5 pages",
   "SB support entities (card processors, payment networks)": "ok: 6 firms from 5 pages",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "DZ": {
   "Bank of Algeria approved institutions": "probe saved earlier this week",
@@ -182,46 +182,46 @@
  },
  "EC": {
   "Superintendencia de Bancos public register - banks (private, foreign and public)": "timeout (connect)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "EG": {
-  "FRA register of non-bank financing companies": "ok: 200 firms from 12 pages",
+  "FRA register of non-bank financing companies": "ok: 645 firms from 36 pages",
   "FRA registers in the financing sector": "disabled: discovery probe (current jurisdictions/data only)",
   "Licensed ( Institutions / Professions )": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "ES (iGaming)": {
   "Spain - DGOJ licensed gambling operators": "ok: 77 firms from 30 pages",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "ET": {
   "NBE banks": "ok: 33 firms",
   "NBE licensed money transfer agencies": "ok: 82 firms",
   "NBE payment instrument issuers and payment system operators": "ok: 27 firms",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "nbe.gov.et homepage": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "EU (CFD)": {
   "ESMA register - investment firms dealing on own account (all EEA)": "ok: 2736 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "FJ": {
   "RBF licensed institutions (banks, credit institutions, FX dealers, PSPs)": "ok: 22 firms",
   "RBF licensing": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "FR (iGaming)": {
   "France - ANJ licensed online operators": "ok: 16 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "GB (iGaming)": {
   "UKGC register - remote and B2B gambling licences": "ok: 2334 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "GE": {
   "NBG register of payment service providers": "ok: 41 firms",
   "NBG register of virtual asset service providers (VASPs)": "ok: 45 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "GG": {
   "GFSC banks": "ok: 10 firms",
@@ -230,14 +230,14 @@
   "Registered Entities (2)": "disabled: discovery probe (current jurisdictions/data only)",
   "Regulated Entities": "disabled: discovery probe (current jurisdictions/data only)",
   "Regulated Entities (2)": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "GG (iGaming)": {
   "Alderney category 1 and 2 associate certificates": "ok: 11 firms",
   "Alderney core service provider associates": "ok: 3 firms",
   "Alderney eGambling licensees": "ok: 20 firms",
   "Alderney temporary eGambling licensees": "register is empty (the regulator lists no firms of this type)",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "GI (iGaming)": {
   "Gibraltar licence holders (B2C, B2B, support services)": "disconnected",
@@ -250,7 +250,7 @@
   "CBG mobile money": "disabled: discovery probe (current jurisdictions/data only)",
   "List of Licensed Microfinance Institutions": "disabled: discovery probe (current jurisdictions/data only)",
   "List of Participants in The Payment System": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "HK": {
   "Customs money service operators": "ok: 612 firms",
@@ -258,7 +258,7 @@
   "HKMA banks": "ok: 164 firms",
   "SFC crypto platform applicants": "ok: 6 firms",
   "SFC licensed crypto platforms": "ok: 14 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "HN": {
   "CNBS supervised institutions": "probe saved earlier this week",
@@ -272,11 +272,11 @@
   "OJK homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "OJK licensed digital financial asset (crypto) traders, exchange, clearing and custodian": "ok: 23 firms",
   "OJK registered ITSK (financial technology) providers": "ok: 21 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "IE (iGaming)": {
   "Gambling Regulatory Authority of Ireland register": "ok: 42 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "IM": {
   "Bank Recovery and Resolution": "disabled: discovery probe (current jurisdictions/data only)",
@@ -285,11 +285,11 @@
   "IOMFSA register search": "disabled: discovery probe (current jurisdictions/data only)",
   "Legislation & Guidance": "disabled: discovery probe (current jurisdictions/data only)",
   "Trust and Corporate Service Providers (\"TCSPs\")": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "IM (iGaming)": {
   "Isle of Man online gambling (OGRA) licence holders": "ok: 49 firms",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "IN": {
   "List of Agency Banks": "disabled: discovery probe (current jurisdictions/data only)",
@@ -299,11 +299,11 @@
   "RBI banks in India": "disabled: discovery probe (current jurisdictions/data only)",
   "RBI banks permitted to issue prepaid instruments": "ok: 63 firms",
   "RBI scheduled commercial banks": "ok: 120 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "IT (iGaming)": {
   "Italy - ADM remote gaming concessionaires": "ok: 46 firms from 6 pages",
-  "date": "2026-12-09"
+  "date": "2026-12-11"
  },
  "JE": {
   "Digital asset funds": "disabled: discovery probe (current jurisdictions/data only)",
@@ -315,7 +315,7 @@
   "JFSC regulated entities - money service businesses": "ok: 28 firms",
   "JFSC virtual asset service providers": "ok: 12 firms",
   "Tokenised real-world assets": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "www.jerseyfsc.org homepage": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "KM": {
@@ -333,7 +333,7 @@
   "KoFIU (Korean) VASP reports": "disabled: discovery probe (current jurisdictions/data only)",
   "KoFIU homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "Table of FSS-Supervised Financial Institutions": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "KY": {
   "CIMA entity search": "probe saved earlier this week",
@@ -360,26 +360,26 @@
   "date": "2026-11-18"
  },
  "LT": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "https://www.lb.lt/en/sfi-financial-market-participants?market=1&type=6&export=csv": "HTTP 403",
   "https://www.lb.lt/en/sfi-financial-market-participants?market=1&type=7&export=csv": "HTTP 403"
  },
  "MC": {
   "AMAF members (Monaco banks)": "ok: 70 firms",
   "AMAF members page": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "MD": {
   "BNM register of e-money issuers": "HTTP 403",
   "BNM register of payment institutions and postal payment providers": "ok: 4 firms",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "www.bnm.md homepage": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "ME": {
   "CBCG register of banks": "ok: 11 firms",
   "CBCG register of e-money institutions": "read failed: no firms matched",
   "CBCG register of payment institutions": "ok: 5 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "MG": {
   "BFM e-money institutions": "probe saved earlier this week",
@@ -398,11 +398,11 @@
   "FRC homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "Licensed Entities": "disabled: discovery probe (current jurisdictions/data only)",
   "List of codes assigned by the Bank of Mongolia to ": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "MT (iGaming)": {
   "MGA licensee register (probe - app loads by script)": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "MU": {
   "B2BINPAY MAURITIUS LTD - FSC virtual asset service provider licence (VAITOS)": "ok: 1 firms",
@@ -412,7 +412,7 @@
   "BoM licensees - money changers": "ok: 5 firms",
   "BoM licensees - non-bank deposit-taking institutions": "ok: 6 firms",
   "FSC public register - payment intermediaries and virtual-asset licences": "blocked by the site's bot protection (not bypassed)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "MU (CFD)": {
   "6i Trade Mauritius Limited (6i Trade) - FSC investment dealer licence C119023907": "ok: 1 firms",
@@ -501,7 +501,7 @@
   "Mitrade International Ltd (Mitrade) - FSC investment dealer licence GB20025791": "ok: 1 firms",
   "Mohicans Markets (Ltd) (MH Markets) - FSC investment dealer licence GB20026131": "ok: 1 firms",
   "Monaxa (Monaxa) - FSC investment dealer licence GB23201577": "ok: 1 firms",
-  "Moneta Markets Trading Limited (Moneta Markets) - FSC investment dealer licence GB24203391": "ok: 1 firms",
+  "Moneta Markets Trading Limited (Moneta Markets) - FSC investment dealer licence GB24203391": "HTTP 403",
   "Monolith Private Wealth Limited (Monolith Market) - FSC investment dealer licence GB22201014": "ok: 1 firms",
   "NEXORA CAPITAL MARKETS LTD (NEXORA) - FSC investment dealer licence GB26206605": "ok: 1 firms",
   "Neex International Limited (Neex) - FSC investment dealer licence GB20025869": "ok: 1 firms",
@@ -510,7 +510,7 @@
   "Nord Premium LTD (NordFX) - FSC investment dealer licence GB24204016": "ok: 1 firms",
   "Novir Markets Ltd (Novir Markets) - FSC investment dealer licence GB21026833": "ok: 1 firms",
   "Nuvesto Markets Ltd (Nuvesto) - FSC investment dealer licence GB25204355": "ok: 1 firms",
-  "PU Prime Ltd (PU Prime) - FSC investment dealer licence GB23202672": "ok: 1 firms",
+  "PU Prime Ltd (PU Prime) - FSC investment dealer licence GB23202672": "HTTP 403",
   "RHC Investments (Metadoro) (METADORO) - FSC investment dealer licence C115015381": "ok: 1 firms",
   "Rahal Global Markets Ltd (RG Markets) - FSC investment dealer licence GB25205288": "ok: 1 firms",
   "Regulus Liquidity (Regulus Liquidity) - FSC investment dealer licence GB23202202": "ok: 1 firms",
@@ -550,7 +550,7 @@
   "Yubit Market MU Limited (YUBIT) - FSC investment dealer licence GB26206590": "ok: 1 firms",
   "ZED CAPITAL INTERNATIONAL LIMITED (Zed Capital) - FSC investment dealer licence GB24203133": "ok: 1 firms",
   "Zyvest Capital Prime Ltd (Zyvest Capital) - FSC investment dealer licence GB25204874": "ok: 1 firms",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "iBull Capital (Mauritius) Ltd (iBull Capital) - FSC investment dealer licence GB24203657": "ok: 1 firms",
   "iLimits Invest Limited (ILIMITS) - FSC investment dealer licence GB26205954": "ok: 1 firms"
  },
@@ -577,7 +577,7 @@
   "Stevenhills Ltd - GRA bookmaker licence (football)": "ok: 1 firms",
   "ValuePlus Ltd - GRA bookmaker licence (football)": "ok: 1 firms",
   "ValuePlus Ltd - GRA remote communication licence": "ok: 1 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "MV": {
   "MMA homepage": "probe saved earlier this week",
@@ -591,7 +591,7 @@
   "RBM payment systems": "disabled: discovery probe (current jurisdictions/data only)",
   "Register of Licensed Banks": "disabled: discovery probe (current jurisdictions/data only)",
   "Register of Licensed Entities": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "MX": {
   "CNBV register of supervised entities": "probe saved earlier this week",
@@ -617,11 +617,11 @@
   "BNM principal MSB licensees": "read failed: MY: no name column found; headers are ['No.', 'Business Registration Number', 'Full Address', 'State', 'Premises', 'Status of premises', 'Type of money services business']",
   "Principal Money Services Business Licensees": "disabled: discovery probe (current jurisdictions/data only)",
   "SC registered digital asset exchanges": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "NA": {
   "BoN national payment system participants": "ok: 30 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "NG": {
   "CBN deposit money banks": "ok: 39 firms",
@@ -629,23 +629,23 @@
   "CBN money transfer operators": "ok: 108 firms",
   "SEC digital asset operators (ARIP)": "ok: 2 firms",
   "SEC regulatory incubation participants": "ok: 7 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "NZ (CFD)": {
   "ACE Markets Limited - FSP 703051": "ok: 1 firms",
   "AxiCorp Financial Services Pty Ltd - NZ derivatives issuer licence (FSP 518226)": "ok: 1 firms",
   "Black Bull Group Limited - FSP 403326": "ok: 1 firms",
   "EC Markets Financial Limited - FSP 197465": "ok: 1 firms",
-  "FMA licensed derivatives issuers": "read failed: 403 Client Error: Forbidden for url: https://www.fma.govt.nz/business/licensed-providers/?start=0",
+  "FMA licensed derivatives issuers": "read failed: page 0: 403 Client Error: Forbidden for url: https://www.fma.govt.nz/business/licensed-providers/?start=0",
   "IG Australia Pty Ltd - NZ derivatives issuer licence (FSP 684191)": "ok: 1 firms",
   "Pacific Financial Derivatives Limited - FSP 28944": "ok: 1 firms",
   "Zero Markets (NZ) Limited - FSP 569807": "ok: 1 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "OM": {
   "CBO licensed banks": "ok: 21 firms",
   "CBO money exchange companies": "ok: 16 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "PE": {
   "Casas de cambio": "probe saved earlier this week",
@@ -665,7 +665,7 @@
   "NBS register of electronic money institutions": "ok: 5 firms",
   "NBS register of payment institutions": "ok: 6 firms",
   "NBS register of virtual currency service providers": "ok: 3 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "SA": {
   "SAMA licensed entities (probe)": "probe saved earlier this week",
@@ -679,29 +679,29 @@
   "CBS Seychelles homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "Collective Investment Scheme": "disabled: discovery probe (current jurisdictions/data only)",
   "Declaration of Zone": "disabled: discovery probe (current jurisdictions/data only)",
-  "FSA licensed VASPs": "ok: 8 firms",
+  "FSA licensed VASPs": "ok: 9 firms",
   "FSA regulated entities": "disabled: discovery probe (current jurisdictions/data only)",
   "Fiduciary": "disabled: discovery probe (current jurisdictions/data only)",
   "Hire Purchase and Credit Sales": "disabled: discovery probe (current jurisdictions/data only)",
   "Insurance": "disabled: discovery probe (current jurisdictions/data only)",
   "International Trade Zone": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "SC (CFD)": {
   "FSA capital markets - securities dealers": "ok: 236 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "SG": {
   "MAS digital payment token service providers": "ok: 38 firms",
   "MAS directory cards": "ok: 4 firms",
   "MAS directory export": "ok: 691 firms",
   "Print/Download List": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "SM": {
   "BCSM register of authorised parties - San Marino financial companies": "ok: 7 firms",
   "BCSM register of payment service providers": "ok: 10 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "ST": {
   "BCSTP homepage": "probe saved earlier this week",
@@ -716,14 +716,14 @@
   "TCI FSC licensed banks": "ok: 6 firms",
   "TCI FSC licensed money transmitters (names)": "ok: 3 firms",
   "TCI FSC money transmitters": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "TH": {
   "1) Depositary Corporations   For example: commerci": "disabled: discovery probe (current jurisdictions/data only)",
   "BOT money changers": "ok: 1946 firms",
   "BOT payment business providers": "ok: 144 firms",
   "Digital Asset Businesses": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "ธุรกิจสินทรัพย์ดิจิทัล": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "TL": {
@@ -732,15 +732,15 @@
  },
  "TO": {
   "NRBT licensed financial institutions (banks and foreign exchange dealers)": "ok: 19 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "TR": {
   "BDDK banks": "ok: 66 firms",
   "CBRT e-money institutions": "ok: 52 firms",
   "CBRT payment institutions": "ok: 20 firms",
-  "SPK crypto asset service providers": "ok: 45 firms",
+  "SPK crypto asset service providers": "ok: 44 firms",
   "SPK crypto list page": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "TW": {
   "Banking Bureau e-payment institutions": "disabled: discovery probe (current jurisdictions/data only)",
@@ -749,11 +749,11 @@
   "Electronic payment institutions": "disabled: discovery probe (current jurisdictions/data only)",
   "FSC virtual asset service providers": "disabled: discovery probe (current jurisdictions/data only)",
   "Financial Institutions Directory": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "US (iGaming)": {
   "New Jersey internet gaming vendors incl. affiliates and payment firms (DGE list dated March 2020)": "ok: 927 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "UY": {
   "BCU banks": "ok: 11 firms",
@@ -763,14 +763,14 @@
   "BCU funds transfer companies": "ok: 7 firms",
   "BCU payment system register - e-money issuers (probe)": "disabled: discovery probe (current jurisdictions/data only)",
   "BCU virtual asset service providers (probe - register empty so far)": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "VC (CFD)": {
   "Deriv (SVG) LLC - SVG company registration 273 LLC 2020": "ok: 1 firms",
   "Insta Service Ltd - SVG company registration IBC22945": "ok: 1 firms",
   "Land Prime (SVG) - SVG company registration 23627 IBC 2016": "ok: 1 firms",
   "LiteFinance Global LLC - SVG company registration 931 LLC 2021": "ok: 1 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "VG (CFD)": {
   "BCR Co Pty Ltd - BVI FSC licence SIBA/L/19/1122": "ok: 1 firms",
@@ -784,7 +784,7 @@
   "Trive International Limited - BVI FSC licence SIBA/L/14/1066": "ok: 1 firms",
   "Z Trading & Technology Inc - BVI FSC licence SIBA/L/23/1162": "ok: 1 firms",
   "Zooe Global Ltd - BVI FSC licence SIBA/L/21/1139": "ok: 1 firms",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "WS": {
   "CBS Samoa supervision": "probe saved earlier this week",

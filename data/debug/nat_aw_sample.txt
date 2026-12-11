@@ -1,5 +1,5 @@
 url: https://cbaruba.org/financial-institutions-under-supervision-of-the-central-bank
-bytes: 1387  starts: b'\t       '
+bytes: 1331  starts: b'\t       '
 error: RuntimeError('no firms matched')
 columns used: {'name': 'name', 'type': 'section', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': 'section', 'require': None}
 headers: ['name', 'section']
@@ -8,6 +8,6 @@ type values: []
 first lines:
 '\t        <html><title>You are being redirected...</title>'
 '\t\t<noscript>Javascript is required. Please enable javascript before you are allowed to see this page.</noscript>'
-"\t\t<script>var s={},u,c,U,r,i,l=0,a,e=eval,w=String.fromCharCode,sucuri_cloudproxy_js='',S='eD0nZScgKyAiMSIgKyAnMScgKyAiZCIgKyBTdHJpbmcuZnJvbUNoYXJDb2RlKDU0KSArICI4IiArIFN0cmluZy5mcm9tQ2hhckNvZGUoNDkpICsgU3RyaW5nLmZyb21DaGFyQ29kZSg1MCkgKyAiYyIgKyAiZSIgKyAiOSIgKyAnMicgKyAnYycgKyAnYicgKyAiOCIgKyBTdHJpb"
+"\t\t<script>var s={},u,c,U,r,i,l=0,a,e=eval,w=String.fromCharCode,sucuri_cloudproxy_js='',S='bT1TdHJpbmcuZnJvbUNoYXJDb2RlKDU0KSArICI4IiArICcwJyArICIxIiArICdjJyArICI4IiArICc0JyArIFN0cmluZy5mcm9tQ2hhckNvZGUoNTQpICsgJzAnICsgJzknICsgIjkiICsgJ2QnICsgJ2EnICsgJzQnICsgU3RyaW5nLmZyb21DaGFyQ29kZSgxMDIpICsgU3Rya"
 '        \t'
 ''
