@@ -1,5 +1,5 @@
 url: https://valueplus.mu/
-bytes: 230052  starts: b'<!doctyp'
+bytes: 230179  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -16,7 +16,7 @@ first lines:
 '    <link href="/Content/css?v=bK052syt6gfEUZwiiaeXhN_e_tDFyh-4cVIw7Rbs9nI1" rel="stylesheet"/>'
 
 url: https://valueplus.mu/
-bytes: 230052  starts: b'<!doctyp'
+bytes: 230179  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -50,7 +50,7 @@ first lines:
 '    <link href="/Content/css?v=bK052syt6gfEUZwiiaeXhN_e_tDFyh-4cVIw7Rbs9nI1" rel="stylesheet"/>'
 
 url: https://www.supertote.mu/
-bytes: 20989  starts: b'<!DOCTYP'
+bytes: 22301  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -93,23 +93,6 @@ type values: [('', 1)]
 first lines:
 '(binary)'
 
-url: https://booksystem.mu/
-bytes: 73618  starts: b'<!DOCTYP'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'website', 'status']
-data rows: 1  kept: 1
-type values: [('', 1)]
-first lines:
-'<!DOCTYPE html>'
-'<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-gb" lang="en-gb" dir="ltr">'
-'    <head>'
-'        <meta http-equiv="X-UA-Compatible" content="IE=edge">'
-'            <meta name="viewport" content="width=device-width, initial-scale=1">'
-'                                <!-- head -->'
-'                <base href="https://booksystem.mu/" />'
-'\t<meta http-equiv="content-type" content="text/html; charset=utf-8" />'
-
 url: https://gra.govmu.org/gra/?page_id=1382
 bytes: 113461  starts: b'<!DOCTYP'
 error: None
@@ -126,23 +109,6 @@ first lines:
 '<link rel="profile" href="https://gmpg.org/xfn/11">'
 ''
 '<title>Licencees &#8211; Gambling Regulatory Authority</title>'
-
-url: https://www.casinosofmauritius.mu/about-us
-bytes: 51146  starts: b'<!DOCTYP'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'website', 'status']
-data rows: 1  kept: 1
-type values: [('', 1)]
-first lines:
-'<!DOCTYPE html>'
-'<html lang="en-US">'
-'<head>'
-'\t<meta charset="UTF-8">'
-'\t\t\t<title>About us &#8211; Casinos of Mauritius</title>'
-'\t\t<meta name="viewport" content="width=device-width, initial-scale=1" />'
-"<meta name='robots' content='max-image-preview:large' />"
-'<title>About us &#8211; Casinos of Mauritius</title>'
 
 url: https://silversportsltd.mu/
 bytes: 6280  starts: b'<!DOCTYP'
@@ -162,7 +128,7 @@ first lines:
 '    <!-- reference your copy Font Awesome here (from our CDN or by hosting yourself) -->'
 
 url: https://smspariaz.com/
-bytes: 34911  starts: b'<!DOCTYP'
+bytes: 34885  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -277,7 +243,7 @@ first lines:
 '<meta name="title" content="SIC | Hospitality and Entertainment Cluster">'
 
 url: https://lexpress.mu/article/350113/bookmakers-course-gra-deboutee-cour
-bytes: 132325  starts: b'<!DOCTYP'
+bytes: 131822  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -290,11 +256,11 @@ first lines:
 '<head>'
 '    <meta charset="utf-8">'
 '    <meta name="viewport" content="width=device-width, initial-scale=1">'
-'    <meta name="csrf-token" content="rKePM8tHPTisqJOIJKdvx7Lvoq2MSj2jI8lFDtdQ">'
+'    <meta name="csrf-token" content="9Nn0eio81jy2oiWY5Mc2AIGgwlf2W8XBKCyRLMqL">'
 ''
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 283098  starts: b'<!DOCTYP'
+bytes: 282893  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -311,7 +277,7 @@ first lines:
 '<p>À l’appel de l’affaire, la GRA, représentée par l’avouée Saya Ragavoodoo, a déposé un affidavit en réplique à celui des bookmakers déposé le 4 février 2019. Me Jaykar Gujadhur, Senior Attorney, représentant les bookmakers s’est quant à lui référé au cas de Stevebook Ltd v GRA où la GRA avait été '
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 282921  starts: b'<!DOCTYP'
+bytes: 282544  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -328,7 +294,7 @@ first lines:
 '<p>À l’appel de l’affaire, la GRA, représentée par l’avouée Saya Ragavoodoo, a déposé un affidavit en réplique à celui des bookmakers déposé le 4 février 2019. Me Jaykar Gujadhur, Senior Attorney, représentant les bookmakers s’est quant à lui référé au cas de Stevebook Ltd v GRA où la GRA avait été '
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 282921  starts: b'<!DOCTYP'
+bytes: 282544  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']

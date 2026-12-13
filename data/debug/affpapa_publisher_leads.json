@@ -379,6 +379,19 @@
     "website": "https://slotmasters1k.net/"
   },
   {
+    "name": "TheBonusBox",
+    "listing": "https://dash2.affpapa.com/profile/e2bfd379-1060-4791-8958-f9e5372fa2d2",
+    "markets": [
+      "AU",
+      "CA",
+      "GB",
+      "IE",
+      "NZ"
+    ],
+    "domain": "thebonusbox.com",
+    "website": "http://www.thebonusbox.com"
+  },
+  {
     "name": "iGambling",
     "listing": "https://dash2.affpapa.com/profile/7d6eeb3f-fd79-4a4c-80e7-c4ed738a9edf",
     "markets": [
@@ -521,8 +534,11 @@
     "name": "Nardix69",
     "listing": "https://dash2.affpapa.com/profile/1916ff78-a27d-4dac-9eff-47e7e0a7f335",
     "markets": [
+      "CA",
+      "CH",
       "DE",
-      "PL"
+      "FI",
+      "SE"
     ],
     "domain": "twitch.tv/nardix69",
     "website": "https://www.twitch.tv/nardix69"
@@ -639,6 +655,19 @@
     ],
     "domain": "learntocasino.com",
     "website": "https://learntocasino.com/"
+  },
+  {
+    "name": "Top-Casin",
+    "listing": "https://dash2.affpapa.com/profile/f11291ea-587c-45c7-b9ba-5598f81594b2",
+    "markets": [
+      "AT",
+      "CA",
+      "DE",
+      "NO",
+      "US"
+    ],
+    "domain": "top-casin.com",
+    "website": "https://top-casin.com/"
   },
   {
     "name": "Dgtl Marketting Ltd",
@@ -856,19 +885,6 @@
     "website": "https://www.idsg.eu"
   },
   {
-    "name": "TheBonusBox",
-    "listing": "https://dash2.affpapa.com/profile/e2bfd379-1060-4791-8958-f9e5372fa2d2",
-    "markets": [
-      "AU",
-      "CA",
-      "GB",
-      "IE",
-      "NZ"
-    ],
-    "domain": "thebonusbox.com",
-    "website": "http://www.thebonusbox.com"
-  },
-  {
     "name": "Digitarium",
     "listing": "https://dash2.affpapa.com/profile/e9b4b7a7-8d1f-447c-b104-78455d53ebc7",
     "markets": [
@@ -961,10 +977,10 @@
     "listing": "https://dash2.affpapa.com/profile/4babeb8a-0eb0-4865-9f74-00a841cc2ca3",
     "markets": [
       "BR",
-      "ES",
-      "GB",
-      "US",
-      "ZA"
+      "CA",
+      "DE",
+      "ID",
+      "NL"
     ],
     "domain": "livebet.com",
     "website": "https://www.livebet.com/"
@@ -989,19 +1005,6 @@
     ],
     "domain": "t.me",
     "website": "https://t.me/+ohf_nrI1P39iNGVl"
-  },
-  {
-    "name": "Gamblecrafters",
-    "listing": "https://dash2.affpapa.com/profile/dbb6fe75-0037-45d6-8a22-c160292ac4a9",
-    "markets": [
-      "AT",
-      "AU",
-      "DE",
-      "GB",
-      "IE"
-    ],
-    "domain": "gamblecrafters.com",
-    "website": "https://gamblecrafters.com/"
   },
   {
     "name": "Maxor Group",
@@ -1089,7 +1092,6 @@
     "listing": "https://dash2.affpapa.com/profile/3ff994b3-1a23-4ee9-bed1-3dd26edf141b",
     "markets": [
       "CL",
-      "DK",
       "NO"
     ],
     "domain": "wediagroup.io",
@@ -1137,7 +1139,7 @@
     "website": "https://www.johnnybet.com/"
   },
   {
-    "name": "Leo Coleman",
+    "name": "Gambling 'N Go",
     "listing": "https://dash2.affpapa.com/profile/b58fd224-ce91-417d-b9a2-2fa5f46eafed",
     "markets": [
       "BR",
@@ -1157,5 +1159,17 @@
     ],
     "domain": "bonustly.com",
     "website": "https://bonustly.com"
+  },
+  {
+    "name": "FACTORY 351",
+    "listing": "https://dash2.affpapa.com/profile/104f5162-bf7f-40cd-a006-a28003fff63f",
+    "markets": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "domain": "factory351.com",
+    "website": "http://www.factory351.com"
   }
 ]
