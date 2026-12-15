@@ -331,7 +331,7 @@ def discover_vqf(ctx, cache, cutoff, limit):
             if row["sro"] != "VQF" or (member_key != key and
                     _legal_name(directory_query(row["name"])) != _legal_name(query)):
                 continue
-            cache[member_key] = {**row, "matched_name": row["name"], "checked": ctx.today,
+            cache[member_key] = {**cache.get(member_key, {}), **row, "matched_name": row["name"], "checked": ctx.today,
                                  "exact_finma_result": True}
             confirmed += 1
         # A directory lookup cannot revoke membership. The original named search
@@ -347,6 +347,65 @@ def discover_vqf(ctx, cache, cutoff, limit):
     write_state(path, checked)
     ctx.log.info("Swiss VQF directories: %d distinct candidates, %d due, %d confirmed in this batch",
                  len(candidates), len(due), confirmed)
+
+
+ZEFIX_QUERY = "https://ld.admin.ch/query"
+DIGITAL_ASSET = (r"(?:krypto(?:währung|wert)|crypto(?:-?(?:monnaie|währung|asset|currency|valut)|basiert)|"
+                 r"(?:digitale[nrms]?|virtuelle[nrms]?) (?:Vermögenswert|Währung)|"
+                 r"(?:digital|virtual) (?:assets?|currenc)|actifs? (?:numériques?|virtuels?)|"
+                 r"(?:valute|attiv[io]) (?:digitali|virtuali)|Zahlungstoken)")
+ASSET_SERVICE = (r"(?:\bHandel\b|Verwahrung|Aufbewahrung|Verwaltung|Kauf und Verkauf|Verkauf|Ausgabe|"
+                 r"courtage|négoce|conservation|vente|custod(?:y|ia)|"
+                 r"brokerage|trading|exchange|compravendita|scambio)")
+REGISTERED_DIGITAL_SERVICE = re.compile(ASSET_SERVICE + r".{0,85}?" + DIGITAL_ASSET + "|" +
+                                       DIGITAL_ASSET + r"[\w-]*\s+(?:brokerage|trading|custody|exchange)", re.I)
+ANCILLARY_OR_NEGATED = re.compile(r"software|logiciel|marketing|werbung|publicité|ausschliesslich für eigene|"
+                                  r"ohne |nicht |sans |excluding|does not|ne .* pas|non svolge", re.I)
+
+
+def digital_purpose(purpose):
+    """Require an explicit service in the same clause as a digital asset."""
+    for clause in re.split(r"[.;\n]", purpose):
+        if REGISTERED_DIGITAL_SERVICE.search(clause) and not ANCILLARY_OR_NEGATED.search(clause):
+            return True
+    return False
+
+
+def zefix_activities(ctx, cache, cutoff):
+    known = {_legal_name(n) for n in DA_ACTIVITY}
+    pending = [v for k, v in cache.items() if k not in known and v.get("sro") == "VQF"
+               and v.get("exact_finma_result") and v.get("purpose_checked", "") <= cutoff]
+    if not pending:
+        return
+    try:
+        if not robots_allowed(ctx.session, ZEFIX_QUERY):
+            raise ValueError("Zefix lookup unavailable under robots.txt")
+        for offset in range(0, len(pending), 24):
+            batch = pending[offset:offset + 24]
+            values = " ".join(json.dumps(v["name"], ensure_ascii=False) for v in batch)
+            query = ("SELECT ?entity ?name ?purpose WHERE { VALUES ?name { " + values + " } "
+                     "?entity a <https://schema.ld.admin.ch/ZefixOrganisation> ; "
+                     "<http://schema.org/legalName> ?name ; <http://schema.org/description> ?purpose }")
+            response = ctx.session.get(ZEFIX_QUERY, params={"query": query},
+                                       headers={"Accept": "application/sparql-results+json"}, timeout=(8, 30))
+            response.raise_for_status()
+            by_name = {}
+            for hit in response.json()["results"]["bindings"]:
+                uri = hit["entity"]["value"]
+                if re.fullmatch(r"https://register\.ld\.admin\.ch/zefix/company/\d+", uri):
+                    by_name.setdefault(hit["name"]["value"], {}).setdefault(uri, []).append(hit["purpose"]["value"])
+            for member in batch:
+                records = by_name.get(member["name"], {})
+                member["purpose_checked"] = ctx.today
+                if len(records) != 1:
+                    member.pop("purpose_url", None)
+                    member.pop("registered_digital_service", None)
+                    continue
+                uri, purposes = next(iter(records.items()))
+                member["purpose_url"] = uri
+                member["registered_digital_service"] = any(digital_purpose(text) for text in purposes)
+    except Exception as exc:
+        ctx.source_warnings.append({"source": "ch_sro", "message": f"Zefix business activities: {exc}"})
 
 
 class CHSROSource(Source):
@@ -373,8 +432,9 @@ class CHSROSource(Source):
         def lookup(query):
             rows, capped = finma_results(ctx, query)
             for hit in rows:
-                cache[_legal_name(hit["name"])] = {**hit, "matched_name": hit["name"], "checked": ctx.today,
-                                                   "exact_finma_result": True}
+                key = _legal_name(hit["name"])
+                cache[key] = {**cache.get(key, {}), **hit, "matched_name": hit["name"], "checked": ctx.today,
+                              "exact_finma_result": True}
             return capped
 
         for term in SECTOR_SEARCHES:
@@ -404,6 +464,8 @@ class CHSROSource(Source):
             ctx.source_warnings.append({"source": self.name, "message": failures[0]})
         if not any(v.get("sro") for v in cache.values()):
             raise SourceNotReady("No verified FINMA memberships returned")
+        zefix_activities(ctx, cache, cutoff)
+        save(ctx, cache)
         listed = {(r.get("regulator", "").split(" (")[0], _legal_name(r["name"]))
                   for r in load_snapshot(ctx.data_dir, "ch_sro_lists").values() if r.get("active")}
         return [Record(key=f"ch_sro:{k}", source=self.name, jurisdiction="CH", regulator=c["sro"],
@@ -435,11 +497,16 @@ def apply(records: list, cache: dict) -> int:
             c = None
         if r.get("source") in {"ch_sro", "ch_sro_lists"}:
             r["ch_sro"] = r.get("regulator", "").split(" (")[0]
-            if activity := activities.get(_legal_name(name)):
+            activity = activities.get(_legal_name(name))
+            if not activity and c and c.get("sro") == r["ch_sro"] and c.get("registered_digital_service"):
+                activity = ("Digital asset services (registered business purpose)", c["purpose_url"])
+            if activity:
                 r.setdefault("extra", {})["swiss_sro_segment"] = "Digital Assets"
                 r["services"] = activity[0] + " | " + activity[1]
             elif not r.get("services"):
                 r["services"] = "AML financial intermediary; specific activity unverified"
+                if c and c.get("purpose_url"):
+                    r["services"] += " | " + c["purpose_url"]
             n += 1
             continue
         if c and c.get("sro"):
