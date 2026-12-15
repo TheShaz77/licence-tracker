@@ -1,22 +1,5 @@
-url: https://www.cmcmarkets.com/en
-bytes: 822123  starts: b'<!DOCTYP'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'website', 'status']
-data rows: 1  kept: 1
-type values: [('', 1)]
-first lines:
-'<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width" data-next-head=""/><title data-next-head="">CFDs &amp; Forex Trading Platform | Trade  | CMC Markets</title><meta name="description" content="Trade with leverage'
-'$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentN'
-'        }"><table role="table" class="sticky-first-column"><colgroup><col style="width:var(--cmc-table-first-column-width)"/></colgroup><thead data-header-row="true"><tr><th data-column-header="NAME" data-column-alignment="left" data-table-header="true" class="sortable" colSpan="1"><div class="th-co'
-'        }"><table role="table" class="sticky-first-column"><colgroup><col style="width:var(--cmc-table-first-column-width)"/></colgroup><thead data-header-row="true"><tr><th data-column-header="NAME" data-column-alignment="left" data-table-header="true" class="sortable" colSpan="1"><div class="th-co'
-'        }"><table role="table" class="sticky-first-column"><colgroup><col style="width:var(--cmc-table-first-column-width)"/></colgroup><thead data-header-row="true"><tr><th data-column-header="NAME" data-column-alignment="left" data-table-header="true" class="sortable" colSpan="1"><div class="th-co'
-'        }"><table role="table" class="sticky-first-column"><colgroup><col style="width:var(--cmc-table-first-column-width)"/></colgroup><thead data-header-row="true"><tr><th data-column-header="NAME" data-column-alignment="left" data-table-header="true" class="sortable" colSpan="1"><div class="th-co'
-'        }"><table role="table" class="sticky-first-column"><colgroup><col style="width:var(--cmc-table-first-column-width)"/></colgroup><thead data-header-row="true"><tr><th data-column-header="NAME" data-column-alignment="left" data-table-header="true" class="sortable" colSpan="1"><div class="th-co'
-'        }"><table role="table" class="sticky-first-column"><colgroup><col style="width:var(--cmc-table-first-column-width)"/></colgroup><thead data-header-row="true"><tr><th data-column-header="NAME" data-column-alignment="left" data-table-header="true" class="sortable" colSpan="1"><div class="th-co'
-
 url: https://www.ig.com/en
-bytes: 714206  starts: b'<!DOCTYP'
+bytes: 716340  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']

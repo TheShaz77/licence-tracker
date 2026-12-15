@@ -1,5 +1,5 @@
 url: https://www.gamblingcontrol.org/applications-guidance/egambling-licensees
-bytes: 619699  starts: b'<!DOCTYP'
+bytes: 619829  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': 'type', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'type']
@@ -50,17 +50,17 @@ first lines:
 '  <meta name="generator" content="Wix.com Website Builder"/>'
 
 url: https://www.gamblingcontrol.org/category-1-and-2-associate-certificates
-bytes: 578116  starts: b'<!DOCTYP'
+bytes: 570703  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
 data rows: 11  kept: 11
 type values: [('', 11)]
 first lines:
+''
 '<!DOCTYPE html>'
 '<html lang="en">'
 '<head>'
-'  '
 "  <meta charset='utf-8'>"
 '  <meta name="viewport" content="width=device-width, initial-scale=1" id="wixDesktopViewport" />'
 '  <meta http-equiv="X-UA-Compatible" content="IE=edge">'

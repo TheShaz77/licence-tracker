@@ -9,7 +9,7 @@ first lines:
 ''
 
 url: https://www.axi.com/au
-bytes: 760536  starts: b'<!DOCTYP'
+bytes: 760880  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -17,6 +17,23 @@ data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
 '<!DOCTYPE html><html data-dpl-id="e77acf089b200fde38bb833c5c84648e87472d96" lang="en-AU" dir="ltr" class="light group/html font_variable__SvpZj font_variable__omlP2 __variable_f5c400" data-design-system="v2" data-page-type="axi-main" data-scroll-behavior="smooth"><head><meta charSet="utf-8"/><link r'
+
+url: https://www.acemarkets.co.nz/
+bytes: 116633  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en-US">'
+''
+'<head>'
+"\t<meta charset='UTF-8'>"
+'\t<meta name="viewport" content="width=device-width, initial-scale=1">'
+'\t<link rel="profile" href="http://gmpg.org/xfn/11">'
+"\t\t<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
 
 url: https://www.ecmarkets.co.nz/
 bytes: 360545  starts: b'<!DOCTYP'
@@ -70,7 +87,7 @@ first lines:
 '<!-- Google Tag Manager -->'
 
 url: https://www.zeromarkets.com/
-bytes: 344248  starts: b'<!DOCTYP'
+bytes: 345665  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -79,14 +96,14 @@ type values: [('', 1)]
 first lines:
 '<!DOCTYPE html><html lang="en" data-theme="dark" class="h-full antialiased" data-overlayscrollbars-initialize=""><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/_next/image?url=%2Fassets%2Fimages%2Fhomepag'
 'reliable order execution.</p></div><div class="index-module-scss-module__yo1S6W__glass-border row-span-2 grid min-h-[160px] grid-rows-subgrid rounded-[20px] p-4 lg:py-5"><div class="flex items-start gap-2 [&amp;&gt;p]:pt-2 lg:[&amp;&gt;p]:pt-2.5"><div class="flex size-8 shrink-0 items-center justify'
-'0.0 pips.<sup><a href="#home-footnote-2">2</a></sup></p></div><div class="index-module-scss-module__yo1S6W__glass-border row-span-2 grid min-h-[160px] grid-rows-subgrid rounded-[20px] p-4 lg:py-5"><div class="flex items-start gap-2 [&amp;&gt;p]:pt-2 lg:[&amp;&gt;p]:pt-2.5"><div class="flex size-8 sh'
+'0.0 pips.<sup><a href="#home-footnote-1">2</a></sup></p></div><div class="index-module-scss-module__yo1S6W__glass-border row-span-2 grid min-h-[160px] grid-rows-subgrid rounded-[20px] p-4 lg:py-5"><div class="flex items-start gap-2 [&amp;&gt;p]:pt-2 lg:[&amp;&gt;p]:pt-2.5"><div class="flex size-8 sh'
 'language.</p></div><div class="index-module-scss-module__yo1S6W__glass-border row-span-2 grid min-h-[160px] grid-rows-subgrid rounded-[20px] p-4 lg:py-5"><div class="flex items-start gap-2 [&amp;&gt;p]:pt-2 lg:[&amp;&gt;p]:pt-2.5"><div class="flex size-8 shrink-0 items-center justify-center rounded-'
 'with virtual funds.</p></div></div></div><div class="flex w-full flex-col items-center justify-between rounded-[28px] bg-(--Surface-Dark-700) px-4 pt-5 xl:w-[225px]"><div class="flex items-center gap-2 xl:flex-col"><a target="_blank" href="https://apps.apple.com/us/app/zero-markets-trade-invest/id65'
 '$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentN'
 '</body></html>'
 
 url: https://blackbull.com/en/our-company/compliance/
-bytes: 489807  starts: b'<!doctyp'
+bytes: 491114  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
