@@ -45,6 +45,14 @@
 "name": "Bitcoin Suisse AG",
 "sro": "VQF"
 },
+"bitycustodysa": {
+"checked": "2026-12-15",
+"city": "Neuchâtel",
+"exact_finma_result": true,
+"matched_name": "Bity Custody SA",
+"name": "Bity Custody SA",
+"sro": "VQF"
+},
 "bitysa": {
 "checked": "2026-12-15",
 "city": "Neuchâtel",
@@ -52,6 +60,14 @@
 "matched_name": "Bity SA",
 "name": "Bity SA",
 "sro": "SO-FIT"
+},
+"bitytokenisationsa": {
+"checked": "2026-12-15",
+"city": "Neuchâtel",
+"exact_finma_result": true,
+"matched_name": "Bity Tokenisation SA",
+"name": "Bity Tokenisation SA",
+"sro": "VQF"
 },
 "bivialag": {
 "checked": "2026-12-15",
@@ -215,6 +231,12 @@
 "name": "Partisia Blockchain Stiftung",
 "sro": "VQF"
 },
+"pipaysolutionsinc": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "PIPAY SOLUTIONS INC.",
+"sro": ""
+},
 "pjleasingag": {
 "checked": "2026-12-15",
 "city": "Stein",
@@ -230,6 +252,12 @@
 "matched_name": "Relai AG",
 "name": "Relai AG",
 "sro": "VQF"
+},
+"relioag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Relio AG",
+"sro": ""
 },
 "revolutswitzerlandpaymentsag": {
 "checked": "2026-12-15",
@@ -254,6 +282,18 @@
 "matched_name": "Sentinal Leasing AG",
 "name": "Sentinal Leasing AG",
 "sro": "SRO SVIG"
+},
+"sequencesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Sequence SA",
+"sro": ""
+},
+"srsaphirsteinag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "SR Saphirstein AG",
+"sro": ""
 },
 "sudleasinggmbhstuttgartzweigniederlassungzurich": {
 "checked": "2026-12-15",
@@ -334,6 +374,12 @@
 "matched_name": "Würth Leasing AG",
 "name": "Würth Leasing AG",
 "sro": "VQF"
+},
+"yapealag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Yapeal AG",
+"sro": ""
 },
 "zugalfaag": {
 "checked": "2026-12-15",

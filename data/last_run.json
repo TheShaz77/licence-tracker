@@ -1,10 +1,9 @@
 {
-  "finished": "2026-12-15 16:26",
-  "sources_status": "ch_sro_lists: DEGRADED (SRO-SVV: incomplete membership directory (0 names)); ch_sro: DEGRADED baseline 34 (Unrecognised FINMA membership for 'paysafecard.com Schweiz GmbH')",
-  "changes": 0,
+  "finished": "2026-12-15 16:36",
+  "sources_status": "ch_sro: DEGRADED (Unrecognised FINMA membership for 'paysafecard.com Schweiz GmbH')",
+  "changes": 2,
   "problems": [],
   "warnings": [
-    "Switzerland SRO members (ARIF, SO-FIT, SRO-SVV): partial coverage; last known records retained where available (SRO-SVV: incomplete membership directory (0 names))",
-    "Swiss financial intermediaries (FINMA SRO member search): partial coverage (Unrecognised FINMA membership for 'paysafecard.com Schweiz GmbH')"
+    "Swiss financial intermediaries (FINMA SRO member search): partial coverage; last known records retained where available (Unrecognised FINMA membership for 'paysafecard.com Schweiz GmbH')"
   ]
 }
