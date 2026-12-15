@@ -1,17 +1,4 @@
-"""Switzerland: which AML self-regulatory organisation (SRO) a firm belongs to.
-
-No SRO publishes its member list, and FINMA's SRO member search returns at
-most 20 results per query, so there is no full list to download. Instead,
-firms are looked up one at a time by name, with a small number of lookups per
-run and results cached for 90 days:
-
-  * names you list in data/ch_sro_watch.txt (one per line), which become rows
-    in the sheet when FINMA shows them as SRO members, and
-  * Swiss firms already in the sheet from other registers (FINMA, FinCEN or
-    FINTRAC firms located in Switzerland), which get their SRO filled in.
-
-The search page is read with a headless browser, like the Bank of Canada lists.
-"""
+"""Swiss AML membership from FINMA's public search and SRO directories."""
 from __future__ import annotations
 
 import datetime as dt
@@ -26,10 +13,10 @@ from .national import match_name
 SEARCH_URL = "https://www.finma.ch/fr/autorisation/organisme-d-autoregulation-oar/recherche-de-membres-oar/"
 SROS = [  # (pattern seen in results, display name)
     (r"\bVQF\b", "VQF"), (r"PolyReg", "PolyReg"), (r"\bARIF\b", "ARIF"), (r"SO-?FIT", "SO-FIT"),
-    (r"\bAOOS\b", "AOOS"), (r"SAV\s*/\s*SNV|Anwaltsverband|avocats", "SRO SAV/SNV"),
-    (r"SRO[- ]?SVV|Versicherungsverband", "SRO-SVV"), (r"SVIG|Investmentgesellschaften", "SRO SVIG"),
-    (r"Treuhand\s*Suisse", "SRO-Treuhand Suisse"), (r"Leasingverband|\bSLV\b", "SRO SLV"),
-    (r"OAR-?G\b", "OAR-G"),
+    (r"\bAOOS\b", "AOOS"), (r"SAV[- /]*SNV|FSA[- /]*FSN|Anwaltsverband|avocats", "SRO SAV/SNV"),
+    (r"SRO[- /]?SVV|OAR[- /]?ASA|Versicherungsverband", "SRO-SVV"), (r"SVIG|Investmentgesellschaften", "SRO SVIG"),
+    (r"Treuhand[ |]*Suisse|Fiduciaire Suisse", "SRO-Treuhand Suisse"), (r"Leasingverband|\bSLV\b", "SRO SLV"),
+    (r"OAR-?G\b", "OAR-G"), (r"OAD[- /]*FCT|Fiduciari del Cantone Ticino", "OAD FCT"),
 ]
 SWISS = re.compile(r"\b(switzerland|suisse|schweiz|svizzera|zurich|zürich|geneva|genève|zug|basel|lugano|bern|lausanne)\b", re.I)
 
@@ -124,83 +111,121 @@ def search(page, query: str) -> str:
     return page.inner_text("body")
 
 
+# Candidate activities come from the Swiss legal entity's own service disclosures.
+# Membership is verified separately against FINMA or an SRO directory.
+DA_ACTIVITY = {
+    "Delta Neutral Digital Assets GmbH": ("Institutional crypto trading", "https://www.dnda.ai/"),
+    "BlockRiver AG": ("Digital asset custody and settlement", "https://blockriver.com/"),
+    "24crypto GmbH": ("Crypto exchange", "https://24crypto.ch/contact"),
+    "Bitcoin Suisse AG": ("Crypto brokerage and custody", "https://files.bitcoinsuisse.com/assets/pdf/20220927_Allgemeine%20Gesch%C3%A4ftsbedingungen_DE.pdf"),
+    "Relai AG": ("Bitcoin exchange", "https://relai.app/terms-and-conditions-ch/"),
+    "DFX AG": ("Crypto exchange and payments", "https://dfx.swiss/"),
+    "SCRYPT Digital Trading AG": ("Digital asset trading and custody", "https://scrypt.swiss/regulatory"),
+    "Eti-Tech AG": ("Virtual asset services", "https://eti-tech.ch/en/registration"),
+    "nbnq swiss ag": ("Digital asset exchange and custody", "https://nbnq.ch/en/legal/supervision"),
+    "Zug Alfa AG": ("Digital asset custody", "https://p8swiss.com/legal/supervision/"),
+    "Swiss Bitcoin Pay Sàrl": ("Bitcoin payments", "https://swiss-bitcoin-pay.ch/services"),
+    "Mt Pelerin Group SA": ("Crypto exchange", "https://www.mtpelerin.com/terms-conditions"),
+    "Bity SA": ("Crypto brokerage", "https://www.bity.com/en/broker/"),
+}
+
+# Named-business and industry searches return only the public results displayed by FINMA.
+# A missing result in a capped industry search is never used as evidence of removal.
+SECTOR_SEARCHES = ("Crypto", "Bitcoin", "Digital Asset", "Blockchain", "Payments",
+                   "Remittance", "Leasing", "Investment", "Fiduciaire", "Treuhand", "Trust")
+FORM_URL = "https://www.finma.ch/fr/api/search/getresult"
+
+
+def _legal_name(name):
+    import unicodedata
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower())
+
+
+def finma_results(ctx, query):
+    from ..http import crawl_delay
+    import time
+    time.sleep(max(0.5, crawl_delay(FORM_URL)))
+    response = ctx.session.post(FORM_URL, data={"ds": "{B4210EAF-D45F-4B3C-955B-713295A0A0FE}",
+                                "query": query, "Order": "1"}, timeout=(8, 25))
+    response.raise_for_status()
+    payload = response.json()
+    items = payload.get("Items")
+    if (str(payload.get("Searchstring", "")).casefold() != query.casefold()
+            or not isinstance(items, list) or not isinstance(payload.get("Count"), int)
+            or (not items and 0 < payload["Count"] <= 20)):
+        raise ValueError(f"Unrecognised FINMA result for {query!r}")
+    rows = []
+    for item in items:
+        name = (item.get("CompanyName") or "").strip()
+        detail = item.get("Detail") or ""
+        if "intermédiaire financier" not in detail.casefold():
+            continue
+        sro = _sro_of(detail)
+        if not name or not sro:
+            raise ValueError(f"Unrecognised FINMA membership for {name!r}")
+        rows.append({"name": name, "sro": sro, "city": item.get("Domicile") or ""})
+    return rows, max(len(items), payload["Count"]) >= 20
+
+
 class CHSROSource(Source):
     name = "ch_sro"
-    label = "Switzerland SRO members (FINMA SRO member search, one firm at a time)"
+    label = "Swiss financial intermediaries (FINMA SRO member search)"
     fingerprint = "ch-sro-v1"
 
     def fetch(self, ctx: Context) -> list:
         from ..store import load_snapshot
+        if not all(robots_allowed(ctx.session, u) for u in (SEARCH_URL, FORM_URL)):
+            raise SourceNotReady("FINMA member search is unavailable under robots.txt")
         cfg = ctx.source_config(self.name)
-        per_run = int(cfg.get("lookups_per_run", 40))
-        recheck = int(cfg.get("recheck_days", 90))
-        cache = load(ctx)
-        today = dt.date.fromisoformat(ctx.today)
+        cutoff = (dt.date.fromisoformat(ctx.today) - dt.timedelta(days=int(cfg.get("recheck_days", 60)))).isoformat()
+        old = load(ctx)
+        # Revalidate legacy fuzzy hits against FINMA's legal name before publishing them.
+        cache = {k: v for k, v in old.items() if v.get("exact_finma_result")}
+        candidates = dict.fromkeys([*DA_ACTIVITY, "Montezy GmbH", "Revolut Switzerland Payments AG",
+                                    *watch_names(ctx), *(v["name"] for v in old.values() if v.get("name"))])
+        for src in ("finma", "fincen", "fintrac", "boc", "mica", "cfd_ch"):
+            for row in load_snapshot(ctx.data_dir, src).values():
+                if row.get("active") and row.get("name") and is_swiss(row):
+                    candidates.setdefault(row["name"])
+        failures = []
+        def lookup(query):
+            rows, capped = finma_results(ctx, query)
+            for hit in rows:
+                cache[_legal_name(hit["name"])] = {**hit, "matched_name": hit["name"], "checked": ctx.today,
+                                                   "exact_finma_result": True}
+            return capped
 
-        names = [(n, "watch") for n in watch_names(ctx)]
-        for src in ("finma", "fincen", "fintrac", "boc", "mica"):
-            for r in load_snapshot(ctx.data_dir, src).values():
-                if is_swiss(r) and r.get("active"):
-                    names.append((r.get("name", ""), "sheet"))
-        due = []
-        for n, kind in names:
-            k = match_name(n)
-            c = cache.get(k)
-            if k and (not c or (today - dt.date.fromisoformat(c.get("checked", "2000-01-01"))).days >= recheck):
-                if (n, kind) not in due:
-                    due.append((n, kind))
-        if due and not robots_allowed(ctx.session, SEARCH_URL):
-            raise SourceNotReady(f"{SEARCH_URL} is disallowed by robots.txt")
-        if due:
+        for term in SECTOR_SEARCHES:
             try:
-                from playwright.sync_api import sync_playwright
-            except ImportError as e:
-                raise SourceNotReady("Playwright is not installed") from e
-            with sync_playwright() as p:
-                browser = p.chromium.launch()
-                page = browser.new_page()
-                payloads = []
-
-                def grab(resp):
-                    try:
-                        if "json" in (resp.headers.get("content-type") or ""):
-                            payloads.append(resp.json())
-                    except Exception:
-                        pass
-                page.on("response", grab)
-                page.goto(SEARCH_URL, wait_until="networkidle", timeout=90000)
-                sample = []
-                for n, kind in due[:per_run]:
-                    payloads.clear()
-                    try:
-                        text = search(page, query_for(n))
-                    except Exception as e:
-                        ctx.log.warning("SRO search for %r failed: %s", n, e)
-                        continue
-                    if len(sample) < 3:
-                        sample.append({"query": query_for(n), "text": text[-3000:], "json": payloads[:2]})
-                    hit = match_results(n, text, list(payloads))
-                    cache[match_name(n)] = {"name": n, "kind": kind, "checked": ctx.today, **hit}
-                browser.close()
-            save(ctx, cache)
+                lookup(term)
+            except Exception as e:
+                failures.append(str(e))
+                break
+        due = sorted(candidates, key=lambda n: cache.get(_legal_name(n), {}).get("checked", ""))
+        for name in [n for n in due if cache.get(_legal_name(n), {}).get("checked", "") <= cutoff][:int(cfg.get("lookups_per_run", 40))]:
             try:
-                (ctx.data_dir / "debug").mkdir(parents=True, exist_ok=True)
-                (ctx.data_dir / "debug" / "ch_sro_sample.json").write_text(json.dumps(sample, indent=1, ensure_ascii=False))
-            except Exception:
-                pass
-            ctx.log.info("SRO lookups: %d done this run, %d still due", min(len(due), per_run), max(0, len(due) - per_run))
-
-        recs = []
-        for k, c in cache.items():
-            if c.get("kind") == "watch" and c.get("sro"):
-                recs.append(Record(
-                    key=f"ch_sro:{k}", source="ch_sro", jurisdiction="CH", regulator=c["sro"],
-                    name=c.get("matched_name") or c["name"], licence_type="SRO member (AML) – " + c["sro"],
-                    active=True, status_detail=f"Shown as {c['sro']} member in FINMA's SRO search ({c['checked']})",
-                    register_url=SEARCH_URL))
-        if not recs and not cache:
-            raise SourceNotReady("no Swiss firms to look up yet (add names to data/ch_sro_watch.txt)")
-        return recs
+                query = name.strip()
+                capped = lookup(query)
+                key = _legal_name(name)
+                if cache.get(key, {}).get("checked") != ctx.today and not capped:
+                    cache[key] = {"name": name, "sro": "", "checked": ctx.today, "exact_finma_result": True}
+            except Exception as e:
+                failures.append(str(e))
+                break
+        if failures:
+            if not any(v.get("sro") for v in cache.values()):
+                raise SourceNotReady(failures[0])
+            ctx.source_warnings.append({"source": self.name, "message": failures[0]})
+        if not any(v.get("sro") for v in cache.values()):
+            raise SourceNotReady("No verified FINMA memberships returned")
+        save(ctx, cache)
+        listed = {(r.get("regulator", "").split(" (")[0], _legal_name(r["name"]))
+                  for r in load_snapshot(ctx.data_dir, "ch_sro_lists").values() if r.get("active")}
+        return [Record(key=f"ch_sro:{k}", source=self.name, jurisdiction="CH", regulator=c["sro"],
+                       name=c["name"], city=c.get("city", ""), licence_type="SRO member (AML) – " + c["sro"],
+                       active=True, status_detail=f"FINMA member search confirmed {c['sro']} on {c['checked']}",
+                       register_url=SEARCH_URL)
+                for k, c in cache.items() if c.get("sro") and (c["sro"], k) not in listed]
 
 
 def load_cache(data_dir) -> dict:
@@ -214,11 +239,24 @@ def load_cache(data_dir) -> dict:
 
 def apply(records: list, cache: dict) -> int:
     """Fill the 'Swiss SRO' column on Swiss firms from the lookup cache."""
+    activities = {_legal_name(name): detail for name, detail in DA_ACTIVITY.items()}
     n = 0
     for r in records:
         if not is_swiss(r) and r.get("source") != "ch_sro":
             continue
-        c = cache.get(match_name(r.get("name", "")))
+        name = r.get("name", "")
+        c = cache.get(_legal_name(name)) or cache.get(match_name(name))
+        if c and c.get("matched_name") and _legal_name(c["matched_name"]) != _legal_name(name):
+            c = None
+        if r.get("source") in {"ch_sro", "ch_sro_lists"}:
+            r["ch_sro"] = r.get("regulator", "").split(" (")[0]
+            if activity := activities.get(_legal_name(name)):
+                r.setdefault("extra", {})["swiss_sro_segment"] = "Digital Assets"
+                r["services"] = activity[0] + " | " + activity[1]
+            elif not r.get("services"):
+                r["services"] = "AML financial intermediary; specific activity unverified"
+            n += 1
+            continue
         if c and c.get("sro"):
             r["ch_sro"] = c["sro"]
             n += 1
@@ -284,7 +322,7 @@ def sofit_members(ctx) -> dict:
 class CHSROListsSource(Source):
     """Members of Swiss AML self-regulatory organisations whose member lists are public (ARIF, SO-FIT)."""
     name = "ch_sro_lists"
-    label = "Switzerland SRO members (ARIF, SO-FIT)"
+    label = "Switzerland SRO members (ARIF, SO-FIT, SRO-SVV)"
     removal_is_event = True
 
     def fetch(self, ctx: Context) -> list:
@@ -322,6 +360,38 @@ class CHSROListsSource(Source):
                 problems.append(f"SO-FIT: {e}")
         else:
             problems.append("SO-FIT: disallowed by robots.txt")
+        import html
+        url = "https://www.sro-svv.ch/de/ueber-uns/mitglieder"
+        try:
+            if not robots_allowed(ctx.session, url):
+                raise ValueError("directory disallowed by robots.txt")
+            response = ctx.session.get(url, timeout=(8, 30))
+            response.raise_for_status()
+            page = response.content.decode("utf-8-sig")
+            headings = re.findall(r'<h3 class="jux-title">(.*?)</h3>', page, re.S)
+            names = {html.unescape(re.sub(r"<[^>]*>", "", h)).replace("\xad", "").strip() for h in headings}
+            names.discard("")
+            total = re.search(r"aktuell\s+(\d+)\s+Mitglieder", html.unescape(re.sub(r"<[^>]+>", "", page)))
+            if not names or (total and len(names) != int(total[1])):
+                raise ValueError(f"incomplete membership directory ({len(names)} names)")
+            for name in sorted(names):
+                key = "ch_sro_lists:svv:" + _legal_name(name)
+                recs[key] = Record(key=key, source=self.name, jurisdiction="CH", regulator="SRO-SVV (SRO)",
+                                   name=name, licence_type="Insurance institution - AML SRO member (SRO-SVV)",
+                                   active=True, status_detail="Listed in the SRO-SVV member directory",
+                                   register_url=url, services="Insurance")
+        except Exception as e:
+            problems.append(f"SRO-SVV: {e}")
+
+        if problems:
+            from ..store import load_snapshot
+            from dataclasses import fields
+            failed = {p.split(":", 1)[0] + " (SRO)" for p in problems}
+            keys = {f.name for f in fields(Record)}
+            for key, row in load_snapshot(ctx.data_dir, self.name).items():
+                if row.get("regulator") in failed and row.get("active"):
+                    recs.setdefault(key, Record(**{k: row[k] for k in keys if k in row}))
+            ctx.source_warnings.append({"source": self.name, "message": "; ".join(problems)})
         for p in problems:
             ctx.log.warning("%s: %s", self.name, p)
         if not recs:
