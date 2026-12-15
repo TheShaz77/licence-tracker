@@ -252,6 +252,9 @@ def segments_of(r: dict) -> tuple[str, ...]:
     include both virtual-currency and conventional services belongs on both
     sets of tabs. This is common for Canadian MSBs.
     """
+    if (r.get("jurisdiction") == "CH" and r.get("source") in {"ch_sro", "ch_sro_lists"}
+            and (r.get("extra") or {}).get("swiss_sro_segment") == "Digital Assets"):
+        return ("Digital Assets",)
     lic = r.get("licence_type") or ""
     if _DIGITAL_LICENCE.search(lic) or _DIGITAL_ACRONYM.search(lic):
         return ("Digital Assets",)
