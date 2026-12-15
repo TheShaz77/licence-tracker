@@ -35,6 +35,7 @@ def test_vqf_directory_requires_the_same_legal_entity_and_resumes(tmp_path, monk
     monkeypatch.setattr(swiss_sro, "robots_allowed", lambda *args: True)
     monkeypatch.setattr(swiss_sro, "ifz_names", lambda content: ["Alpha Finance AG", "Other AG"])
     monkeypatch.setattr(swiss_sro, "ofd_names", lambda content: ["Alpha Finance AG"])
+    monkeypatch.setattr(swiss_sro, "geneva_names", lambda ctx: [])
     lookup = Mock(return_value=([{"name": "Alpha Finance Holding AG", "sro": "VQF"},
                                  {"name": "Alpha Finance AG", "sro": "PolyReg"}], False))
     monkeypatch.setattr(swiss_sro, "finma_results", lookup)
