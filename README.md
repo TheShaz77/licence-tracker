@@ -339,12 +339,24 @@ until a file is there.
 
 ## Switzerland: SRO members
 
-No Swiss self-regulatory organisation publishes its member list, and FINMA's
-SRO member search shows at most 20 results per search, so there is no list to
-download. The tracker looks firms up one at a time (40 per day, each re-checked
-every 60 days): Swiss firms already in the sheet from other registers get a
-**Swiss SRO** value, and names you add to `data/ch_sro_watch.txt` (one per line)
-appear as rows on the Switzerland tab once FINMA shows them as SRO members.
+The tracker reads the ARIF, SO-FIT and SRO-SVV directories and checks named
+firms in FINMA’s SRO member search. VQF discovery also takes legal names from
+the IFZ 2026 fintech directory, the Swiss financial services ombudsman (OFD)
+and Geneva’s open enterprise register. The tracker checks the registered name
+and supervising SRO in FINMA before publishing a directory candidate. A missing
+directory entry cannot cancel a previously confirmed membership. [IFZ study,
+Appendix A](https://www.geneve-finance.ch/file.cfm?cmsfile=&contentid=1707#page=75),
+[OFD](https://www.ofdl.ch/en/finanzdienstleister/), [Geneva register (SITG /
+OCIRT)](https://sitg.ge.ch/jeudonnees/reg-entreprise-etablissement),
+[FINMA](https://www.finma.ch/en/authorisation/self-regulatory-organisations-sros/sro-member-search/).
+
+Scheduled runs check up to 80 directory candidates in addition to the existing
+named-firm checks. A manual **Daily licence check** with **ch_sro_backfill** in
+the sources box checks the entire outstanding directory queue. Progress is saved
+every 100 checks and at the end of each run. Confirmed Swiss SRO members with
+evidence of digital asset activities appear on **Switzerland (Digital Assets)**.
+Other members appear on **Switzerland (FI)**, with unverified activities labelled
+in the Services column.
 
 ## FI and Digital Assets tabs
 
