@@ -1,77 +1,354 @@
 {
-"audaxsolutions": {
-"checked": "2026-11-08",
-"kind": "sheet",
+"24cryptogmbh": {
+"checked": "2026-12-15",
+"city": "Basel",
+"exact_finma_result": true,
+"matched_name": "24crypto GmbH",
+"name": "24crypto GmbH",
+"sro": "VQF"
+},
+"ailswissaustrialeasingag": {
+"checked": "2026-12-15",
+"city": "Opfikon",
+"exact_finma_result": true,
+"matched_name": "AIL Swiss-Austria Leasing AG",
+"name": "AIL Swiss-Austria Leasing AG",
+"sro": "SRO SLV"
+},
+"amagleasingag": {
+"checked": "2026-12-15",
+"city": "Cham",
+"exact_finma_result": true,
+"matched_name": "AMAG Leasing AG",
+"name": "AMAG Leasing AG",
+"sro": "SRO SLV"
+},
+"audaxsolutionsag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
 "name": "Audax Solutions AG",
 "sro": ""
 },
-"bivial": {
-"checked": "2026-11-08",
-"kind": "sheet",
+"autointerleasingag": {
+"checked": "2026-12-15",
+"city": "Muttenz",
+"exact_finma_result": true,
+"matched_name": "Auto-Interleasing AG",
+"name": "Auto-Interleasing AG",
+"sro": "SRO SLV"
+},
+"bitcoinsuisseag": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "Bitcoin Suisse AG",
+"name": "Bitcoin Suisse AG",
+"sro": "VQF"
+},
+"bitysa": {
+"checked": "2026-12-15",
+"city": "Neuchâtel",
+"exact_finma_result": true,
+"matched_name": "Bity SA",
+"name": "Bity SA",
+"sro": "SO-FIT"
+},
+"bivialag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
 "name": "Bivial AG",
 "sro": ""
 },
-"blockriver": {
-"checked": "2026-11-08",
-"kind": "sheet",
+"blockriverag": {
+"checked": "2026-12-15",
+"city": "Schwyz",
+"exact_finma_result": true,
 "matched_name": "BlockRiver AG",
-"name": "BLOCKRIVER INC.",
+"name": "BlockRiver AG",
 "sro": "VQF"
 },
-"mdf": {
-"checked": "2026-11-08",
-"kind": "sheet",
+"blockriverinc": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "BLOCKRIVER INC.",
+"sro": ""
+},
+"bnpparibasleasingsolutionssuissesa": {
+"checked": "2026-12-15",
+"city": "Lausanne",
+"exact_finma_result": true,
+"matched_name": "BNP Paribas Leasing Solutions Suisse SA",
+"name": "BNP Paribas Leasing Solutions Suisse SA",
+"sro": "SRO SLV"
+},
+"btvleasingschweizag": {
+"checked": "2026-12-15",
+"city": "Thal",
+"exact_finma_result": true,
+"matched_name": "BTV Leasing Schweiz AG",
+"name": "BTV Leasing Schweiz AG",
+"sro": "SRO SLV"
+},
+"cooperaleasingag": {
+"checked": "2026-12-15",
+"city": "Baar",
+"exact_finma_result": true,
+"matched_name": "CoOpera Leasing AG",
+"name": "CoOpera Leasing AG",
+"sro": "PolyReg"
+},
+"csileasingswitzerlandgmbh": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "CSI Leasing Switzerland GmbH",
+"name": "CSI Leasing Switzerland GmbH",
+"sro": "SRO SLV"
+},
+"delagelandenleasingag": {
+"checked": "2026-12-15",
+"city": "Zürich",
+"exact_finma_result": true,
+"matched_name": "De Lage Landen Leasing AG",
+"name": "De Lage Landen Leasing AG",
+"sro": "SRO SLV"
+},
+"deltaneutraldigitalassetsgmbh": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "Delta Neutral Digital Assets GmbH",
+"name": "Delta Neutral Digital Assets GmbH",
+"sro": "VQF"
+},
+"dfxag": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "DFX AG",
+"name": "DFX AG",
+"sro": "VQF"
+},
+"etitechag": {
+"checked": "2026-12-15",
+"city": "Bottighofen",
+"exact_finma_result": true,
+"matched_name": "Eti-Tech AG",
+"name": "Eti-Tech AG",
+"sro": "VQF"
+},
+"flexileasingundfinanzag": {
+"checked": "2026-12-15",
+"city": "Burgdorf",
+"exact_finma_result": true,
+"matched_name": "Flexi Leasing und Finanz AG",
+"name": "Flexi Leasing und Finanz AG",
+"sro": "VQF"
+},
+"grenkeleasingag": {
+"checked": "2026-12-15",
+"city": "Kloten",
+"exact_finma_result": true,
+"matched_name": "GRENKELEASING AG",
+"name": "GRENKELEASING AG",
+"sro": "SRO SLV"
+},
+"igleasingag": {
+"checked": "2026-12-15",
+"city": "Dietlikon",
+"exact_finma_result": true,
+"matched_name": "IG Leasing AG",
+"name": "IG Leasing AG",
+"sro": "SRO SLV"
+},
+"jupiterxdigitalassetsgmbh": {
+"checked": "2026-12-15",
+"city": "Rapperswil SG",
+"exact_finma_result": true,
+"matched_name": "JUPITERX Digital Assets GmbH",
+"name": "JUPITERX Digital Assets GmbH",
+"sro": "VQF"
+},
+"mdfag": {
+"checked": "2026-12-15",
+"city": "Wollerau",
+"exact_finma_result": true,
 "matched_name": "MDF AG",
 "name": "MDF AG",
 "sro": "SO-FIT"
 },
-"monecocanada": {
-"checked": "2026-11-08",
-"kind": "sheet",
+"monecocanadainc": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
 "name": "MONECO CANADA INC.",
 "sro": ""
 },
-"paysafecardcomschweiz": {
-"checked": "2026-11-08",
-"kind": "sheet",
-"name": "PAYSAFECARD.COM SCHWEIZ GMBH",
-"sro": ""
+"montezygmbh": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "Montezy GmbH",
+"name": "Montezy GmbH",
+"sro": "VQF"
 },
-"pipaysolutions": {
-"checked": "2026-11-08",
-"kind": "sheet",
-"name": "PIPAY SOLUTIONS INC.",
-"sro": ""
+"mtpeleringroupsa": {
+"checked": "2026-12-15",
+"city": "Genève",
+"exact_finma_result": true,
+"matched_name": "Mt Pelerin Group SA",
+"name": "Mt Pelerin Group SA",
+"sro": "SO-FIT"
 },
-"relio": {
-"checked": "2026-11-08",
-"kind": "sheet",
-"name": "Relio AG",
-"sro": ""
+"nbnqswissag": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "nbnq swiss ag",
+"name": "nbnq swiss ag",
+"sro": "VQF"
 },
-"sequence": {
-"checked": "2026-11-08",
-"kind": "sheet",
-"name": "Sequence SA",
-"sro": ""
+"partisiablockchainstiftung": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "Partisia Blockchain Stiftung",
+"name": "Partisia Blockchain Stiftung",
+"sro": "VQF"
 },
-"srsaphirstein": {
-"checked": "2026-11-08",
-"kind": "sheet",
-"name": "SR Saphirstein AG",
-"sro": ""
+"pjleasingag": {
+"checked": "2026-12-15",
+"city": "Stein",
+"exact_finma_result": true,
+"matched_name": "PJ Leasing AG",
+"name": "PJ Leasing AG",
+"sro": "PolyReg"
 },
-"wirely": {
-"checked": "2026-12-03",
-"kind": "sheet",
-"matched_name": "WIRELY - NDUPU",
-"name": "WIRELY",
+"relaiag": {
+"checked": "2026-12-15",
+"city": "Zürich",
+"exact_finma_result": true,
+"matched_name": "Relai AG",
+"name": "Relai AG",
+"sro": "VQF"
+},
+"revolutswitzerlandpaymentsag": {
+"checked": "2026-12-15",
+"city": "Zürich",
+"exact_finma_result": true,
+"matched_name": "Revolut Switzerland Payments AG",
+"name": "Revolut Switzerland Payments AG",
+"sro": "VQF"
+},
+"scryptdigitaltradingag": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "Scrypt Digital Trading AG",
+"name": "Scrypt Digital Trading AG",
+"sro": "VQF"
+},
+"sentinalleasingag": {
+"checked": "2026-12-15",
+"city": "Luzern",
+"exact_finma_result": true,
+"matched_name": "Sentinal Leasing AG",
+"name": "Sentinal Leasing AG",
+"sro": "SRO SVIG"
+},
+"sudleasinggmbhstuttgartzweigniederlassungzurich": {
+"checked": "2026-12-15",
+"city": "Zürich",
+"exact_finma_result": true,
+"matched_name": "Südleasing GmbH, Stuttgart, Zweigniederlassung Zürich",
+"name": "Südleasing GmbH, Stuttgart, Zweigniederlassung Zürich",
+"sro": "SRO SLV"
+},
+"sulpaymentssa": {
+"checked": "2026-12-15",
+"city": "Fribourg",
+"exact_finma_result": true,
+"matched_name": "SulPayments SA",
+"name": "SulPayments SA",
+"sro": "VQF"
+},
+"swissbitcoinpaysarl": {
+"checked": "2026-12-15",
+"city": "Neuchâtel",
+"exact_finma_result": true,
+"matched_name": "Swiss Bitcoin Pay Sàrl",
+"name": "Swiss Bitcoin Pay Sàrl",
 "sro": "ARIF"
 },
-"yapeal": {
-"checked": "2026-11-08",
-"kind": "sheet",
-"name": "Yapeal AG",
-"sro": ""
+"swissblockchaincapitalmarketsag": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "Swiss Blockchain & Capital Markets AG",
+"name": "Swiss Blockchain & Capital Markets AG",
+"sro": "SO-FIT"
+},
+"swisscryptocashsa": {
+"checked": "2026-12-15",
+"city": "Le Locle",
+"exact_finma_result": true,
+"matched_name": "SWISS CRYPTO & CASH SA",
+"name": "SWISS CRYPTO & CASH SA",
+"sro": "ARIF"
+},
+"swisscryptomanagementgmbh": {
+"checked": "2026-12-15",
+"city": "St. Gallen",
+"exact_finma_result": true,
+"matched_name": "Swiss Crypto Management GmbH",
+"name": "Swiss Crypto Management GmbH",
+"sro": "VQF"
+},
+"swissgoldcryptoag": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "SwissGold Crypto AG",
+"name": "SwissGold Crypto AG",
+"sro": "VQF"
+},
+"swisspaymentssa": {
+"checked": "2026-12-15",
+"city": "Genève",
+"exact_finma_result": true,
+"matched_name": "Swisspayments SA",
+"name": "Swisspayments SA",
+"sro": "SO-FIT"
+},
+"windlinleasingag": {
+"checked": "2026-12-15",
+"city": "Kerns",
+"exact_finma_result": true,
+"matched_name": "Windlin Leasing AG",
+"name": "Windlin Leasing AG",
+"sro": "PolyReg"
+},
+"wurthleasingag": {
+"checked": "2026-12-15",
+"city": "Zürich",
+"exact_finma_result": true,
+"matched_name": "Würth Leasing AG",
+"name": "Würth Leasing AG",
+"sro": "VQF"
+},
+"zugalfaag": {
+"checked": "2026-12-15",
+"city": "Zug",
+"exact_finma_result": true,
+"matched_name": "Zug Alfa AG",
+"name": "Zug Alfa AG",
+"sro": "PolyReg"
+},
+"zweigniederlassungzurichderdeutscheleasingaustriagmbhwien": {
+"checked": "2026-12-15",
+"city": "Zürich",
+"exact_finma_result": true,
+"matched_name": "Zweigniederlassung Zürich der Deutsche Leasing Austria GmbH, Wien",
+"name": "Zweigniederlassung Zürich der Deutsche Leasing Austria GmbH, Wien",
+"sro": "SRO SLV"
 }
 }
