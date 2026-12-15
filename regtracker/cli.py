@@ -293,6 +293,14 @@ def coverage_values(data_dir: Path, allowed: set | None = None) -> list:
 
 
 def cmd_run(args, cfg, data_dir) -> int:
+    selected = args.sources
+    if selected == "ch_sro_backfill":
+        # An explicit Swiss-only backfill can use the runner's headroom.
+        # Scheduled checks continue to use their small daily lookup batch.
+        selected = "ch_sro"
+        sources_cfg = cfg.get("sources", {})
+        swiss = {**sources_cfg.get("ch_sro", {}), "directory_lookups_per_run": None, "timeout_minutes": 120}
+        cfg = {**cfg, "sources": {**sources_cfg, "ch_sro": swiss}}
     ctx = make_context(cfg, data_dir)
     retire_guessed_snapshots(data_dir)
     prune_status(cfg, data_dir)
@@ -310,7 +318,7 @@ def cmd_run(args, cfg, data_dir) -> int:
         sources = []
         status.append("Republished from saved register snapshots")
     else:
-        sources = enabled_sources(cfg, args.sources, ctx.allowed_jurisdictions)
+        sources = enabled_sources(cfg, selected, ctx.allowed_jurisdictions)
     if not args.sources:
         lists = ("nat_", "cfd_", "igm_", "us_", "wiki_banks")
         sources = [s for s in sources if not s.name.startswith(lists)] + sorted(
@@ -567,7 +575,7 @@ def main(argv=None) -> int:
     p.add_argument("-v", "--verbose", action="store_true")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
-    r.add_argument("--sources", help="Comma-separated source names, or 'snapshots' to republish saved records")
+    r.add_argument("--sources", help="Comma-separated source names, 'ch_sro_backfill' for all due Swiss directory checks, or 'snapshots' to republish saved records")
     r.add_argument("--no-sheets", action="store_true")
     r.add_argument("--no-email", action="store_true")
     r.add_argument("--no-contacts", action="store_true", help="skip register/Wikidata contact lookups")
