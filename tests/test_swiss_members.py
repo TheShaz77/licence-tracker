@@ -76,3 +76,16 @@ def test_geneva_reads_each_page_and_prioritises_intermediaries(monkeypatch):
                                    response("Two SA", "641912", 7, False)]
     assert swiss_sro.geneva_names(ctx) == ["Two SA", "One SA"]
     assert [c.kwargs["params"]["resultOffset"] for c in ctx.session.get.call_args_list] == [0, 1]
+
+
+def test_registered_activity_distinguishes_crypto_services_from_software():
+    assert swiss_sro.digital_purpose("Kauf und Verkauf von Kryptowährungen für Dritte.")
+    assert swiss_sro.digital_purpose("Courtage en actifs numériques pour le compte de tiers.")
+    assert not swiss_sro.digital_purpose("Software für den Handel mit Kryptowährungen.")
+    assert not swiss_sro.digital_purpose("Entwicklung der Blockchain. Handel mit Edelmetallen.")
+    row = {"name": "Example AG", "source": "ch_sro", "jurisdiction": "CH", "regulator": "VQF"}
+    swiss_sro.apply([row], {"exampleag": {"name": row["name"], "matched_name": row["name"], "sro": "VQF",
+                                          "registered_digital_service": True,
+                                          "purpose_url": "https://register.ld.admin.ch/zefix/company/1234"}})
+    assert segments_of(row) == ("Digital Assets",)
+    assert "registered business purpose" in row["services"]
