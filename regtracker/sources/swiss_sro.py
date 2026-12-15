@@ -379,7 +379,8 @@ def zefix_activities(ctx, cache, cutoff):
         return
     try:
         if not robots_allowed(ctx.session, ZEFIX_QUERY):
-            raise ValueError("Zefix lookup unavailable under robots.txt")
+            ctx.log.info("Zefix restricts automated lookups; using documented service evidence")
+            return
         for offset in range(0, len(pending), 24):
             batch = pending[offset:offset + 24]
             values = " ".join(json.dumps(v["name"], ensure_ascii=False) for v in batch)
