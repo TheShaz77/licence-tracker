@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import datetime as dt
+import html
+import io
 import json
 import re
 
@@ -15,7 +17,7 @@ SROS = [  # (pattern seen in results, display name)
     (r"\bVQF\b", "VQF"), (r"PolyReg", "PolyReg"), (r"\bARIF\b", "ARIF"), (r"SO-?FIT", "SO-FIT"),
     (r"\bAOOS\b", "AOOS"), (r"SAV[- /]*SNV|FSA[- /]*FSN|Anwaltsverband|avocats", "SRO SAV/SNV"),
     (r"SRO[- /]?SVV|OAR[- /]?ASA|Versicherungsverband", "SRO-SVV"), (r"SVIG|Investmentgesellschaften", "SRO SVIG"),
-    (r"Treuhand[ |]*Suisse|Fiduciaire Suisse", "SRO-Treuhand Suisse"), (r"Leasingverband|\bSLV\b", "SRO SLV"),
+    (r"Treuhand[ |]*Suisse|Fiduciaire Suisse|SRO[- ]THS\b", "SRO-Treuhand Suisse"), (r"Leasingverband|\bSLV\b", "SRO SLV"),
     (r"OAR-?G\b", "OAR-G"), (r"OAD[- /]*FCT|Fiduciari del Cantone Ticino", "OAD FCT"),
 ]
 SWISS = re.compile(r"\b(switzerland|suisse|schweiz|svizzera|zurich|zürich|geneva|genève|zug|basel|lugano|bern|lausanne)\b", re.I)
@@ -33,10 +35,15 @@ def load(ctx) -> dict:
         return {}
 
 
+def write_state(path, values):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(values, indent=0, sort_keys=True, ensure_ascii=False))
+    tmp.replace(path)
+
+
 def save(ctx, cache: dict):
-    p = state_path(ctx)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(cache, indent=0, sort_keys=True, ensure_ascii=False))
+    write_state(state_path(ctx), cache)
 
 
 def watch_names(ctx) -> list:
@@ -111,22 +118,60 @@ def search(page, query: str) -> str:
     return page.inner_text("body")
 
 
-# Candidate activities come from the Swiss legal entity's own service disclosures.
+# Activities come from the legal entity's service disclosures or its registered purpose.
 # Membership is verified separately against FINMA or an SRO directory.
 DA_ACTIVITY = {
-    "Delta Neutral Digital Assets GmbH": ("Institutional crypto trading", "https://www.dnda.ai/"),
-    "BlockRiver AG": ("Digital asset custody and settlement", "https://blockriver.com/"),
     "24crypto GmbH": ("Crypto exchange", "https://24crypto.ch/contact"),
+    "ALTCOINOMY SA": ("OTC crypto trading and fiat conversion", "https://alt.co/"),
+    "Ammer Capital AG": ("Crypto exchange for merchant payments", "https://ammerpay.com/de/"),
+    "Anchored Coins AG": ("Stablecoin issuance", "https://www.anchoredcoins.com/en/landing/legal"),
+    "Anchored Finance AG": ("Institutional digital asset operations", "https://www.prnewswire.com/news-releases/anchored-secures-vqf-approval-in-switzerland-for-institutional-digital-asset-operations-302934852.html"),
+    "Arf Financial GmbH": ("Stablecoin-based cross-border settlement", "https://arf.one/"),
+    "Atomo Sàrl": ("Crypto-asset purchases and sales for clients (registered purpose)", "https://business-monitor.ch/en/companies/562673-atomo-sarl/shab-fosc"),
+    "AXENTE SWISS GmbH": ("Digital asset on- and off-ramp", "https://www.axente.ch/digital-assets-on-off-ramp"),
     "Bitcoin Suisse AG": ("Crypto brokerage and custody", "https://files.bitcoinsuisse.com/assets/pdf/20220927_Allgemeine%20Gesch%C3%A4ftsbedingungen_DE.pdf"),
-    "Relai AG": ("Bitcoin exchange", "https://relai.app/terms-and-conditions-ch/"),
-    "DFX AG": ("Crypto exchange and payments", "https://dfx.swiss/"),
-    "SCRYPT Digital Trading AG": ("Digital asset trading and custody", "https://scrypt.swiss/regulatory"),
-    "Eti-Tech AG": ("Virtual asset services", "https://eti-tech.ch/en/registration"),
-    "nbnq swiss ag": ("Digital asset exchange and custody", "https://nbnq.ch/en/legal/supervision"),
-    "Zug Alfa AG": ("Digital asset custody", "https://p8swiss.com/legal/supervision/"),
-    "Swiss Bitcoin Pay Sàrl": ("Bitcoin payments", "https://swiss-bitcoin-pay.ch/services"),
-    "Mt Pelerin Group SA": ("Crypto exchange", "https://www.mtpelerin.com/terms-conditions"),
+    "BitGo GmbH": ("Crypto-asset services", "https://www.bitgo.com/entities/bitgo-gmbh-switzerland/"),
+    "Bity Custody SA": ("Institutional digital asset custody", "https://www.bity.com/en/custody/"),
     "Bity SA": ("Crypto brokerage", "https://www.bity.com/en/broker/"),
+    "Bity Tokenisation SA": ("Real-world asset tokenisation", "https://www.bity.com/en/tokenization/"),
+    "BlockRiver AG": ("Digital asset custody and settlement", "https://blockriver.com/"),
+    "Centi Ltd": ("Payment token exchange", "https://centi.ch/exchange-terms/"),
+    "CheckSig Suisse AG": ("Institutional crypto custody", "https://clear.checksig.com/authorizations/"),
+    "Cointract AG": ("Digital asset wallet, custody and payments", "https://www.cointract.ch/agb"),
+    "Copper Markets (Switzerland) AG": ("Digital asset custody and settlement", "https://copper.co/en-ch/disclosures"),
+    "DECOM Switzerland AG": ("Crypto asset management", "https://www.decom.ch/en/company"),
+    "Delta Neutral Digital Assets GmbH": ("Institutional crypto trading", "https://www.dnda.ai/"),
+    "DFX AG": ("Crypto exchange and payments", "https://dfx.swiss/"),
+    "Eti-Tech AG": ("Virtual asset services", "https://eti-tech.ch/en/registration"),
+    "FE Swiss Financial AG": ("Crypto brokerage, payments and custody under the XEROF brand", "https://xerof.com/legal"),
+    "FinchTrade AG": ("Institutional crypto-to-fiat OTC trading", "https://finchtrade.com/"),
+    "Honesto AG": ("Crypto trading", "https://honesto.swiss/app/"),
+    "Invemo Capital AG": ("Crypto portfolio management and OTC exchange", "https://invemo.ch/conditions/"),
+    "IPM Institut für Pensions Management AG": ("Cryptocurrency services and investment products (registered purpose)", "https://register.ld.admin.ch/zefix/company/1320192"),
+    "JUPITERX Digital Assets GmbH": ("Digital currency advisory (registered purpose)", "https://register.ld.admin.ch/zefix/company/1746962"),
+    "Keyrails Swiss GmbH": ("Virtual asset exchange and custody", "https://assets.keyrails.com/docs/client_terms_and_conditions.pdf"),
+    "Keyrock CH GmbH": ("Digital asset trading", "https://keyrock.com/disclaimer/"),
+    "MONETUM GROUP AG": ("Payments and OTC crypto trading", "https://monetum.com/terms-of-service/"),
+    "Motif Labs GmbH": ("Digital asset brokerage", "https://www.altify.app/legal/regulatory-overview"),
+    "Mt Pelerin Group SA": ("Crypto exchange", "https://www.mtpelerin.com/terms-conditions"),
+    "nbnq swiss ag": ("Digital asset exchange and custody", "https://nbnq.ch/en/legal/supervision"),
+    "Obligate AG": ("Tokenised debt securities", "https://www.obligate.com/about-us"),
+    "OOMNIUM AG": ("Crowdinvesting in tokenised and conventional shares", "https://oomnium.com/en/gtc"),
+    "Partisia Blockchain Stiftung": ("Payment token issuance and sales (registered purpose)", "https://register.ld.admin.ch/zefix/company/1455538"),
+    "PI Digital AG": ("Digital asset trade intermediation and advice (registered purpose)", "https://register.ld.admin.ch/zefix/company/1531171"),
+    "Pocket App AG": ("Bitcoin brokerage", "https://pocketbitcoin.com/legal"),
+    "Relai AG": ("Bitcoin exchange", "https://relai.app/terms-and-conditions-ch/"),
+    "Safealp Swiss AG": ("Digital asset custody", "https://www.safealp.swiss/impressum/"),
+    "Sage Capital Management AG": ("Digital asset brokerage, custody and settlement (registered purpose)", "https://register.ld.admin.ch/zefix/company/1716991"),
+    "SCB AG": ("Crypto-to-fiat on- and off-ramp", "https://scb.io/terms"),
+    "SCRYPT Digital Trading AG": ("Digital asset trading and custody", "https://scrypt.swiss/regulatory"),
+    "Sigma Assets GmbH": ("Crypto trading and custody (registered purpose)", "https://register.ld.admin.ch/zefix/company/1524933"),
+    "SofiArt Gallery SA": ("Crypto and fiat exchange", "https://sofiart.ch/terms-of-business/"),
+    "Swiss Arca AG": ("Digital asset custody, exchange and settlement", "https://www.swissarca.ch/"),
+    "Swiss Bitcoin Pay Sàrl": ("Bitcoin payments", "https://swiss-bitcoin-pay.ch/services"),
+    "Swiss Crypto Management GmbH": ("Managed cryptocurrency trading", "https://crypto-management.ch/"),
+    "Värdex Suisse AG": ("Crypto brokerage and ATM network", "https://www.vaerdex.ch/"),
+    "Zug Alfa AG": ("Digital asset custody", "https://p8swiss.com/legal/supervision/"),
 }
 
 # Named-business and industry searches return only the public results displayed by FINMA.
@@ -165,6 +210,143 @@ def finma_results(ctx, query):
             raise ValueError(f"Unrecognised FINMA membership for {name!r}")
         rows.append({"name": name, "sro": sro, "city": item.get("Domicile") or ""})
     return rows, max(len(items), payload["Count"]) >= 20
+
+
+IFZ_STUDY = "https://www.geneve-finance.ch/file.cfm?cmsfile=&contentid=1707"
+OFD_DIRECTORY = "https://www.ofdl.ch/en/finanzdienstleister/"
+
+
+GENEVA_DIRECTORY = "https://vector.sitg.ge.ch/arcgis/rest/services/REG_ENTREPRISE_ETABLISSEMENT/FeatureServer/0/query"
+# Official NOGA 2008 activities, ordered from payments, credit and brokerage to
+# financial auxiliaries and investment companies. Only incorporated entities at head office.
+GENEVA_CODES = ("641912", "649100", "649201", "649202", "649903", "661200", "661900", "649901")
+
+
+def geneva_names(ctx):
+    if not robots_allowed(ctx.session, GENEVA_DIRECTORY):
+        raise ValueError("Geneva enterprise directory disallowed under robots.txt")
+    codes = ", ".join(f"'{code}'" for code in GENEVA_CODES)
+    params = {"f": "json", "where": "TYPE_REG = 'Entreprise' AND STATUT_REG = 'En activité' "
+              "AND NATURE_JURID IN ('Société anonyme', 'Société à resp. limitée', 'Société coopérative') "
+              f"AND CODE_NOGA IN ({codes})", "outFields": "RAISON_SOCIALE,CODE_NOGA,OBJECTID",
+              "returnGeometry": "false", "orderByFields": "OBJECTID", "resultRecordCount": 1000}
+    firms = []
+    last_id = -1
+    while True:
+        response = ctx.session.get(GENEVA_DIRECTORY, params={**params, "resultOffset": len(firms)}, timeout=(8, 40))
+        response.raise_for_status()
+        page = response.json()
+        entries = [feature["attributes"] for feature in page["features"]]
+        if entries and entries[0]["OBJECTID"] <= last_id:
+            raise ValueError("Geneva register returned a repeated page")
+        firms.extend(entries)
+        if not page.get("exceededTransferLimit"):
+            break
+        if not entries:
+            raise ValueError("Geneva register returned an empty intermediate page")
+        last_id = entries[-1]["OBJECTID"]
+    if not firms:
+        raise ValueError("Geneva register returned no financial companies")
+    return [r["RAISON_SOCIALE"] for r in sorted(firms, key=lambda r: GENEVA_CODES.index(r["CODE_NOGA"]))
+            if r["RAISON_SOCIALE"]]
+
+
+def ifz_names(content):
+    """Read the two legal-name columns of Appendix A of the 2026 IFZ study."""
+    import pdfplumber
+    names = []
+    with pdfplumber.open(io.BytesIO(content)) as pdf:
+        for index in range(74, 81):
+            page = pdf.pages[index]
+            for left, right in ((53, 302), (302, 549)):
+                column = page.crop((left, 254 if index == 74 else 152, right, 820))
+                text = column.extract_text(x_tolerance=0.5)
+                # One legal name wraps in this edition.
+                text = text.replace("technologiebasierte\nFinanzdienstleistungen",
+                                    "technologiebasierte Finanzdienstleistungen")
+                names.extend(text.splitlines())
+    if len(set(names)) != 529 or names[0] != "21 Analytics AG":
+        raise ValueError("Unexpected IFZ 2026 Appendix A layout")
+    return names
+
+
+def ofd_names(content):
+    """OFD publishes the full name and address together for each directory entry."""
+    entries = re.findall(r'class="wpg-tooltip-term-title">([^<]+)</span></h3>\s*'
+                         r'<div class="wpg-tooltip-content">(.*?)</div>', content.decode(), re.S)
+    company = re.compile(r"\b(?:AG|SA|S\.A\.|GmbH|S[àa]rl|Sagl|Ltd|LLC|Stiftung|Genossenschaft|Inc|KG)\b", re.I)
+    names = [html.unescape(name).strip() for name, address in entries
+             if company.search(name) and re.search(r"\bCH[-\s]*\d{4}\b", html.unescape(address))]
+    if not names:
+        raise ValueError("No Swiss-address entries in the OFD directory")
+    return names
+
+
+def directory_query(name):
+    # FINMA recommends omitting legal suffixes. Retain short names as given.
+    stem = re.sub(r"\s+(?:S\.?A\.?|AG|GmbH|Sàrl|Sarl|Sagl|Ltd\.?)$", "", name, flags=re.I)
+    return stem if len(_legal_name(stem)) >= 5 else name
+
+
+def discover_vqf(ctx, cache, cutoff, limit):
+    candidates = {}
+    for url, parse in ((IFZ_STUDY, ifz_names), (OFD_DIRECTORY, ofd_names)):
+        try:
+            if not robots_allowed(ctx.session, url):
+                raise ValueError("Directory disallowed under robots.txt")
+            response = ctx.session.get(url, timeout=(8, 40))
+            response.raise_for_status()
+            for name in parse(response.content):
+                candidates[_legal_name(name)] = name
+        except Exception as exc:
+            ctx.source_warnings.append({"source": "ch_sro", "message": f"{url}: {exc}"})
+
+    try:
+        for name in geneva_names(ctx):
+            candidates.setdefault(_legal_name(name), name)
+    except Exception as exc:
+        ctx.source_warnings.append({"source": "ch_sro", "message": f"Geneva register: {exc}"})
+
+    path = ctx.data_dir / "state" / "ch_vqf_directory_checks.json"
+    checked = json.loads(path.read_text()) if path.exists() else {}
+    due = sorted((key for key in candidates
+                  if max(checked.get(key, ""), cache.get(key, {}).get("checked", "")) <= cutoff),
+                 key=lambda key: checked.get(key, ""))
+    confirmed = 0
+    batch = due[:limit]
+    for index, key in enumerate(batch, 1):
+        query = directory_query(candidates[key])
+        try:
+            rows, _ = finma_results(ctx, query)
+        except ValueError as exc:
+            ctx.source_warnings.append({"source": "ch_sro", "message": str(exc)})
+            continue
+        except Exception as exc:
+            ctx.source_warnings.append({"source": "ch_sro", "message": str(exc)})
+            break
+        for row in rows:
+            member_key = _legal_name(row["name"])
+            # FINMA can list a different legal suffix, e.g. AG for Ltd. Publish
+            # only the actual FINMA entity; never transfer membership to the alias.
+            if row["sro"] != "VQF" or (member_key != key and
+                    _legal_name(directory_query(row["name"])) != _legal_name(query)):
+                continue
+            cache[member_key] = {**row, "matched_name": row["name"], "checked": ctx.today,
+                                 "exact_finma_result": True}
+            confirmed += 1
+        # A directory lookup cannot revoke membership. The original named search
+        # rechecks confirmed firms independently. Rotate capped searches as well.
+        checked[key] = ctx.today
+        if index % 100 == 0:
+            save(ctx, cache)
+            write_state(path, checked)
+            ctx.log.info("Swiss directory checks: %d of %d completed, %d VQF confirmations",
+                         index, len(batch), confirmed)
+    # Persist confirmations before the cursor. Retrying an interrupted batch is safe.
+    save(ctx, cache)
+    write_state(path, checked)
+    ctx.log.info("Swiss VQF directories: %d distinct candidates, %d due, %d confirmed in this batch",
+                 len(candidates), len(due), confirmed)
 
 
 class CHSROSource(Source):
@@ -209,16 +391,19 @@ class CHSROSource(Source):
                 key = _legal_name(name)
                 if cache.get(key, {}).get("checked") != ctx.today and not capped:
                     cache[key] = {"name": name, "sro": "", "checked": ctx.today, "exact_finma_result": True}
+            except ValueError as e:
+                failures.append(str(e))
+                continue
             except Exception as e:
                 failures.append(str(e))
                 break
+        discover_vqf(ctx, cache, cutoff, cfg.get("directory_lookups_per_run", 80))
         if failures:
             if not any(v.get("sro") for v in cache.values()):
                 raise SourceNotReady(failures[0])
             ctx.source_warnings.append({"source": self.name, "message": failures[0]})
         if not any(v.get("sro") for v in cache.values()):
             raise SourceNotReady("No verified FINMA memberships returned")
-        save(ctx, cache)
         listed = {(r.get("regulator", "").split(" (")[0], _legal_name(r["name"]))
                   for r in load_snapshot(ctx.data_dir, "ch_sro_lists").values() if r.get("active")}
         return [Record(key=f"ch_sro:{k}", source=self.name, jurisdiction="CH", regulator=c["sro"],
