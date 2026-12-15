@@ -1,9 +1,7 @@
 {
-  "finished": "2026-12-15 16:36",
-  "sources_status": "ch_sro: DEGRADED (Unrecognised FINMA membership for 'paysafecard.com Schweiz GmbH')",
-  "changes": 2,
+  "finished": "2026-12-15 17:28",
+  "sources_status": "ch_sro: ok (74 changes)",
+  "changes": 74,
   "problems": [],
-  "warnings": [
-    "Swiss financial intermediaries (FINMA SRO member search): partial coverage; last known records retained where available (Unrecognised FINMA membership for 'paysafecard.com Schweiz GmbH')"
-  ]
+  "warnings": []
 }

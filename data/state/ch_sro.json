@@ -79,6 +79,12 @@
 "name": "Anova Partners AG",
 "sro": "VQF"
 },
+"arcticsecuritiessaoslovertretendurcharcticsecuritiesagzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Arctic Securities SA, Oslo, vertreten durch Arctic Securities AG, Zürich",
+"sro": ""
+},
 "arffinancialgmbh": {
 "checked": "2026-12-15",
 "city": "Zug",
@@ -116,6 +122,18 @@
 "matched_name": "AXENTE SWISS GmbH",
 "name": "AXENTE SWISS GmbH",
 "sro": "VQF"
+},
+"baaderhelveaag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Baader Helvea AG",
+"sro": ""
+},
+"bernsteinautonomousllplondonvertretendurchsanfordcbernsteinschweizgmbh": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Bernstein Autonomous LLP, London, vertreten durch Sanford C. Bernstein (Schweiz) GmbH",
+"sro": ""
 },
 "bfibullionag": {
 "checked": "2026-12-15",
@@ -201,6 +219,18 @@
 "name": "BNP Paribas Leasing Solutions Suisse SA",
 "sro": "SRO SLV"
 },
+"bondpartnerssa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "BONDPARTNERS SA",
+"sro": ""
+},
+"bridportciesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "bridport & cie sa",
+"sro": ""
+},
 "btvleasingschweizag": {
 "checked": "2026-12-15",
 "city": "Thal",
@@ -225,6 +255,12 @@
 "name": "CembraPay AG",
 "sro": "VQF"
 },
+"centiltd": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Centi Ltd",
+"sro": ""
+},
 "cg24groupag": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -241,6 +277,12 @@
 "name": "CheckSig Suisse AG",
 "sro": "VQF"
 },
+"citigroupglobalmarketslimitedlondonzweigniederlassungzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "CITIGROUP GLOBAL MARKETS LIMITED, London, Zweigniederlassung Zürich",
+"sro": ""
+},
 "cointractag": {
 "checked": "2026-12-15",
 "city": "Knutwil",
@@ -248,6 +290,18 @@
 "matched_name": "Cointract AG",
 "name": "Cointract AG",
 "sro": "VQF"
+},
+"columbiathreadneedlemanagementlimitedlondonvertretendurchthreadneedleportfolioservicesag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Columbia Threadneedle Management Limited, London, vertreten durch Threadneedle Portfolio Services AG",
+"sro": ""
+},
+"compassassetmanagementsa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Compass Asset Management SA",
+"sro": ""
 },
 "condachgmbh": {
 "checked": "2026-12-15",
@@ -313,6 +367,12 @@
 "name": "De Lage Landen Leasing AG",
 "sro": "SRO SLV"
 },
+"delensuissesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Delen (Suisse) SA",
+"sro": ""
+},
 "deltaneutraldigitalassetsgmbh": {
 "checked": "2026-12-15",
 "city": "Zug",
@@ -353,6 +413,12 @@
 "name": "FE Swiss Financial AG",
 "sro": "VQF"
 },
+"fidurhonesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Fidurhône SA",
+"sro": ""
+},
 "finchtradeag": {
 "checked": "2026-12-15",
 "city": "Zug",
@@ -369,6 +435,12 @@
 "name": "Finemetal AG",
 "sro": "VQF"
 },
+"finpensionag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "finpension AG",
+"sro": ""
+},
 "fintexag": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -376,6 +448,12 @@
 "matched_name": "Fintex AG",
 "name": "Fintex AG",
 "sro": "VQF"
+},
+"fischassetmanagementag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Fisch Asset Management AG",
+"sro": ""
 },
 "flexileasingundfinanzag": {
 "checked": "2026-12-15",
@@ -409,6 +487,12 @@
 "name": "GEBAG Treuhand AG",
 "sro": "VQF"
 },
+"ghparbitriumag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "GHP Arbitrium AG",
+"sro": ""
+},
 "globalmetalsag": {
 "checked": "2026-12-15",
 "city": "Luzern",
@@ -416,6 +500,18 @@
 "matched_name": "Global Metals AG",
 "name": "Global Metals AG",
 "sro": "VQF"
+},
+"goldmansachsinternationallondonzweigniederlassungzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Goldman Sachs International, London, Zweigniederlassung Zürich",
+"sro": ""
+},
+"grammontfinancesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Grammont Finance SA",
+"sro": ""
 },
 "grenkeleasingag": {
 "checked": "2026-12-15",
@@ -432,6 +528,18 @@
 "matched_name": "Honesto AG",
 "name": "Honesto AG",
 "sro": "VQF"
+},
+"hottingergaultierpartnersag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Hottinger, Gaultier & Partners AG",
+"sro": ""
+},
+"ibkrfinancialservicesag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "IBKR Financial Services AG",
+"sro": ""
 },
 "igleasingag": {
 "checked": "2026-12-15",
@@ -465,6 +573,24 @@
 "name": "IPM Institut für Pensions Management AG",
 "sro": "VQF"
 },
+"ispsecuritiesag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "ISP Securities AG",
+"sro": ""
+},
+"jefferiesinternationallimitedlondonzweigniederlassungzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Jefferies International Limited, London, Zweigniederlassung Zürich",
+"sro": ""
+},
+"jlsecuritiessa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "JL Securities SA",
+"sro": ""
+},
 "jupiterxdigitalassetsgmbh": {
 "checked": "2026-12-15",
 "city": "Rapperswil SG",
@@ -480,6 +606,18 @@
 "matched_name": "Kamuno AG",
 "name": "Kamuno AG",
 "sro": "VQF"
+},
+"kendrasecuritieshousesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Kendra Securities House SA",
+"sro": ""
+},
+"keplercheuvreuxsuissesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Kepler Cheuvreux (Suisse) SA",
+"sro": ""
 },
 "keyrailsswissgmbh": {
 "checked": "2026-12-15",
@@ -505,6 +643,18 @@
 "name": "kohlersOffice ag",
 "sro": "VQF"
 },
+"kytebrokinglimitedlondresrepresenteeparmarketsecuritiessarl": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Kyte Broking Limited, Londres, représentée par Market Securities Sàrl",
+"sro": ""
+},
+"leonteqsecuritiesag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Leonteq Securities AG",
+"sro": ""
+},
 "levacapitalpartnersag": {
 "checked": "2026-12-15",
 "city": "Baar",
@@ -512,6 +662,12 @@
 "matched_name": "Leva Capital Partners AG",
 "name": "Leva Capital Partners AG",
 "sro": "VQF"
+},
+"lffinancesuissesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "LF FINANCE (SUISSE) SA",
+"sro": ""
 },
 "lorumfinanceswitzerlandgmbh": {
 "checked": "2026-12-15",
@@ -545,6 +701,12 @@
 "name": "Meleleo Consulting GmbH",
 "sro": "VQF"
 },
+"mgfinancesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "MG Finance SA",
+"sro": ""
+},
 "monecocanadainc": {
 "checked": "2026-12-15",
 "exact_finma_result": true,
@@ -566,6 +728,12 @@
 "matched_name": "Montezy GmbH",
 "name": "Montezy GmbH",
 "sro": "VQF"
+},
+"morganstanleycointernationalplclondonzurichbranch": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Morgan Stanley & Co. International plc, London, Zurich Branch",
+"sro": ""
 },
 "motiflabsgmbh": {
 "checked": "2026-12-15",
@@ -623,6 +791,14 @@
 "name": "Payrexx AG",
 "sro": "VQF"
 },
+"paysafecardcomschweizgmbh": {
+"checked": "2026-12-15",
+"city": "Root",
+"exact_finma_result": true,
+"matched_name": "paysafecard.com Schweiz GmbH",
+"name": "paysafecard.com Schweiz GmbH",
+"sro": "SRO-Treuhand Suisse"
+},
 "pidigitalag": {
 "checked": "2026-12-15",
 "city": "Zug",
@@ -635,6 +811,12 @@
 "checked": "2026-12-15",
 "exact_finma_result": true,
 "name": "PIPAY SOLUTIONS INC.",
+"sro": ""
+},
+"pipersandlercorepresenteeparpipersandlerschweizgmbh": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Piper Sandler & Co, représentée par Piper Sandler Schweiz GmbH",
 "sro": ""
 },
 "pjleasingag": {
@@ -683,6 +865,18 @@
 "name": "Relio AG",
 "sro": ""
 },
+"remacoassetmanagementag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Remaco Asset Management AG",
+"sro": ""
+},
+"reussprivateag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Reuss Private AG",
+"sro": ""
+},
 "revolutswitzerlandpaymentsag": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -706,6 +900,12 @@
 "matched_name": "RIA Financial Services GmbH",
 "name": "RIA Financial Services GmbH",
 "sro": "VQF"
+},
+"robomarketsdeutschlandgmbhfrankfurtvertretendurchrobomarketsswissgmbh": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "RoboMarkets Deutschland GmbH, Frankfurt, vertreten durch RoboMarkets Swiss GmbH",
+"sro": ""
 },
 "safealpswissag": {
 "checked": "2026-12-15",
@@ -738,6 +938,12 @@
 "matched_name": "Scrypt Digital Trading AG",
 "name": "Scrypt Digital Trading AG",
 "sro": "VQF"
+},
+"selviciesa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "SELVI & Cie SA",
+"sro": ""
 },
 "sentinalleasingag": {
 "checked": "2026-12-15",
@@ -887,6 +1093,12 @@
 "name": "Swiss Feingold GmbH",
 "sro": "VQF"
 },
+"swissfinancepropertyag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Swiss Finance & Property AG",
+"sro": ""
+},
 "swissgoldcryptoag": {
 "checked": "2026-12-15",
 "city": "Zug",
@@ -927,6 +1139,18 @@
 "name": "TWINT AG",
 "sro": "VQF"
 },
+"unionsecuritiesswitzerlandsa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Union Securities Switzerland SA",
+"sro": ""
+},
+"valcourtsa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Valcourt SA",
+"sro": ""
+},
 "vardexsuisseag": {
 "checked": "2026-12-15",
 "city": "Baar",
@@ -935,6 +1159,18 @@
 "name": "Värdex Suisse AG",
 "sro": "VQF"
 },
+"vervecapitalpartnersag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Verve Capital Partners AG",
+"sro": ""
+},
+"vontobelswissfinancialadvisersag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Vontobel Swiss Financial Advisers AG",
+"sro": ""
+},
 "windlinleasingag": {
 "checked": "2026-12-15",
 "city": "Kerns",
@@ -942,6 +1178,20 @@
 "matched_name": "Windlin Leasing AG",
 "name": "Windlin Leasing AG",
 "sro": "PolyReg"
+},
+"wirely": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "WIRELY",
+"sro": ""
+},
+"wirelyndupu": {
+"checked": "2026-12-15",
+"city": "Winterthur",
+"exact_finma_result": true,
+"matched_name": "WIRELY - NDUPU",
+"name": "WIRELY - NDUPU",
+"sro": "ARIF"
 },
 "wurthleasingag": {
 "checked": "2026-12-15",
