@@ -2388,6 +2388,10 @@ def test_swiss_sro_lists(monkeypatch):
 
     class S:
         def get(self, url, params=None, **kw):
+            if "sro-svv" in url:
+                response = R(None)
+                response.content = b'<h3 class="jux-title">Swiss Life AG</h3>'
+                return response
             if "arif" in url:
                 return R([{"title": {"rendered": "Actfast Services SA"}}] if params["page"] == 1 else [])
             return R({"1": ["Comservice SA", "GE", "OAR"], "2": ["Finakey SA", "GE", "OS "]})
@@ -2399,4 +2403,5 @@ def test_swiss_sro_lists(monkeypatch):
     monkeypatch.setattr(swiss_sro, "SOFIT_QUERIES", [" sa"])
     recs = swiss_sro.CHSROListsSource().fetch(C)
     assert sorted((r.name, r.regulator) for r in recs) == [("Actfast Services SA", "ARIF (SRO)"),
-                                                          ("Comservice SA", "SO-FIT (SRO)")]   # OS entry left out
+                                                          ("Comservice SA", "SO-FIT (SRO)"),
+                                                          ("Swiss Life AG", "SRO-SVV (SRO)")]   # OS entry left out
