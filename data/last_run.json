@@ -1,7 +1,9 @@
 {
-  "finished": "2026-12-15 17:28",
-  "sources_status": "ch_sro: ok (74 changes)",
-  "changes": 74,
+  "finished": "2026-12-15 18:09",
+  "sources_status": "ch_sro: DEGRADED (https://www.ofdl.ch/en/finanzdienstleister/: No Swiss-address entries in the OFD directory)",
+  "changes": 7,
   "problems": [],
-  "warnings": []
+  "warnings": [
+    "Swiss financial intermediaries (FINMA SRO member search): partial coverage; last known records retained where available (https://www.ofdl.ch/en/finanzdienstleister/: No Swiss-address entries in the OFD directory)"
+  ]
 }

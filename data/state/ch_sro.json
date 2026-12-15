@@ -7,6 +7,18 @@
 "name": "24crypto GmbH",
 "sro": "VQF"
 },
+"abgsundalcollierasaoslovertretendurchabgsundalcollieragluzern": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "ABG Sundal Collier ASA, Oslo, vertreten durch ABG Sundal Collier AG, Luzern",
+"sro": ""
+},
+"acgadvisorsukllprappresentanzadilugano": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "ACG Advisors (UK) LLP - Rappresentanza di Lugano",
+"sro": ""
+},
 "agapefiduciarygmbh": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -107,6 +119,14 @@
 "name": "Audax Solutions AG",
 "sro": ""
 },
+"augustonesa": {
+"checked": "2026-12-15",
+"city": "Genf",
+"exact_finma_result": true,
+"matched_name": "August One SA",
+"name": "August One SA",
+"sro": "VQF"
+},
 "autointerleasingag": {
 "checked": "2026-12-15",
 "city": "Muttenz",
@@ -150,6 +170,12 @@
 "matched_name": "BFI Consulting AG",
 "name": "BFI Consulting AG",
 "sro": "VQF"
+},
+"bgcbrokerslpalondresroyaumeunisuccursaledegeneve": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "BGC BROKERS L.P., à Londres (Royaume-Uni), succursale de Genève",
+"sro": ""
 },
 "bitcoinsuisseag": {
 "checked": "2026-12-15",
@@ -218,6 +244,24 @@
 "matched_name": "BNP Paribas Leasing Solutions Suisse SA",
 "name": "BNP Paribas Leasing Solutions Suisse SA",
 "sro": "SRO SLV"
+},
+"bnymelloninvestmentmanagementemealimitedlondonvertretendurchbnymelloninvestmentsswitzerlandgmbh": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "BNY Mellon Investment Management EMEA Limited, London, vertreten durch BNY Mellon Investments Switzerland GmbH",
+"sro": ""
+},
+"bofasecuritieseuropesaparisvertretungzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "BofA Securities Europe SA, Paris, Vertretung Zürich",
+"sro": ""
+},
+"bofasecuritiesincdelawarevertretungzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "BofA Securities, Inc., Delaware, Vertretung Zürich",
+"sro": ""
 },
 "bondpartnerssa": {
 "checked": "2026-12-15",
@@ -297,6 +341,12 @@
 "name": "Columbia Threadneedle Management Limited, London, vertreten durch Threadneedle Portfolio Services AG",
 "sro": ""
 },
+"columbiathreadneedlemanagementlimitedlondrerepresenteparthreadneedleportfolioservicesag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Columbia Threadneedle Management Limited, Londre, représenté par Threadneedle Portfolio Services AG",
+"sro": ""
+},
 "compassassetmanagementsa": {
 "checked": "2026-12-15",
 "exact_finma_result": true,
@@ -334,6 +384,12 @@
 "matched_name": "Creditfolio AG",
 "name": "Creditfolio AG",
 "sro": "VQF"
+},
+"cryptofinanceag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Crypto Finance AG",
+"sro": ""
 },
 "csfmanagementag": {
 "checked": "2026-12-15",
@@ -397,6 +453,12 @@
 "name": "Ebury Partners Switzerland AG",
 "sro": "VQF"
 },
+"equatexag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Equatex AG",
+"sro": ""
+},
 "etitechag": {
 "checked": "2026-12-15",
 "city": "Bottighofen",
@@ -426,6 +488,12 @@
 "matched_name": "FinchTrade AG",
 "name": "FinchTrade AG",
 "sro": "VQF"
+},
+"findependentag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Findependent AG",
+"sro": ""
 },
 "finemetalag": {
 "checked": "2026-12-15",
@@ -463,6 +531,12 @@
 "name": "Flexi Leasing und Finanz AG",
 "sro": "VQF"
 },
+"fortesecuritieslimitedlondonswissrepresentativeoffice": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Forte Securities Limited, London, Swiss Representative Office",
+"sro": ""
+},
 "fxconsultingag": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -487,6 +561,20 @@
 "name": "GEBAG Treuhand AG",
 "sro": "VQF"
 },
+"gemarasa": {
+"checked": "2026-12-15",
+"city": "Genève",
+"exact_finma_result": true,
+"matched_name": "GEMARA SA",
+"name": "GEMARA SA",
+"sro": "VQF"
+},
+"gfisecuritieslimitedlondressuccursaledenyon": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "GFI Securities Limited, Londres, Succursale de Nyon",
+"sro": ""
+},
 "ghparbitriumag": {
 "checked": "2026-12-15",
 "exact_finma_result": true,
@@ -506,6 +594,14 @@
 "exact_finma_result": true,
 "name": "Goldman Sachs International, London, Zweigniederlassung Zürich",
 "sro": ""
+},
+"goldtokensa": {
+"checked": "2026-12-15",
+"city": "Carouge (GE)",
+"exact_finma_result": true,
+"matched_name": "Gold Token SA",
+"name": "Gold Token SA",
+"sro": "VQF"
 },
 "grammontfinancesa": {
 "checked": "2026-12-15",
@@ -556,6 +652,12 @@
 "matched_name": "Intellis AG",
 "name": "Intellis AG",
 "sro": "VQF"
+},
+"interactivebrokersuklimitedlondonswissrepresentativeoffice": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Interactive Brokers (U.K.) Limited, London, Swiss Representative Office",
+"sro": ""
 },
 "invemocapitalag": {
 "checked": "2026-12-15",
@@ -635,6 +737,12 @@
 "name": "Keyrock CH GmbH",
 "sro": "VQF"
 },
+"kkrcapitalmarketspartnersllplondonvertretendurchkkrswitzerlandgmbhzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "KKR Capital Markets Partners LLP, London, vertreten durch KKR Switzerland GmbH, Zürich",
+"sro": ""
+},
 "kohlersofficeag": {
 "checked": "2026-12-15",
 "city": "Zug",
@@ -677,6 +785,24 @@
 "name": "Lorum Finance (Switzerland) GmbH",
 "sro": "VQF"
 },
+"macquariecapitaleuropeltdlondongenevarepresentativeoffice": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Macquarie Capital (Europe) Ltd, London, Geneva Representative office",
+"sro": ""
+},
+"makorsecuritieslondonltdlondresrepresenteeparmakorcapitalmarketssa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Makor Securities London Ltd, Londres, représentée par MAKOR CAPITAL MARKETS SA",
+"sro": ""
+},
+"marexsaparisrepresenteespectronserviceslimitedlondressuccursaledegeneve": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Marex SA, Paris, représentée Spectron Services Limited, Londres, succursale de Genève",
+"sro": ""
+},
 "markinvestmentholdingag": {
 "checked": "2026-12-15",
 "city": "Zug",
@@ -684,6 +810,12 @@
 "matched_name": "MARK Investment Holding AG",
 "name": "MARK Investment Holding AG",
 "sro": "VQF"
+},
+"maverixsecuritiesag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Maverix Securities AG",
+"sro": ""
 },
 "mdfag": {
 "checked": "2026-12-15",
@@ -700,6 +832,12 @@
 "matched_name": "Meleleo Consulting GmbH",
 "name": "Meleleo Consulting GmbH",
 "sro": "VQF"
+},
+"merrilllynchinternationallondonvertretunginzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Merrill Lynch International, London, Vertretung in Zürich",
+"sro": ""
 },
 "mgfinancesa": {
 "checked": "2026-12-15",
@@ -729,6 +867,14 @@
 "name": "Montezy GmbH",
 "sro": "VQF"
 },
+"montvectorsarl": {
+"checked": "2026-12-15",
+"city": "Genève",
+"exact_finma_result": true,
+"matched_name": "MontVector Sàrl",
+"name": "MontVector Sàrl",
+"sro": "VQF"
+},
 "morganstanleycointernationalplclondonzurichbranch": {
 "checked": "2026-12-15",
 "exact_finma_result": true,
@@ -741,6 +887,14 @@
 "exact_finma_result": true,
 "matched_name": "Motif Labs GmbH",
 "name": "Motif Labs GmbH",
+"sro": "VQF"
+},
+"movellosarl": {
+"checked": "2026-12-15",
+"city": "Genève",
+"exact_finma_result": true,
+"matched_name": "Movello Sàrl",
+"name": "Movello Sàrl",
 "sro": "VQF"
 },
 "mtpeleringroupsa": {
@@ -759,6 +913,12 @@
 "name": "nbnq swiss ag",
 "sro": "VQF"
 },
+"nomurafinancialproductseuropegmbhrepresentativeofficezurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Nomura Financial Products Europe GmbH Representative Office Zürich",
+"sro": ""
+},
 "obligateag": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -774,6 +934,18 @@
 "matched_name": "OOMNIUM AG",
 "name": "OOMNIUM AG",
 "sro": "VQF"
+},
+"otceuropellplondonrepresenteeparotceuropesarl": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "OTC Europe LLP, London, représentée par OTC Europe Sàrl",
+"sro": ""
+},
+"paretosecuritiesasoslovertretendurchdieparetosecuritiesag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Pareto Securities AS, Oslo, vertreten durch die Pareto Securities AG",
+"sro": ""
 },
 "partisiablockchainstiftung": {
 "checked": "2026-12-15",
@@ -851,6 +1023,30 @@
 "name": "Prosperity Asset Management AG",
 "sro": "VQF"
 },
+"quakersecuritiesdivisionoffcscapitalmarketslimitedlondresrepresentationdenyon": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Quaker Securities Division of FCS Capital Markets Limited, Londres, représentation de Nyon",
+"sro": ""
+},
+"raymondjamesfinancialinternationallimitedlondonvertretendurchdiecontequityrjsa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Raymond James Financial International Limited, London, vertreten durch die Contequity RJ SA",
+"sro": ""
+},
+"raymondjamessesarepresentativeofficeofraymondjamesfinancialinternationallimitedlondon": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "RAYMOND JAMES SE SA, representative office of Raymond James Financial International Limited, London",
+"sro": ""
+},
+"rbccapitalmarketseuropegmbhrepresentativeofficelausanne": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "RBC Capital Markets (Europe) GmbH, Representative Office Lausanne",
+"sro": ""
+},
 "relaiag": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -875,6 +1071,12 @@
 "checked": "2026-12-15",
 "exact_finma_result": true,
 "name": "Reuss Private AG",
+"sro": ""
+},
+"revolutsecuritieseuropeuablitauenvertretendurchrevolutswitzerlandag": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Revolut Securities Europe UAB, Litauen, vertreten durch Revolut (Switzerland) AG",
 "sro": ""
 },
 "revolutswitzerlandpaymentsag": {
@@ -905,6 +1107,12 @@
 "checked": "2026-12-15",
 "exact_finma_result": true,
 "name": "RoboMarkets Deutschland GmbH, Frankfurt, vertreten durch RoboMarkets Swiss GmbH",
+"sro": ""
+},
+"rothschildcoglobalmarketssolutionslimitedlondonrepresentationingeneva": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Rothschild & Co Global Markets Solutions Limited, London, representation in Geneva",
 "sro": ""
 },
 "safealpswissag": {
@@ -983,6 +1191,14 @@
 "name": "Simplewealth AG",
 "sro": "VQF"
 },
+"sindresinvestissementssa": {
+"checked": "2026-12-15",
+"city": "Genève",
+"exact_finma_result": true,
+"matched_name": "Sindres Investissements SA",
+"name": "Sindres Investissements SA",
+"sro": "VQF"
+},
 "sofiartgallerysa": {
 "checked": "2026-12-15",
 "city": "Lugano",
@@ -1019,6 +1235,12 @@
 "checked": "2026-12-15",
 "exact_finma_result": true,
 "name": "SR Saphirstein AG",
+"sro": ""
+},
+"stifelnicolauseuropelimitedlondonzurichrepresentativeoffice": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Stifel Nicolaus Europe Limited, London, Zurich Representative Office",
 "sro": ""
 },
 "sudleasinggmbhstuttgartzweigniederlassungzurich": {
@@ -1107,6 +1329,18 @@
 "name": "SwissGold Crypto AG",
 "sro": "VQF"
 },
+"swissinvestmentcorporationlimitedlondonvertretunginlugano": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Swiss Investment Corporation Limited, London, Vertretung in Lugano",
+"sro": ""
+},
+"swissinvestmentcorporationlimitedlondonvertretunginzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Swiss Investment Corporation Limited, London, Vertretung in Zürich",
+"sro": ""
+},
 "swisspaymentssa": {
 "checked": "2026-12-15",
 "city": "Genève",
@@ -1123,6 +1357,38 @@
 "name": "swisspeers AG",
 "sro": "VQF"
 },
+"swissrocindustrialopportunitieschsa": {
+"checked": "2026-12-15",
+"city": "Genève",
+"exact_finma_result": true,
+"matched_name": "Swissroc Industrial Opportunities (CH) SA",
+"name": "Swissroc Industrial Opportunities (CH) SA",
+"sro": "VQF"
+},
+"taurussa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Taurus SA",
+"sro": ""
+},
+"tpicapbrokinglimitedlondressuccursaledegeneve": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "TP ICAP Broking Limited, Londres, succursale de Genève",
+"sro": ""
+},
+"tpicapeclimitedlondresrepresenteeensuissepartpicapbrokinglimitedsuccursaledegeneve": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "TP ICAP E&C Limited, Londres, représentée en Suisse par TP ICAP Broking Limited, succursale de Genève",
+"sro": ""
+},
+"traditionsecuritiesandfuturesparissuccursaledegeneve": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "TRADITION SECURITIES AND FUTURES, Paris, succursale de Genève",
+"sro": ""
+},
 "turicumadvisoryag": {
 "checked": "2026-12-15",
 "city": "Zürich",
@@ -1138,6 +1404,12 @@
 "matched_name": "TWINT AG",
 "name": "TWINT AG",
 "sro": "VQF"
+},
+"ugeuropeaginliquidation": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "UG Europe AG in Liquidation",
+"sro": ""
 },
 "unionsecuritiesswitzerlandsa": {
 "checked": "2026-12-15",
@@ -1169,6 +1441,18 @@
 "checked": "2026-12-15",
 "exact_finma_result": true,
 "name": "Vontobel Swiss Financial Advisers AG",
+"sro": ""
+},
+"whselfinvestrepresentationsuisse": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "WH SelfInvest - représentation Suisse",
+"sro": ""
+},
+"williamblaircompanyllcwilmingtondelawarevertretunginzurich": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "William Blair & Company, L.L.C., Wilmington / Delaware, Vertretung in Zürich",
 "sro": ""
 },
 "windlinleasingag": {
@@ -1213,6 +1497,12 @@
 "checked": "2026-12-15",
 "exact_finma_result": true,
 "name": "Yapeal AG",
+"sro": ""
+},
+"zarkcapitalltdlondresrepresenteeparzarksa": {
+"checked": "2026-12-15",
+"exact_finma_result": true,
+"name": "Zark Capital LTD, Londres, représentée par ZARK SA",
 "sro": ""
 },
 "zugalfaag": {
