@@ -10,8 +10,4 @@ applicant: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list
 status / group values (counted per page): {'registered / Registered': 1935, '- / -': 420}
 detail page patterns: {'registered': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/psp-registry-details/?account_id={id}', 'applicant': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id={id}'}
 firms by status: {'registered': 1935, 'applicant': 420}
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=1ff0fc29-de7a-f111-ab0f-7c1e5253ef7a: {"v": 2, "email": "", "website": "", "seen": "2026-12-16", "phone": "", "city": "Richmond Hill", "address": "", "legal": "1001281824 ONTARIO INC.", "trade": "", "status": ""}
-  json 200      754 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/1ff0fc29-de7a-f111-ab0f-7c1e5253ef7a
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=bd5d987b-7cf3-f111-a5ed-70a8a50dbdd9: {"v": 2, "email": "", "website": "", "seen": "2026-12-16", "phone": "", "city": "Pickering", "address": "", "legal": "1001767969 ONTARIO INC.", "trade": "Valora Pay", "status": ""}
-  json 200      770 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/bd5d987b-7cf3-f111-a5ed-70a8a50dbdd9
-detail pages: 26 fetched this run, 0 still to do, 2370 done in total
+detail pages: 0 fetched this run, 0 still to do, 2370 done in total
