@@ -2405,3 +2405,35 @@ def test_swiss_sro_lists(monkeypatch):
     assert sorted((r.name, r.regulator) for r in recs) == [("Actfast Services SA", "ARIF (SRO)"),
                                                           ("Comservice SA", "SO-FIT (SRO)"),
                                                           ("Swiss Life AG", "SRO-SVV (SRO)")]   # OS entry left out
+
+
+def test_researched_groups_flag_sister_companies():
+    from regtracker.flags import Flagger
+    f = Flagger(None)
+    for name in ("Reap Technologies US LLC", "NinjaTrader Group, LLC", "Payward Canada Inc.", "Hidden Road Partners CIV US LLC",
+                 "Coinsquare Capital Markets Ltd.", "Deribit FZE", "Coutts & Company"):
+        hit = f.flag(name)
+        assert hit and hit[0] != "COMPETITOR", name
+    assert f.flag("Global Remit Pty Ltd.") is None or "Nuvion" not in f.flag("Global Remit Pty Ltd.")[1]
+
+
+def test_gleif_sister_companies_skip_conglomerates(monkeypatch):
+    from regtracker import flags
+    calls = []
+
+    def fake_get(session, url, params=None):
+        calls.append(url)
+        if url.endswith("/lei-records"):
+            return {"data": [{"id": "L1", "attributes": {"entity": {"legalName": {"name": "Reap Technologies Ltd"}}}}]}
+        if url.endswith("L1/ultimate-parent"):
+            return {"data": {"id": "P1", "attributes": {"entity": {"legalName": {"name": "Payward, Inc."}}}}}
+        if url.endswith("P1/ultimate-children"):
+            return {"meta": {"pagination": {"total": 2}},
+                    "data": [{"attributes": {"entity": {"legalName": {"name": "Payward Ltd."}}}},
+                             {"attributes": {"entity": {"legalName": {"name": "Reap Technologies Ltd"}}}}]}
+        return {}
+    monkeypatch.setattr(flags, "_get", fake_get)
+    out = flags.gleif_related(None, "Reap Technologies Ltd", pause=0)
+    assert ("Payward, Inc.", "parent") in out and ("Payward Ltd.", "sibling:Payward, Inc.") in out
+    monkeypatch.setattr(flags, "SIBLING_CAP", 1)
+    assert not [o for o in flags.gleif_related(None, "Reap Technologies Ltd", pause=0) if o[1].startswith("sibling")]

@@ -303,6 +303,277 @@ dnc_groups:
     match: ['^eqibank\b']
   Flow Bank:
     match: ['^flowbank\b', '^flow bank\b']
+  # ---- researched December 2026: acquisitions and sister companies of firms on the December DNT list ----
+  Kraken / Payward:
+    match: ['^kraken\b', '^payward\b', '^crypto facilities\b', '^ninjatrader\b', '^reap (technologies|global|financial|holdings|pay|card)\b',
+            '^small exchange\b', '^bitnomial\b', '^backed (finance|assets)\b', '^cf benchmarks\b', '^capitalise\.?ai\b', '^magna (digital|labs|finance)\b']
+    note: Payward (Kraken) owns NinjaTrader, Breakout, Small Exchange, Backed (xStocks), Bitnomial, CF Benchmarks, Magna and, since July 2026, Reap
+  Ripple:
+    match: ['^ripple (labs|markets|payments|prime|services|fx)\b', '^hidden road\b', '^metaco\b', '^standard custody\b', '^gtreasury\b',
+            '^rail (- )?layer 2\b', '^layer2 financial\b', '^palisade (custody|technolog)', '^solvexia\b', '^bc payments\b']
+    note: Ripple owns Hidden Road (Ripple Prime), Metaco, Standard Custody, Rail, GTreasury, Palisade, Solvexia and BC Payments
+  MoonPay acquisitions:
+    match: ['^helio (pay|labs|technolog)', '^iron (payments|xyz|labs)\b', '^meso (network|inc|labs)\b', '^decent\.?xyz\b']
+    note: MoonPay acquired Helio, Iron, Decent.xyz and Meso in 2025
+  Coinbase acquisitions:
+    match: ['^deribit\b', '^liquifi\b', '^spindl\b', '^one river (asset|digital)\b']
+    note: Coinbase owns Deribit (since August 2025), Liquifi, Spindl and One River
+  Robinhood (WonderFi):
+    match: ['^wonderfi\b', '^coinsquare\b', '^bitbuy\b', '^first ledger corp']
+    owners: [Robinhood Markets, Inc.]
+    note: Robinhood completed its acquisition of WonderFi (Bitbuy, Coinsquare) in June 2026
+  OSL (Banxa):
+    match: ['^osl\b', '^bc technology group\b', '^richmond internet ventures\b', '^bnxa\b']
+    note: OSL Group took Banxa private in 2025
+  Crypto.com (Foris DAX):
+    match: ['^foris (dax|capital)\b', '^cro dax\b', '\bcrypto\.com\b']
+  eToro:
+    match: ['^etoro\b']
+  Paybis:
+    match: ['^paybis\b']
+  Currency.com:
+    match: ['^currency ?com\b']
+  Talos:
+    match: ['^talos (global|trading|technolog)', '^p\(x\) talos\b', '^coin metrics,? inc', '^cloudwall\b', '^d3x systems\b']
+  QCP Capital:
+    match: ['^qcp (capital|trading|uk|me)\b']
+  Bullish:
+    match: ['^bullish (gi|de|us|global|exchange|hk)\b', '^coindesk\b']
+    note: CoinDesk is owned by Bullish
+  Upbit (Dunamu):
+    match: ['^upbit\b', '^dunamu\b']
+  Viva Republica (Toss):
+    match: ['^viva republica\b', '^toss (bank|payments|securities)\b']
+  LianLian:
+    match: ['^lianlian\b', '^lian lian\b']
+  MiFinity:
+    match: ['^mifinity\b']
+  Weltrade:
+    match: ['^weltrade\b']
+  WEEX:
+    match: ['^weex\b']
+  Parimatch:
+    match: ['^parimatch\b']
+  Spribe:
+    match: ['^spribe\b']
+  Betsson:
+    match: ['^betsson (ab|group|france|malta|services|gaming|technologies)\b', '^alta platform\b', '^bml group\b', '^betsafe\b', '^nordicbet\b']
+    note: Alta Platform companies are Betsson group entities (as marked on the DNT list)
+  LeoVegas (MGM):
+    match: ['^leovegas\b', '^leo vegas\b', '^expekt\b', '^royal panda\b', '^betmgm\b']
+    owners: [MGM Resorts International]
+    note: LeoVegas has been owned by MGM Resorts International since 2022
+  Stake (Easygo) entities:
+    match: ['^stake (nz|europe|gaming|\.us|us)\b']
+  NatWest Group:
+    match: ['^natwest\b', '^national westminster bank\b', '^royal bank of scotland\b', '^rbs international\b', '^coutts\b', '^ulster bank\b']
+  DBS:
+    match: ['^dbs bank\b', '^dbs group\b', '^dbs vickers\b', '^pt bank dbs\b']
+  Cashplus (Advanced Payment Solutions):
+    match: ['^cashplus\b', '^advanced payment solutions\b']
+  Equiti:
+    match: ['^equiti\b']
+  BDSwiss:
+    match: ['^bdswiss\b']
+  LMAX:
+    match: ['^lmax\b']
+  Leverate:
+    match: ['^leverate\b']
+  Hantec:
+    match: ['^hantec\b']
+  TopFX:
+    match: ['^topfx\b']
+  Go Markets:
+    match: ['^go markets\b']
+  VT Markets:
+    match: ['^vt markets\b']
+  Moneta Markets:
+    match: ['^moneta markets\b']
+  Ultima Markets:
+    match: ['^ultima markets\b']
+  Startrader:
+    match: ['^startrader\b']
+  Trademax (TMGM):
+    match: ['^trademax\b', '\btmgm\b']
+  XS.com:
+    match: ['^xs (prime|finance|united|trade services|com|\(lc\)|za|markets)\b']
+  GTC:
+    match: ['^gtc global\b']
+  CXM:
+    match: ['^cxm (group|trading|direct|direct)\b']
+  Notesco:
+    match: ['^notesco\b']
+  Finotive:
+    match: ['^finotive\b']
+  Finvasia:
+    match: ['^finvasia\b']
+  Eurotrade:
+    match: ['^eurotrade (international|investments|rgb|sa|digital)\b']
+  Securcap:
+    match: ['^securcap\b']
+  Sky Links Capital:
+    match: ['^sky links capital\b']
+  Kudo:
+    match: ['^kudo (trade|tech|systems|funded|financial)\b']
+  FundingPips:
+    match: ['^funding ?pips\b']
+  FundedNext:
+    match: ['^fundednext\b']
+  Q500:
+    match: ['^q500\b']
+  VALR:
+    match: ['^valr\b']
+  Juno:
+    match: ['^juno (management solutions|business services|pay|x)\b']
+  ForumPay:
+    match: ['^forum ?pay\b']
+  One.io:
+    match: ['^one\.?io (uk|canada|jersey|international|\(valletta\))\b', '^oneio international\b']
+  Overchain:
+    match: ['^overchain\b', '^uab overchain\b']
+  Rabbit7:
+    match: ['^rabbit7\b']
+  Shout:
+    match: ['^shout ?20(20|25)\b']
+  Solaine:
+    match: ['\bsolaine\b']
+  Tibi:
+    match: ['^tibi ?(globe|cashier)\b']
+  Tiebreak:
+    match: ['^tiebreak solutions?\b']
+  Treasury Port:
+    match: ['^treasury port\b']
+  Vonban:
+    match: ['^vonban\b']
+  Wincent:
+    match: ['^wincent (capital|investment)\b']
+  Dvixen:
+    match: ['^dvixen\b']
+  Ctrl Alt:
+    match: ['^ctrl alt\b']
+  Codex Financial:
+    match: ['^codex financial\b']
+  Coinflow:
+    match: ['^coinflow\b', '^cf labs limited\b']
+  Noah:
+    match: ['^noah (us|lt|savings)\b']
+  Noemon:
+    match: ['^noemon\b']
+  Or Tech:
+    match: ['^or tech(nologies)?\b']
+  Portfolium X:
+    match: ['^portfolium x\b']
+  Redot:
+    match: ['^redot\b']
+  Safenetpay:
+    match: ['^safenetpay\b']
+  Tradeslide:
+    match: ['^tradeslide\b']
+  Uniwire:
+    match: ['^uniwire\b']
+  XChange 360:
+    match: ['^xchange 360\b']
+  Zota:
+    match: ['^zota\b', '^zotapay\b']
+  B2B Prime Services:
+    match: ['^b2b prime services\b']
+  Breinrock:
+    match: ['^breinrock\b', '^helvetic digital finance\b']
+  Juice Play:
+    match: ['^juice play\b']
+  Alea:
+    match: ['^alea (brazil|capital|malta|overseas)\b']
+  Booming Games:
+    match: ['^booming games\b']
+  Rednessway:
+    match: ['^rednessway\b']
+  Asset Capital Management:
+    match: ['^asset capital management\b']
+  CBCX:
+    match: ['^cbcx\b']
+  Mohicans Markets:
+    match: ['^mohicans markets\b']
+  Larstal:
+    match: ['^larstal\b']
+  Harindale:
+    match: ['^harindale\b']
+  VHTM:
+    match: ['^vhtm services\b']
+  Kerbyana:
+    match: ['^kerbyana\b']
+  MS Business / MS Pay:
+    match: ['^ms business malta\b', '^ms pay\b']
+  Mileti:
+    match: ['^mileti (brothers|corporation)\b']
+  Hooya:
+    match: ['^hooya plus\b']
+  Hercle:
+    match: ['^hercle\b']
+  Legend Trading:
+    match: ['^legend trading\b']
+  GC Exchange:
+    match: ['^gc exchange\b']
+  NG Funding:
+    match: ['^ng funding\b']
+  Global Remit (Nuvion):
+    match: ['^global remit (financial services|xchange)\b', '^nuvion\b']
+  Globus:
+    match: ['^globus (group|payments)\b']
+  # groups named on the DNT list itself (the bracketed notes in the account names)
+  XBO:
+    match: ['^xbo\b', '^procryptic\b', '^velvetloom\b', '^clickjoint\b', '^metafortune\b', '^xion investments\b']
+  Annitak group:
+    match: ['^annitak\b', '^metaflick\b', '^peak alliance ltd', '^rpx ltd', '^opzano\b', '^operatek\b', '^censr\b']
+  TopGen group:
+    match: ['^topgen\b', '^elevatesphere\b']
+  Sporty Group:
+    match: ['^sporty (internet|group)\b', '^apertum online\b', '^sportybet\b']
+  Pinnacle group:
+    match: ['^pinnacle (sports|bet)\b', '^ragnarok corporation\b', '^balder media\b']
+  Paytiko group:
+    match: ['^paytiko\b', '^payonet financial\b']
+  Palwallet group:
+    match: ['^palwallet\b', '^piqk\b']
+  Kryptonim:
+    match: ['^kryptonim\b', '^quantipay\b', '^unramp\b', '^boundless consulting\b']
+  Match-Trade:
+    match: ['^match[- ]?trade\b', '^match2pay\b', '^match liquidity\b', '^dnkr\b', '^fe prime\b']
+  Neverless:
+    match: ['^neverless\b', '^boku securities\b']
+  Damex:
+    match: ['^damex\b', '^digital asset management limited']
+  TransFi:
+    match: ['^trans-?fi\b', '^neomoney\b', '^maxservice24\b']
+  CryptoPay:
+    match: ['^cryptopay\b', '^minfee\b', '^magnetron payments\b']
+  xCoins:
+    match: ['^xcoins\b', '^cf technologies ltd']
+  Aquanow:
+    match: ['^aquanow\b', '^clts technologies\b']
+  Kai:
+    match: ['^coin bridge ag\b']
+  Cedar Money:
+    match: ['^cedar money\b', '^mbd financial\b']
+  SquareFI:
+    match: ['^squarefi\b', '^buyeasy technology\b']
+  DollaDaze:
+    match: ['^dolladaze\b', '^neuronex platform\b']
+  Lumx:
+    match: ['^lumx (us|us op)\b']
+  Backpack:
+    match: ['^backpack (exchange|securities|australia)\b', '^trek labs\b']
+  Deus X:
+    match: ['^deus ?x\b', '^zeply\b']
+  CThru:
+    match: ['^cthru\b', '^cvault\b']
+  Bigedirect:
+    match: ['^bigedirect\b', '^berillium tech\b']
+  Greenline:
+    match: ['^secure digital markets\b', '^greenline enterprises\b']
+  Triple A:
+    match: ['^triple a (technologies|pte)\b']
+  CoinShares:
+    match: ['^coinshares\b']
 
 competitors:
   ClearBank: {match: ['^clear ?bank\b']}

@@ -26,6 +26,8 @@ DNC = "DO NOT TOUCH"
 COMP = "COMPETITOR"
 ROOT = Path(__file__).resolve().parent.parent / "flags"
 GLEIF = "https://api.gleif.org/api/v1"
+SIBLING_CAP = 100      # groups with more subsidiaries than this are conglomerates: sister companies not flagged
+EXPAND_VERSION = 2     # bump to re-check every company when the lookup changes
 SPARQL = "https://query.wikidata.org/sparql"
 UA = {"User-Agent": "licence-tracker/1.0 (personal register tracker)"}
 
@@ -205,6 +207,7 @@ def gleif_related(session, name: str, pause: float = 1.1) -> list:
     leis = [d["id"] for d in found.get("data") or [] if _key(_gleif_name(d)) == key][:3]
     out = []
     for lei in leis:
+        parents = []
         for rel, path in (("parent", "direct-parent"), ("parent", "ultimate-parent"),
                           ("child", "direct-children"), ("child", "ultimate-children")):
             j = _get(session, f"{GLEIF}/lei-records/{lei}/{path}", {"page[size]": 100} if rel == "child" else None)
@@ -214,6 +217,20 @@ def gleif_related(session, name: str, pause: float = 1.1) -> list:
                 n = _gleif_name(d)
                 if n and _key(n) != key:
                     out.append((n, rel))
+                    if rel == "parent" and d.get("id"):
+                        parents.append((d["id"], n))
+        # sister companies: the other subsidiaries of the group's top parent, unless the group is a
+        # conglomerate (too many subsidiaries to be one business)
+        for plei, pname in list(dict(parents).items())[-1:]:      # the ultimate parent
+            j = _get(session, f"{GLEIF}/lei-records/{plei}/ultimate-children", {"page[size]": 100})
+            time.sleep(pause)
+            total = (((j.get("meta") or {}).get("pagination") or {}).get("total")) or len(j.get("data") or [])
+            if total > SIBLING_CAP:
+                continue
+            for d in j.get("data") or []:
+                n = _gleif_name(d)
+                if n and _key(n) != key:
+                    out.append((n, f"sibling:{pname}"))
     return out
 
 
@@ -221,9 +238,13 @@ WD_Q = """
 SELECT DISTINCT ?name ?otherLabel ?rel WHERE {
   VALUES ?name { %s }
   ?item rdfs:label ?name .
-  { ?item wdt:P749 ?other . BIND("parent" AS ?rel) } UNION { ?item wdt:P127 ?other . BIND("parent" AS ?rel) }
+  ?item wdt:P31/wdt:P279* wd:Q4830453 .
+  { ?item wdt:P749 ?other . BIND("parent" AS ?rel) }
   UNION { ?item wdt:P355 ?other . BIND("child" AS ?rel) } UNION { ?other wdt:P749 ?item . BIND("child" AS ?rel) }
-  FILTER NOT EXISTS { ?other wdt:P31 wd:Q5 }
+  UNION { ?item wdt:P749 ?par . ?other wdt:P749 ?par . FILTER(?other != ?item)
+          { SELECT ?par (COUNT(?k) AS ?n) WHERE { ?k wdt:P749 ?par } GROUP BY ?par }
+          FILTER(?n <= 40) BIND("sibling" AS ?rel) }
+  ?other wdt:P31/wdt:P279* wd:Q4830453 .
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
 }
 """
@@ -236,7 +257,8 @@ def wikidata_related(session, names: list) -> list:
         c = _clean(n)
         c2 = re.sub(r"\s+(limited|ltd\.?|llc|inc\.?|plc|ag|gmbh|uab|oü|ou|s\.?a\.?|b\.?v\.?|pty|pte)$", "", c, flags=re.I)
         for x in {c, c2}:
-            if x:
+            # one-word names ("Kraken", "Phoenix", "M2") are shared by unrelated organisations in Wikidata
+            if x and len(x.split()) >= 2:
                 labels.append(x.replace("\\", "").replace('"', ""))
     if not labels:
         return []
@@ -256,6 +278,11 @@ def expand(ctx, seconds: float = 900, refresh_days: int = 30) -> dict:
     """Look up related entities for the next slice of companies; returns a short summary."""
     data_dir = Path(ctx.data_dir)
     st = load_state(data_dir)
+    if st.get("version") != EXPAND_VERSION:
+        # new kind of lookup: check everyone again, and drop Wikidata finds made under the old, looser rules
+        st["checked"], st["version"] = {}, EXPAND_VERSION
+        st["entities"] = {k: v for k, v in (st.get("entities") or {}).items()
+                          if not str(v.get("reason", "")).endswith("per Wikidata")}
     checked, ents = st.setdefault("checked", {}), st.setdefault("entities", {})
     f = Flagger(None)
     today = dt.date.fromisoformat(ctx.today)
@@ -274,17 +301,21 @@ def expand(ctx, seconds: float = 900, refresh_days: int = 30) -> dict:
         added += 1
 
     # Wikidata first: one query covers 40 companies
-    for i in range(0, len(todo), 40):
+    for i in range(0, len(todo), 20):
         if time.monotonic() > deadline:
             break
-        batch = todo[i:i + 40]
+        batch = todo[i:i + 20]
         try:
             for name, other, rel in wikidata_related(ctx.session, [n for n, _ in batch]):
                 kind = dict((_clean(n).lower(), k) for n, k in batch).get(name.lower(), DNC)
                 if kind == COMP and rel == "parent":
                     continue        # a competitor's owner is not itself a competitor
+                if kind == COMP and rel == "sibling":
+                    continue
                 if kind == DNC:
                     reason = (f"Owns {name} (on the do-not-contact list) - per Wikidata" if rel == "parent"
+                              else f"Same group as {name} (on the do-not-contact list) - per Wikidata"
+                              if rel == "sibling"
                               else f"Subsidiary of {name} (on the do-not-contact list) - per Wikidata")
                 else:
                     reason = f"Subsidiary of OpenPayd competitor {name} - per Wikidata"
@@ -297,7 +328,11 @@ def expand(ctx, seconds: float = 900, refresh_days: int = 30) -> dict:
             break
         try:
             for other, rel in gleif_related(ctx.session, name):
-                if kind == COMP and rel == "parent":
+                if kind == COMP and rel != "child":
+                    continue
+                if rel.startswith("sibling:"):
+                    add(other, kind, f"Same group as {name} (on the do-not-contact list): both owned by "
+                                     f"{rel.split(':', 1)[1]} - per GLEIF")
                     continue
                 if kind == DNC:
                     reason = (f"Owns {name} (on the do-not-contact list) - per GLEIF" if rel == "parent"
