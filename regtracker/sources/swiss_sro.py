@@ -121,6 +121,10 @@ def search(page, query: str) -> str:
 # Activities come from the legal entity's service disclosures or its registered purpose.
 # Membership is verified separately against FINMA or an SRO directory.
 DA_ACTIVITY = {
+    "August One SA": ("Virtual asset services (registered business purpose)", "https://chdata.ch/fr/CHE-327.498.232"),
+    "GEMARA SA": ("Stablecoin purchases and sales", "https://www.gemara.ch/legal/terms/"),
+    "Gold Token SA": ("Tokenised gold issuer (DGLD)", "https://dgld.ch/about-faq"),
+    "MontVector Sàrl": ("Crypto exchange and fiat conversion (registered purpose; platform in development)", "https://chdata.ch/fr/CHE-159.542.095"),
     "24crypto GmbH": ("Crypto exchange", "https://24crypto.ch/contact"),
     "ALTCOINOMY SA": ("OTC crypto trading and fiat conversion", "https://alt.co/"),
     "Ammer Capital AG": ("Crypto exchange for merchant payments", "https://ammerpay.com/de/"),
@@ -290,16 +294,29 @@ def directory_query(name):
 
 def discover_vqf(ctx, cache, cutoff, limit):
     candidates = {}
+    ofd_snapshot = ctx.data_dir / "state" / "ch_vqf_ofd_names.json"
     for url, parse in ((IFZ_STUDY, ifz_names), (OFD_DIRECTORY, ofd_names)):
         try:
             if not robots_allowed(ctx.session, url):
                 raise ValueError("Directory disallowed under robots.txt")
             response = ctx.session.get(url, timeout=(8, 40))
             response.raise_for_status()
-            for name in parse(response.content):
-                candidates[_legal_name(name)] = name
+            names = parse(response.content)
+            if url == OFD_DIRECTORY and names:
+                write_state(ofd_snapshot, {"retrieved": ctx.today, "names": sorted(set(names))})
         except Exception as exc:
-            ctx.source_warnings.append({"source": "ch_sro", "message": f"{url}: {exc}"})
+            if url == OFD_DIRECTORY and ofd_snapshot.exists():
+                prior = json.loads(ofd_snapshot.read_text())
+                names = prior["names"]
+                ctx.log.warning("OFD directory unavailable (%s); checking names published on %s",
+                                exc, prior["retrieved"])
+                if prior["retrieved"] <= cutoff:
+                    ctx.source_warnings.append({"source": "ch_sro", "message": "OFD directory copy is stale"})
+            else:
+                ctx.source_warnings.append({"source": "ch_sro", "message": f"{url}: {exc}"})
+                continue
+        for name in names:
+            candidates[_legal_name(name)] = name
 
     try:
         for name in geneva_names(ctx):
