@@ -31,6 +31,25 @@ allow_new_jurisdictions: false
 run_discovery_probes: false
 
 sources:
+  cfd_au_asic:
+    enabled: true
+    # ASIC's AFS licensee dataset (data.gov.au, open licence CC BY 3.0 AU): licensees allowed to issue AND make a
+    # market in derivatives for retail clients - the permissions a CFD / margin FX provider needs. Banks,
+    # fund managers, trustees and FX-payment firms hold the same permissions and are left out by name.
+    exclude_names: '\b(bank|banking|trustees?|executor|funds? management|fund services|responsible entity|asset management|fiduciary|re limited|wealth services|fundhost|cuscal|goodman|vaneck|global x|regal partners|la trobe|macquarie|antipodes|aware financial|human financial|specialised private|aims capital|assetora|norfina|fidante|intervate|k2 asset|gpt re|goldman sachs|citigroup|ubs ag|bnp paribas|rabobank|jarden|westpac|royal bank|convera|ozforex|world first|hifx|travelex|cambridge mercantile|monoova|instantiapay|tem financial|ebon)\b'
+  cfd_web:
+    enabled: true
+    # CFD brokers in jurisdictions whose regulator has no readable list: found by web search (Tavily or
+    # Brave, within the monthly credit ceiling) or from the seed list below, and kept only while the
+    # broker's own website states the company, licence number and regulator in one passage.
+    jurisdictions: [MU, VG, SC, BS, VC, AU, NZ, BM]
+    searches_per_run: 4
+    tavily_ceiling: 1000
+    minutes: 6
+    recheck_days: 30
+    retry_days: 120
+    seed_sites:
+      any: [exness.com, tickmill.com, pepperstone.com, capital.com, icmarkets.com, fpmarkets.com, vantagemarkets.com, xm.com, hfm.com, fxtm.com, forextime.com, octafx.com, octa.com, avatrade.com, axi.com, fxpro.com, admiralmarkets.com, admirals.com, thinkmarkets.com, vtmarkets.com, puprime.com, startrader.com, ultimamarkets.com, monetamarkets.com, tmgm.com, eightcap.com, blackbull.com, fusionmarkets.com, globalprime.com, gomarkets.com, acy.com, ebc.com, dooprime.com, doo.com, atfx.com, multibankfx.com, mex.com, equiti.com, hantecmarkets.com, hmarkets.com, fxchoice.com, litefinance.org, roboforex.com, justmarkets.com, fbs.com, instaforex.com, alpari.com, fxopen.com, deriv.com, iux.com, axiory.com, fxgt.com, xs.com, headway.com, weltrade.com, valutrades.com, tradeview.com, lirunex.com, errante.com, taurex.com, mitrade.com, plus500.com, etoro.com, ig.com, cmcmarkets.com, oanda.com, swissquote.com, saxo.com, home.saxo, dukascopy.com, lmax.com, exclusivemarkets.com, zeromarkets.com, trive.com, fibogroup.com, ifcmarkets.com, ztrading.com, bcr.com.au, land-fx.com, hycm.com, skilling.com, topfx.com, notesco.com, dbinvest.com, finveo.com, 9cents.com, amillex.com, ywo.com, monaxa.com, regulus.com, metadoro.com, tradin.com, strifor.com, ozios.com, sky-links.com, startrader.com.au, markets.com, libertex.com, naga.com, bdswiss.com, xtb.com, activtrades.com, cityindex.com, forex.com, fxcm.com, interactivebrokers.com, tastyfx.com, purple-trading.com, vantagefx.com, fxprimus.com, fxview.com, m4markets.com, windsorbrokers.com, ironfx.com, gtcfx.com, cxmtrading.com, kcmtrade.com, mtrading.com, amegafx.com, tiomarkets.com, mohicansmarkets.com, opofinance.com, velotrade.com, fxpig.com, ecmarkets.co.nz, acemarkets.co.nz, pfd-nz.com, advancedmarkets.com, blueberrymarkets.com, go4rex.com, tradersway.com, hugosway.com, coinexx.com, fxdd.com]
   cfd_us:
     enabled: true
     min_hours: 48

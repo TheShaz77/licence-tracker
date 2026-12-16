@@ -3,6 +3,7 @@ from .acceptance_affiliates import AcceptanceAffiliatesSource
 from .austrac_vasp import AUSTRACRemittanceSource, AUSTRACVASPSource
 from .brazil import BrazilSource
 from .cfd_us_uae import UAEOnshoreCFDSource, UAEProfileCFDSource, USRetailForexSource
+from .cfd_web import ASICCFDSource, CFDWebSource
 from .eba import EBASource
 from .ecb import ECBSource
 from .fca import FCACFDSource, FCASource
@@ -19,5 +20,5 @@ from .pra import PRASource
 ALL_SOURCES = {s.name: s for s in (FCASource(), FCACFDSource(), PRASource(), EBASource(), ECBSource(), FINMASource(),
                                      FINTRACSource(), BoCSource(), FinCENSource(), OpenSanctionsMSBSource(), MiCASource(), CHSROSource(), CHSROListsSource(), ZABanksWikiSource(),
                                      AUSTRACVASPSource(), AUSTRACRemittanceSource(), AcceptanceAffiliatesSource(),
-                                     USRetailForexSource(), UAEOnshoreCFDSource(), UAEProfileCFDSource("DFSA"),
+                                     USRetailForexSource(), CFDWebSource(), ASICCFDSource(), UAEOnshoreCFDSource(), UAEProfileCFDSource("DFSA"),
                                      UAEProfileCFDSource("FSRA"), *ZA_SOURCES, BrazilSource())}

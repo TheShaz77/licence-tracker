@@ -657,3 +657,29 @@ def test_config_has_no_duplicate_keys():
     cfg = yaml.load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"), Loader=Loader)
     assert dups == []
     assert "MU" in cfg["cfd"] and any(f.get("apex_irr") for f in cfg["cfd"]["MU"]["files"])
+
+
+def test_asic_cfd_issuer_conditions():
+    from regtracker.sources.cfd_web import asic_cfd_issuer
+    numbered = ('"2. Deal in a financial product","2.1 Issue, apply for, acquire, vary or dispose of a financial product",'
+                '"2.1.1 Derivatives","Retail and wholesale clients"~"3. Make a market for a financial product, null, null",'
+                '"3.1.1 Derivatives","Retail and wholesale clients"')
+    assert asic_cfd_issuer(numbered)
+    assert not asic_cfd_issuer(numbered.replace("Retail and wholesale", "Wholesale"))
+    prose = ('"(b) deal in a financial product by:"~"(i) issuing, applying for ... (A) derivatives; and"~'
+             '"(ii) applying for ... on behalf of another person ... securities"~"(c) make a market for the following '
+             'financial products:"~"(i) derivatives;"~"to retail and wholesale clients."')
+    assert asic_cfd_issuer(prose)
+    assert not asic_cfd_issuer(prose.replace("(c) make a market", "(c) provide advice"))
+
+
+def test_cfd_web_statement_extraction():
+    from regtracker.sources.cfd_web import find_statements
+    t = ("Exness (VG) Ltd is authorised by the Financial Services Commission (FSC) in BVI with registration number "
+         "2032226 and investment business licence number SIBA/L/20/1133.")
+    assert find_statements(t, "VG")[0][:2] == ("Exness (VG) Ltd", "SIBA/L/20/1133")
+    t = "209236B. Capital Com Online Investments Ltd is authorised by the Securities Commission of The Bahamas SIA-F245."
+    assert find_statements(t, "BS")[0][:2] == ("Capital Com Online Investments Ltd", "SIA-F245")
+    t = "Fusion is a name of FMGP Trading Group Pty Ltd (AFSL 385620) regulated by ASIC in Australia."
+    assert find_statements(t, "AU")[0][1] == "385620"
+    assert find_statements("We follow the rules of the Gambling Commission in Malta.", "MU") == []
