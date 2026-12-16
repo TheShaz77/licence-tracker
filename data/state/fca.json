@@ -4231,7 +4231,7 @@
 "source": "fca_cfd",
 "status": "Active",
 "status_date": "17/07/2026",
-"status_detail": "FCA Authorised; may deal in rolling spot forex (professional clients only)",
+"status_detail": "FCA Authorised - applied to cancel; may deal in rolling spot forex (professional clients only)",
 "website": "www.deltasecurities.co.uk"
 },
 "1054250": {
@@ -4495,6 +4495,35 @@
 "status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
 "website": "www.tgwintrinsic.com"
 },
+"1059127": {
+"_enriched": true,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "OC458490",
+"phone": "+442079257780",
+"postcode": "W1K 2RU",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1059127",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "ARTYSTONE LLP",
+"passports": "",
+"reference": "1059127",
+"register_url": "https://register.fca.org.uk/s/search?q=1059127&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "15/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
+"website": "www.artystone.com"
+},
 "1059583": {
 "_enriched": true,
 "active": true,
@@ -4639,6 +4668,35 @@
 "status_date": "01/12/2001",
 "status_detail": "FCA Authorised; may deal in CFDs, spread bets, rolling spot forex (retail clients)",
 "website": "www.nationwide.co.uk"
+},
+"1060824": {
+"_enriched": true,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "OC460857",
+"phone": "+442037476502",
+"postcode": "SW1Y 5ES",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1060824",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "Valcia Asset Management LLP",
+"passports": "",
+"reference": "1060824",
+"register_url": "https://register.fca.org.uk/s/search?q=1060824&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "14/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
+"website": "www.valcia-am.com"
 },
 "106085": {
 "_enriched": true,
@@ -88988,7 +89046,7 @@
 },
 "last_cfd_recheck": "2026-12-13",
 "last_full_recheck": "",
-"last_wide_frontier": "2026-12-09",
+"last_wide_frontier": "2026-12-16",
 "max_frn_seen": 1068396,
 "seed": {
 "checked": 1151401,
@@ -91300,7 +91358,7 @@
 "website": "www.photonpay.com/uk"
 },
 "1043609": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91327,7 +91385,7 @@
 "website": "www.odola.com"
 },
 "1044552": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91354,7 +91412,7 @@
 "website": ""
 },
 "1045688": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91381,7 +91439,7 @@
 "website": ""
 },
 "1047222": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91408,7 +91466,7 @@
 "website": "www.remitly.com"
 },
 "1047531": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91435,7 +91493,7 @@
 "website": "www.nsave.com"
 },
 "1050385": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91462,7 +91520,7 @@
 "website": "www.computershare.com"
 },
 "1051568": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91489,7 +91547,7 @@
 "website": "www.aspireapp.com"
 },
 "1052174": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91516,7 +91574,7 @@
 "website": "www.marex.com"
 },
 "1052569": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "Marlow",
@@ -91543,7 +91601,7 @@
 "website": "www.zovel.com"
 },
 "1053980": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91569,8 +91627,35 @@
 "status_detail": "Authorised Electronic Money Institution (firm status: Registered)",
 "website": "www.yapily.com"
 },
+"1054295": {
+"_checked": "2026-12-16",
+"_enriched": 2,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"companies_house": "16774656",
+"phone": "+4402071161000",
+"postcode": "E14 5HP"
+},
+"jurisdiction": "GB",
+"key": "fca:1054295",
+"lei": "",
+"licence_type": "Authorised EMI",
+"name": "BARCLAYCARD PAYMENTS LIMITED",
+"passports": "",
+"reference": "1054295",
+"register_url": "https://register.fca.org.uk/s/search?q=1054295&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca",
+"status": "Active",
+"status_date": "11/12/2026",
+"status_detail": "Authorised Electronic Money Institution (firm status: Registered)",
+"website": ""
+},
 "1055683": {
-"_checked": "2026-12-15",
+"_checked": "2026-12-16",
 "_enriched": 2,
 "active": true,
 "city": "",

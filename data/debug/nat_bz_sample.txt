@@ -1,5 +1,5 @@
 url: https://www.centralbank.org.bz/home/core-functions/prudential-supervision/domestic-banks
-bytes: 109428  starts: b' <!DOCTY'
+bytes: 109630  starts: b' <!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
@@ -16,7 +16,7 @@ first lines:
 '        if (!!keyword && keyword.length > 0) {'
 
 url: https://www.centralbank.org.bz/home/core-functions/prudential-supervision/international-banks
-bytes: 107180  starts: b' <!DOCTY'
+bytes: 107382  starts: b' <!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
@@ -33,7 +33,7 @@ first lines:
 '        if (!!keyword && keyword.length > 0) {'
 
 url: https://www.centralbank.org.bz/home/core-functions/prudential-supervision/credit-unions
-bytes: 108008  starts: b' <!DOCTY'
+bytes: 108210  starts: b' <!DOCTY'
 error: RuntimeError('no firms matched')
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
@@ -50,7 +50,7 @@ first lines:
 '        if (!!keyword && keyword.length > 0) {'
 
 url: https://www.centralbank.org.bz/home/core-functions/prudential-supervision/remittance-service-providers
-bytes: 131058  starts: b' <!DOCTY'
+bytes: 131260  starts: b' <!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
@@ -67,7 +67,7 @@ first lines:
 '        if (!!keyword && keyword.length > 0) {'
 
 url: https://www.centralbank.org.bz/home/core-functions/prudential-supervision/payment-service-providers
-bytes: 128368  starts: b' <!DOCTY'
+bytes: 128512  starts: b' <!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
