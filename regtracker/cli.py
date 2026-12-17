@@ -496,6 +496,16 @@ def cmd_run(args, cfg, data_dir) -> int:
             if covered:
                 extra["Source check"] = compare.report(data_dir, covered, load_snapshot(data_dir, "eba"), ctx.now)
             extra["Coverage"] = coverage_values(data_dir, ctx.allowed_jurisdictions)
+            if any(r.get("source") == "fintrac" for r in records):
+                try:
+                    from . import canada_shortlist
+                    short = canada_shortlist.build(records, data_dir, ctx.session,
+                                                   minutes=float(cfg.get("canada_shortlist_minutes", 6)))
+                    extra.update(short)
+                    log.info("Canada MSB shortlists: %s", {k: len(v) - 1 for k, v in short.items()})
+                except Exception as e:
+                    warnings.append(f"Canada MSB shortlist not built: {e}")
+                    log.warning("Canada MSB shortlist not built: %s", e)
             web_search = ctx.source_config("igm_acceptance_affiliates").get("web_search")
             if web_search:
                 from .sources.affiliate_web import search_tabs
