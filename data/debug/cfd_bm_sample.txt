@@ -1,0 +1,16 @@
+url: https://www.ig.com/en
+bytes: 716340  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<!--[if IE 10]><html class="ie10 nojs" lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#" xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml">'
+'<![endif]-->'
+'<!--[if gt IE 10]><!-->'
+'<html class="gtie10 nojs" lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#" xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml">'
+'<!--<![endif]--> <head> <meta charset="utf-8"/>'
+'<title>IG: Trade with the world’s No.1 CFD provider | IG International</title>'
+'<meta name="description" class="swiftype" data-type="string" content="IG is world&#39;s top CFD and Forex provider. We offer CFD trading on thousands of shares plus forex, indices, commodities, options and more."/>'
