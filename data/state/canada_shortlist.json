@@ -51,6 +51,8 @@
 "created": "1994-05-26",
 "lei": "254900D5B5LC01BA5D22"
 },
+"g:alpha & omega trading company limited": {},
+"g:alpha & omega trading company ltd.": {},
 "g:alpha fx europe limited": {
 "created": "2020-10-05",
 "lei": "984500SB75F058462A12"
@@ -102,6 +104,10 @@
 "g:bitpay inc.": {
 "created": "",
 "lei": "254900IYKQ2CK7J70T91"
+},
+"g:blockben sia": {
+"created": "2025-05-20",
+"lei": "254900BBV7FA7LUG5913"
 },
 "g:breinrock limited": {
 "created": "2018-11-07",
@@ -229,6 +235,16 @@
 "parent_name": "CURRENXIE LIMITED"
 },
 "g:diamond-cube limited": {},
+"g:dlocal corp llp": {
+"created": "2018-11-23",
+"lei": "875500YCNYUA2QMMDF03",
+"parent": "967600I1P6QENJTROF47",
+"parent_name": "DLOCAL GROUP LIMITED"
+},
+"g:dlocal limited": {
+"created": "2021-02-09",
+"lei": "529900D15DJKVN3RCO35"
+},
 "g:dtcpay limited": {
 "created": "2023-12-01",
 "lei": "984500608FED75407095"
@@ -274,6 +290,16 @@
 "g:ecp payments na inc.": {},
 "g:euro exchange canada inc.": {},
 "g:euro exchange securities uk ltd": {},
+"g:express links international inc.": {},
+"g:express links international limited": {
+"created": "2003-06-26",
+"lei": "894500S9RBWXO8P6K775"
+},
+"g:fast & reliable services limited": {
+"created": "2017-05-08",
+"lei": "92690050AF07BA45AC28"
+},
+"g:fast & reliable services ltd": {},
 "g:fast pace transfer (canada) limited": {},
 "g:fast pace transfer limited": {},
 "g:fiat republic canada inc.": {},
@@ -306,6 +332,11 @@
 "lei": "254900LIJ6G68MEXXT03"
 },
 "g:finseta payment solutions ltd": {},
+"g:flowpay inc.": {},
+"g:flowpay s.r.l.": {
+"created": "2019-10-20",
+"lei": "815600ACC5B7507D4612"
+},
 "g:flywire europe, uab": {
 "created": "2019-02-13",
 "lei": "984500F1A046CA6BF696",
@@ -334,6 +365,8 @@
 "created": "2020-08-28",
 "lei": "98450050CE1FCFA84126"
 },
+"g:glo currency ca limited": {},
+"g:glo currency uk limited": {},
 "g:gocardless ltd": {
 "created": "2011-01-17",
 "lei": "25490076D2BHGL7IT794",
@@ -349,8 +382,15 @@
 "created": "2006-04-05",
 "lei": "984500B1UB0EFR460694"
 },
+"g:helix pay corporation": {},
+"g:helix pay ltd": {},
 "g:hewad exchange ltd": {},
 "g:hewad hills trading inc": {},
+"g:hillgate finance b.v.": {
+"created": "2024-12-23",
+"lei": "98450007BXF8A6083F77"
+},
+"g:hillgate finance canada inc": {},
 "g:interpay limited": {
 "created": "2003-03-04",
 "lei": "635400WJQWHRUTXOXL76"
@@ -376,6 +416,11 @@
 "parent": "213800NGHVYL5PFZI692",
 "parent_name": "XRYMA PLC"
 },
+"g:jik financial inc.": {},
+"g:jik financial ltd": {
+"created": "2020-06-09",
+"lei": "984500CBOFQ9475EF073"
+},
 "g:juba express inc": {},
 "g:juba express limited": {},
 "g:juba express money transfer": {},
@@ -387,6 +432,12 @@
 "g:lemfi europe limited": {
 "created": "2017-05-26",
 "lei": "894500BLKABBH4VOFN69"
+},
+"g:marex financial": {
+"created": "2005-11-04",
+"lei": "5493003EETVWYSIJ5A20",
+"parent": "254900V928MQRIAF8X79",
+"parent_name": "Marex Group Limited"
 },
 "g:marex fx limited": {
 "created": "2018-05-16",
@@ -456,6 +507,11 @@
 "g:moonpay europe b.v.": {
 "created": "2024-04-04",
 "lei": "254900KXWAZ3B1340G26"
+},
+"g:myremit canada ltd": {},
+"g:myremit ltd": {
+"created": "2018-03-22",
+"lei": "6488H555GQDS1S25V179"
 },
 "g:navro payments europe limited": {
 "created": "2022-09-28",
@@ -529,6 +585,14 @@
 },
 "g:paymenex limited": {},
 "g:paymenex ltd": {},
+"g:payment execution llc": {
+"created": "",
+"lei": "254900OQZ6N9O6CR7D13"
+},
+"g:payment execution s.r.o.": {
+"created": "2019-08-14",
+"lei": "254900UM47D7GV3LHB18"
+},
 "g:payoneer canada limited": {},
 "g:payoneer europe b.v.": {},
 "g:payoneer europe limited": {
@@ -538,6 +602,18 @@
 "g:payoneer inc": {
 "created": "2005-04-28",
 "lei": "254900YW5EMDQZCSVF25"
+},
+"g:paypal canada co.": {
+"created": "2025-02-01",
+"lei": "254900SN6YHPWK5DNX12",
+"parent": "5493005X2GO78EFZ3E94",
+"parent_name": "PAYPAL HOLDINGS, INC."
+},
+"g:paypal uk ltd": {
+"created": "2023-03-20",
+"lei": "5493000JZXMYSD1G6W13",
+"parent": "5493005X2GO78EFZ3E94",
+"parent_name": "PAYPAL HOLDINGS, INC."
 },
 "g:paysafe financial services limited": {
 "created": "2002-07-05",
@@ -603,6 +679,16 @@
 "created": "2011-09-05",
 "lei": "549300ERHJE9WU0EIK44"
 },
+"g:psi- pay ltd": {
+"created": "2006-08-08",
+"lei": "213800TQ22QLNOWBKC41"
+},
+"g:psi-pay ltd": {
+"created": "2006-08-08",
+"lei": "213800TQ22QLNOWBKC41"
+},
+"g:pxp financial inc.": {},
+"g:pxp financial limited": {},
 "g:quickremit limited": {
 "created": "2018-01-09",
 "lei": "213800OSPFCAP4NWMO07"
@@ -627,6 +713,8 @@
 "g:riz remit limited": {},
 "g:roze e remit canada ltd.": {},
 "g:sendkom inc.": {},
+"g:sepay b.v.": {},
+"g:sepay inc.": {},
 "g:sia \"paybis europe\"": {
 "created": "2026-03-18",
 "lei": "259400LUESNGU5XM2J49"
@@ -639,6 +727,14 @@
 "lei": "2138005V2ZQ2G86FZJ50",
 "parent": "2138003K6PVDCI5TBN11",
 "parent_name": "PAYSAFE LIMITED"
+},
+"g:smart fintech ltd.": {
+"created": "2021-01-16",
+"lei": "2549004YYD639297QJ47"
+},
+"g:smart fintech s.r.l.": {
+"created": "2019-06-11",
+"lei": "787200ELV7AS961RYB06"
 },
 "g:stripe payments canada, ltd.": {
 "created": "2021-02-28",
@@ -712,6 +808,19 @@
 "g:transferto mobile financial services ltd": {
 "created": "2014-08-12",
 "lei": "9845009EE07E5F2EBF12"
+},
+"g:trine ab": {
+"created": "2015-02-05",
+"lei": "636700QVFDIHVL8WAX35"
+},
+"g:trine international ltd": {},
+"g:trostify ltd": {
+"created": "2016-12-20",
+"lei": "9845000D7C0012E86D53"
+},
+"g:trostify ltd.": {
+"created": "2016-12-20",
+"lei": "9845000D7C0012E86D53"
 },
 "g:trustly canada, inc.": {
 "created": "",
@@ -823,14 +932,22 @@
 "w:HTTPS://WWW.PAYONEER.COM/|Payoneer Europe B.V.|Payoneer Europe Limited": [],
 "w:MERCFX.COM|Mercantile Exchange House (UK) Limited": [],
 "w:Not available|AZIZI EXCHANGE LIMITED": [],
+"w:Not available|Alpha & Omega Trading Company Limited": [],
 "w:Not available|BDO REMIT (SPAIN), S.A.": [],
+"w:Not available|EXPRESS LINKS INTERNATIONAL LIMITED": [],
+"w:Not available|FLOWPAY S.R.L.": [],
 "w:Not available|FinPayTech Ltd": [],
 "w:Not available|HEWAD EXCHANGE LTD": [],
+"w:Not available|Helix Pay Ltd": [],
+"w:Not available|JIK FINANCIAL LTD": [],
 "w:Not available|OLWEN TRADING COMPANY LIMITED": [],
 "w:Not available|Paybis Europa SIA|SIA \"Paybis Europe\"": [],
+"w:Not available|Payment execution s.r.o.": [],
 "w:Not available|Prune Payments Ltd": [],
 "w:Not available|SIA \"ROZE REMIT''": [],
 "w:Not available|Silicon Silk Ltd": [],
+"w:Not available|TRINE AB": [],
+"w:Not available|TROSTIFY LTD": [],
 "w:Not available|Tawakal Express Service AB": [],
 "w:Not available|Top Connect Ltd": [],
 "w:Not available|Transak GmbH|Transak Limited": [],
@@ -840,6 +957,9 @@
 "AIRPLUS INTERNATIONAL S.R.L."
 ],
 "w:WWW.BITFLYER.CLOUD|bitFlyer EUROPE S.A.|bitFlyer EUROPE S.A.": [],
+"w:WWW.SMARTFINTECH.DIGITAL|SMART FINTECH S.R.L.": [
+"SMART FINTECH S.R.L."
+],
 "w:WWW.VERTOFX.COM|Verto Malta Ltd": [],
 "w:WWW.VFXFINANCIAL.CA|VFX Financial Europe Limited|VFX Financial PLC": [
 "VFX Financial PLC",
@@ -872,6 +992,9 @@
 "w:https://monieworld.com|MONIEPOINT UK LTD": [
 "MONIEPOINT UK LTD"
 ],
+"w:https://myremituk.com|Myremit Ltd": [
+"Myremit Ltd"
+],
 "w:https://www.ASPORA.COM/|UAB Aspora Europe": [
 "UAB Aspora Europe"
 ],
@@ -887,6 +1010,7 @@
 "w:pollentechnologies.com|Pollen Technologies Limited": [
 "Pollen Technologies Limited"
 ],
+"w:sepay.ca|Sepay B.V.": [],
 "w:ver.to|Verto Malta Ltd": [],
 "w:wittytech.io|WITTY GLOBAL UAB": [],
 "w:www.agilityforex.com|Agility Forex (UK) LTD": [
@@ -898,6 +1022,9 @@
 ],
 "w:www.ascendant.world|ASCENDANTFX CAPITAL UK, LIMITED": [
 "ASCENDANTFX CAPITAL UK, LIMITED"
+],
+"w:www.dlocal.com|DLOCAL LIMITED": [
+"DLOCAL LIMITED"
 ],
 "w:www.ebury.ca|Ebury Partners Belgium|Ebury Partners Lithuania UAB|Ebury Partners UK Limited": [
 "Ebury Partners UK Limited",

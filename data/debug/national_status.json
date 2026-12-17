@@ -10,8 +10,8 @@
  "AE": {
   "CBUAE register": "ok: 240 firms",
   "DFSA firms": "disabled: discovery probe (current jurisdictions/data only)",
-  "VARA register page": "ok: 63 firms",
-  "date": "2026-12-16"
+  "VARA register page": "ok: 64 firms",
+  "date": "2026-12-17"
  },
  "AR": {
   "BCRA EFT networks": "ok: 3 firms",
@@ -24,13 +24,13 @@
   "BCRA payment account providers": "ok: 240 firms",
   "BCRA payment initiators": "ok: 5 firms",
   "CNV register of virtual asset service providers (PSAV)": "ok: 83 firms",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "AU": {
   "APRA authorised deposit-taking institutions and purchased payment facilities": "ok: 126 firms",
   "ASIC Australian credit licensees": "ok: 4300 firms",
   "ASIC Australian financial services licensees": "ok: 6571 firms",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "AU (CFD)": {
   "Advanced Markets Ltd - AFSL 444649": "ok: 1 firms",
@@ -188,7 +188,7 @@
   "FRA register of non-bank financing companies": "ok: 646 firms from 36 pages",
   "FRA registers in the financing sector": "disabled: discovery probe (current jurisdictions/data only)",
   "Licensed ( Institutions / Professions )": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "ES (iGaming)": {
   "Spain - DGOJ licensed gambling operators": "ok: 77 firms from 30 pages",
@@ -272,7 +272,7 @@
   "OJK homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "OJK licensed digital financial asset (crypto) traders, exchange, clearing and custodian": "ok: 23 firms",
   "OJK registered ITSK (financial technology) providers": "ok: 20 firms",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "IE (iGaming)": {
   "Gambling Regulatory Authority of Ireland register": "ok: 42 firms",
@@ -333,7 +333,7 @@
   "KoFIU (Korean) VASP reports": "disabled: discovery probe (current jurisdictions/data only)",
   "KoFIU homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "Table of FSS-Supervised Financial Institutions": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "KY": {
   "CIMA entity search": "probe saved earlier this week",
@@ -360,7 +360,9 @@
   "date": "2026-11-18"
  },
  "LT": {
-  "date": "2026-12-17"
+  "date": "2026-12-17",
+  "https://www.lb.lt/en/sfi-financial-market-participants?market=1&type=6&export=csv": "HTTP 403",
+  "https://www.lb.lt/en/sfi-financial-market-participants?market=1&type=7&export=csv": "HTTP 403"
  },
  "MC": {
   "AMAF members (Monaco banks)": "ok: 70 firms",
@@ -410,7 +412,7 @@
   "BoM licensees - money changers": "ok: 5 firms",
   "BoM licensees - non-bank deposit-taking institutions": "ok: 6 firms",
   "FSC public register - payment intermediaries and virtual-asset licences": "blocked by the site's bot protection (not bypassed)",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "MU (CFD)": {
   "6i Trade Mauritius Limited (6i Trade) - FSC investment dealer licence C119023907": "ok: 1 firms",
@@ -615,11 +617,11 @@
   "BNM principal MSB licensees": "HTTP 403",
   "Principal Money Services Business Licensees": "disabled: discovery probe (current jurisdictions/data only)",
   "SC registered digital asset exchanges": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "NA": {
   "BoN national payment system participants": "ok: 30 firms",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "NG": {
   "CBN deposit money banks": "ok: 39 firms",
@@ -627,7 +629,7 @@
   "CBN money transfer operators": "ok: 108 firms",
   "SEC digital asset operators (ARIP)": "ok: 2 firms",
   "SEC regulatory incubation participants": "ok: 7 firms",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "NZ (CFD)": {
   "ACE Markets Limited - FSP 703051": "ok: 1 firms",
@@ -641,9 +643,9 @@
   "date": "2026-12-16"
  },
  "OM": {
-  "CBO licensed banks": "ok: 21 firms",
-  "CBO money exchange companies": "ok: 16 firms",
-  "date": "2026-12-16"
+  "CBO licensed banks": "read failed: no firms matched",
+  "CBO money exchange companies": "read failed: no firms matched",
+  "date": "2026-12-17"
  },
  "PE": {
   "Casas de cambio": "probe saved earlier this week",
@@ -722,7 +724,7 @@
   "BOT money changers": "ok: 1946 firms",
   "BOT payment business providers": "ok: 144 firms",
   "Digital Asset Businesses": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "ธุรกิจสินทรัพย์ดิจิทัล": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "TL": {
@@ -734,12 +736,12 @@
   "date": "2026-12-17"
  },
  "TR": {
-  "BDDK banks": "timeout",
-  "CBRT e-money institutions": "connection failed",
-  "CBRT payment institutions": "connection failed",
+  "BDDK banks": "ok: 66 firms",
+  "CBRT e-money institutions": "ok: 52 firms",
+  "CBRT payment institutions": "ok: 20 firms",
   "SPK crypto asset service providers": "ok: 44 firms",
   "SPK crypto list page": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "TW": {
   "Banking Bureau e-payment institutions": "disabled: discovery probe (current jurisdictions/data only)",
@@ -748,7 +750,7 @@
   "Electronic payment institutions": "disabled: discovery probe (current jurisdictions/data only)",
   "FSC virtual asset service providers": "disabled: discovery probe (current jurisdictions/data only)",
   "Financial Institutions Directory": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "US (iGaming)": {
   "New Jersey internet gaming vendors incl. affiliates and payment firms (DGE list dated March 2020)": "ok: 927 firms",
