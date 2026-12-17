@@ -531,6 +531,18 @@ national:
       website_column: Website
       licence_type: Digital payment token service provider (MAS)
       register_url: https://eservices.mas.gov.sg/fid/institution?activity=Digital+Payment+Token+Service
+    - label: MAS standard payment institutions with digital payment token service
+      # Smaller DPT firms (below the MPI thresholds). MAS lists none at present (December 2026);
+      # the tracker watches the filtered view and adds any that appear.
+      url: https://eservices.mas.gov.sg/fid/custom/printpartial?activity=Digital+Payment+Token+Service&category=Standard+Payment+Institution
+      format: html_table
+      name_column: Organisation Name
+      address_column: Address
+      phone_column: Phone Number
+      website_column: Website
+      empty_pattern: '(?s)Sub-Activity/Product(?!.*<td)'
+      licence_type: Digital payment token service provider (MAS) - standard payment institution
+      register_url: https://eservices.mas.gov.sg/fid/institution?activity=Digital+Payment+Token+Service
     - label: Print/Download List
       url: https://eservices.mas.gov.sg/fid/institution/print?count=0
       probe: true
