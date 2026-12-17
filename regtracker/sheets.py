@@ -158,13 +158,18 @@ def build_tabs(records: list, change_rows: list, run_info: dict, per_country: bo
             tabs[f"{seg} (all countries)"] = [header] + [record_row(r) for r in by_seg[seg]]
 
     if per_country:
+        from .canada_shortlist import CANADA_TABS, SCREEN_COLUMNS
         by_tab = defaultdict(list)
         for seg in SEGMENTS:
             for r in by_seg[seg]:
-                by_tab[cfd_tab(r.get("jurisdiction", ""), seg) if country_tab(r.get("jurisdiction", "")) != OTHER_TAB
-                       else f"{OTHER_TAB} ({seg})"].append(record_row(r))
+                title = (cfd_tab(r.get("jurisdiction", ""), seg) if country_tab(r.get("jurisdiction", "")) != OTHER_TAB
+                         else f"{OTHER_TAB} ({seg})")
+                row = record_row(r)
+                if title in CANADA_TABS:      # screening columns for Canadian MSBs (blank for other Canadian firms)
+                    row = row + list(r.get("ca_screen") or [""] * len(SCREEN_COLUMNS))
+                by_tab[title].append(row)
         for title in sorted(by_tab, key=lambda t: (t.startswith(OTHER_TAB + " ("), t)):
-            tabs[title] = [header] + by_tab[title]
+            tabs[title] = [header + (SCREEN_COLUMNS if title in CANADA_TABS else [])] + by_tab[title]
     for vertical, recs in verticals.items():
         if not recs:
             continue

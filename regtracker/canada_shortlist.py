@@ -1,14 +1,14 @@
-"""Canadian MSB shortlists: "Canada MSB shortlist (FI)" and "Canada MSB shortlist (Digital Assets)".
+"""Screening columns for Canadian MSBs, added to the "Canada (FI)" and "Canada (Digital Assets)" tabs.
 
-An active FINTRAC MSB is on the shortlist only if public data shows all of:
-  1. a Canadian office: a domestic MSB (not a foreign MSB) with a Canadian address on the FINTRAC register;
-  2. a UK or EEA licensed entity in the same group (mandatory): a firm on the tracker's own UK/EEA registers
-     (FCA, PRA, EBA, ECB, MiCA, national) trading under the same brand;
-  3. more than two years of operation: the earliest of the MSB's FINTRAC registration date, the UK/EEA
-     entity's licence date and the group companies' incorporation dates (GLEIF);
-  4. a Bank of Canada RPAA registration, or an application in progress (Bank of Canada PSP lists).
-Two criteria cannot be checked in any public register, so they are columns to confirm with the firm rather
-than filters: staff numbers (10+ full-time employees) and where the transaction flows go.
+Every FINTRAC MSB row gets one column per screening criterion, so the list can be filtered by hand:
+  * Canadian office: domestic MSB with a Canadian address on the FINTRAC register (foreign MSBs say so);
+  * 10+ full-time staff and where the transaction flows go: in no public register, marked "To confirm";
+  * UK / EEA licensed group entity: a firm on the tracker's own UK/EEA registers (FCA, PRA, EBA, ECB, MiCA,
+    national) under the same brand, with how the link was confirmed (GLEIF parent, same website, or named on
+    the Canadian firm's website) or "Possible - same name only";
+  * group incorporation date (GLEIF) and more than two years of operation (earliest of FINTRAC registration,
+    UK/EEA licence date and incorporation dates);
+  * RPAA: the Bank of Canada PSP status (also in the "PSP status (Canada)" column).
 """
 from __future__ import annotations
 
@@ -20,12 +20,9 @@ import unicodedata
 
 from .sources.national import LEGAL_FORMS
 
-TITLE = "Canada MSB shortlist ({seg})"
 UK_EEA = {"AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU",
           "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB"}
 LICENSED_SOURCES = re.compile(r"^(fca|pra|eba|ecb|mica|nat_[a-z]{2})$")
-RPAA_OK = {"PSP registered": "Registered PSP (Bank of Canada, RPAA)",
-           "PSP applied": "Registration in progress: application with the Bank of Canada (RPAA)"}
 # words that say where a company sits, not which business it is
 _PLACE = set("""canada canadian ca quebec ontario alberta bc north america americas usa us u s international intl global
 worldwide uk u k britain british england london europe european europa eu ireland irish lithuania uab malta netherlands
@@ -38,14 +35,16 @@ group holdings holding trust trade trading markets market solutions solution tec
 currency currencies forex fx remittance remit express cash bank banking invest investments investment management partners
 corporation company the and of de la first best prime one smart link net online union connect kantor point faster
 travel tours""".split())
-COLUMNS = ["Firm name", "Trading names", "FINTRAC no.", "MSB services", "Canadian office (FINTRAC address)",
-           "Active staff / 10+ full-time employees", "UK / EEA licensed group entity (mandatory)",
-           "UK / EEA licence", "Group incorporation date", "Operating for more than 2 years",
-           "Canadian-linked business model (flows not mainly UK / EEA)", "RPAA registration (Bank of Canada)",
-           "Incorporated in", "Website", "Email", "Do not touch / competitor", "Flag reason",
-           "Group link evidence", "Matching note"]
-TO_CONFIRM_STAFF = "Not in any public register: confirm with the firm"
-TO_CONFIRM_FLOWS = "Not in any public register: confirm on the call"
+SCREEN_COLUMNS = ["Canadian office (FINTRAC address)", "Active staff / 10+ full-time employees",
+                  "UK / EEA licensed group entity (mandatory)", "UK / EEA licence", "Group incorporation date",
+                  "Operating for more than 2 years", "Canadian-linked business model (flows not mainly UK / EEA)",
+                  "RPAA registration (Bank of Canada)"]
+CANADA_TABS = ("Canada (FI)", "Canada (Digital Assets)")
+RPAA_TEXT = {"PSP registered": "Yes - registered PSP", "PSP applied": "In progress - application under review",
+             "PSP refused": "No - application refused", "PSP revoked": "No - registration revoked",
+             "PSP application withdrawn": "No - application withdrawn"}
+TO_CONFIRM_STAFF = "To confirm - not in any public register"
+TO_CONFIRM_FLOWS = "To confirm - not in any public register"
 
 
 def tokens(name: str) -> list:
@@ -179,8 +178,8 @@ def _site_names(session, url: str, wanted: list, cache: dict, deadline: float) -
     return found
 
 
-def build(records: list, data_dir, session, today: dt.date | None = None, minutes: float = 4) -> dict:
-    from .model import segments_of
+def annotate(records: list, data_dir, session, today: dt.date | None = None, minutes: float = 6) -> dict:
+    """Set r["ca_screen"] (values for SCREEN_COLUMNS) on every active FINTRAC MSB. Returns counts."""
     today = today or dt.date.today()
     cutoff = today - dt.timedelta(days=730)
     path = data_dir / "state" / "canada_shortlist.json"
@@ -192,19 +191,21 @@ def build(records: list, data_dir, session, today: dt.date | None = None, minute
         cache = {"_month": today.strftime("%Y-%m")}       # look everything up again each month
     deadline = time.monotonic() + minutes * 60
     idx = licensed_index(records)
-    tabs = {seg: [] for seg in ("FI", "Digital Assets")}
+    counts = {"screened": 0, "uk_eea_confirmed": 0, "uk_eea_possible": 0}
     for r in records:
         ex = r.get("extra") or {}
-        if r.get("source") != "fintrac" or not r.get("active") or r.get("licence_type") != "MSB":
+        if r.get("source") != "fintrac" or not r.get("active"):
             continue
-        rpaa = RPAA_OK.get(r.get("psp_status", ""))
-        address = str(ex.get("address", ""))
-        if not rpaa or "CANADA" not in address.upper():
-            continue
+        counts["screened"] += 1
+        address = str(ex.get("address", "")).strip()
+        if r.get("licence_type") != "MSB":
+            office = f"No - foreign MSB ({address or 'no address'})"
+        elif "CANADA" in address.upper():
+            office = f"Yes - {address}"
+        else:
+            office = f"No - address not in Canada ({address or 'none given'})"
+        rpaa = RPAA_TEXT.get(r.get("psp_status", ""), "No - no registration or application")
         group = group_entities(r, idx)
-        if not group:
-            continue
-        # operating history
         dates = []
         d = _date(r.get("status_date"))
         if d:
@@ -213,53 +214,54 @@ def build(records: list, data_dir, session, today: dt.date | None = None, minute
             d = _date(g.get("status_date"))
             if d:
                 dates.append((d, f"{g.get('name')} licence date"))
-        incorporations, evidence = [], []
-        g_msb = _gleif(session, r.get("name", ""), cache, deadline) if session else None
-        gl = {}
-        for nm in [r.get("name", "")] + [g.get("name", "") for _, g in group]:
-            info = (g_msb if nm == r.get("name", "") else _gleif(session, nm, cache, deadline)) if session else None
-            gl[nm] = info or {}
-            d = _date((info or {}).get("created"))
-            if d:
-                incorporations.append((d, nm))
-                dates.append((d, f"{nm} incorporated (GLEIF)"))
-        # how the Canadian MSB is tied to the UK/EEA firm, strongest first
-        mine = (g_msb or {})
-        for _, g in group:
-            other = gl.get(g.get("name", "")) or {}
-            if mine.get("lei") and other.get("lei") and (
-                    (mine.get("parent") and mine.get("parent") in (other.get("parent"), other.get("lei")))
-                    or other.get("parent") == mine.get("lei")):
-                evidence.append(f"GLEIF: same group as {g.get('name')} (parent: "
-                                f"{mine.get('parent_name') or other.get('parent_name') or other.get('lei')})")
-            elif r.get("website") and g.get("website") and _domain(r.get("website")) == _domain(g.get("website")):
-                evidence.append(f"Same website as {g.get('name')} ({_domain(r.get('website'))})")
-        if not evidence and session:
-            named = _site_names(session, r.get("website", ""), [g.get("name", "") for _, g in group], cache, deadline)
-            evidence += [f"Its website names {n}" for n in named]
-        link = "; ".join(dict.fromkeys(evidence)) or "Same name / brand only - group link not confirmed"
-        if not dates or min(dates)[0] > cutoff:
-            continue
-        since, basis = min(dates)
-        inc = min(incorporations) if incorporations else None
+        incorporations, evidence, gl = [], [], {}
+        if group and session:
+            g_msb = _gleif(session, r.get("name", ""), cache, deadline)
+            for nm in [r.get("name", "")] + [g.get("name", "") for _, g in group]:
+                info = g_msb if nm == r.get("name", "") else _gleif(session, nm, cache, deadline)
+                gl[nm] = info or {}
+                d = _date((info or {}).get("created"))
+                if d:
+                    incorporations.append((d, nm))
+                    dates.append((d, f"{nm} incorporated (GLEIF)"))
+            mine = g_msb or {}
+            for _, g in group:
+                other = gl.get(g.get("name", "")) or {}
+                if mine.get("lei") and other.get("lei") and (
+                        (mine.get("parent") and mine.get("parent") in (other.get("parent"), other.get("lei")))
+                        or other.get("parent") == mine.get("lei")):
+                    evidence.append(f"GLEIF: same group as {g.get('name')} (parent: "
+                                    f"{mine.get('parent_name') or other.get('parent_name') or other.get('lei')})")
+                elif r.get("website") and g.get("website") and _domain(r.get("website")) == _domain(g.get("website")):
+                    evidence.append(f"same website as {g.get('name')} ({_domain(r.get('website'))})")
+            if not evidence:
+                named = _site_names(session, r.get("website", ""), [g.get("name", "") for _, g in group],
+                                    cache, deadline)
+                evidence += [f"its website names {n}" for n in named]
         ents = "; ".join(sorted({f"{g.get('name')} ({g.get('jurisdiction')})" for _, g in group}))
+        if not group:
+            uk_eea = "No - none found on the UK / EEA registers"
+        elif evidence:
+            uk_eea = f"Yes - {ents} [{'; '.join(dict.fromkeys(evidence))}]"
+            counts["uk_eea_confirmed"] += 1
+        else:
+            uk_eea = f"Possible - same name only, group link not confirmed: {ents}"
+            counts["uk_eea_possible"] += 1
         lics = "; ".join(sorted({f"{g.get('jurisdiction')}: {g.get('licence_type')} - {g.get('regulator', '')}"
                                  .rstrip(" -") for _, g in group}))
-        via = "; ".join(sorted({f"'{n}' matches {g.get('name')}" for n, g in group}))
-        row = [r.get("name", ""), ex.get("other_names", ""), r.get("reference", ""), r.get("services", ""),
-               address, TO_CONFIRM_STAFF, ents, lics,
-               f"{inc[0].isoformat()} ({inc[1]})" if inc else "Not found in GLEIF",
-               f"Yes - since {since.isoformat()} ({basis})", TO_CONFIRM_FLOWS, rpaa,
-               ex.get("incorporated_in", ""), r.get("website", ""), r.get("email", ""), r.get("flag", ""),
-               r.get("flag_reason", ""), link, f"Same brand: {via}"]
-        for seg in segments_of(r):
-            if seg in tabs:
-                tabs[seg].append(row)
+        inc = min(incorporations) if incorporations else None
+        if dates:
+            since, basis = min(dates)
+            history = (f"Yes - since {since.isoformat()} ({basis})" if since <= cutoff
+                       else f"Not shown - earliest date found {since.isoformat()} ({basis})")
+        else:
+            history = "Unknown - no date found"
+        r["ca_screen"] = [office, TO_CONFIRM_STAFF, uk_eea, lics,
+                          f"{inc[0].isoformat()} ({inc[1]}, GLEIF)" if inc else ("Not found in GLEIF" if group else ""),
+                          history, TO_CONFIRM_FLOWS, rpaa]
     try:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(cache, indent=0, sort_keys=True), encoding="utf-8")
     except Exception:
         pass
-    weak = "Same name / brand only"
-    return {TITLE.format(seg=seg): [COLUMNS] + sorted(rows, key=lambda x: (x[-2].startswith(weak), x[0].lower()))
-            for seg, rows in tabs.items()}
+    return counts

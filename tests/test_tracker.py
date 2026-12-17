@@ -2439,34 +2439,38 @@ def test_gleif_sister_companies_skip_conglomerates(monkeypatch):
     assert not [o for o in flags.gleif_related(None, "Reap Technologies Ltd", pause=0) if o[1].startswith("sibling")]
 
 
-def test_canada_msb_shortlist_filters(tmp_path):
+def test_canada_msb_screening_columns(tmp_path):
     import datetime as dt
     from regtracker import canada_shortlist as cs
+    from regtracker.sheets import build_tabs
 
     def msb(ref, name, psp="PSP registered", lic="MSB", reg="2015-01-01", services="Foreign exchange dealing",
-            address="1 KING ST,TORONTO,ONTARIO,CANADA", other=""):
+            address="1 KING ST,TORONTO,ONTARIO,CANADA"):
         return {"source": "fintrac", "active": True, "licence_type": lic, "name": name, "reference": ref,
-                "psp_status": psp, "status_date": reg, "services": services, "jurisdiction": "CA",
-                "extra": {"address": address, "other_names": other}}
+                "psp_status": psp, "status_date": reg, "services": services, "jurisdiction": "CA", "key": f"fintrac:{ref}",
+                "extra": {"address": address, "other_names": ""}}
     uk = {"source": "fca", "jurisdiction": "GB", "active": True, "name": "Wise Payments Limited", "key": "fca:1",
-          "licence_type": "Authorised EMI", "regulator": "FCA", "status_date": "2011-04-29"}
+          "licence_type": "Authorised EMI", "regulator": "FCA", "status_date": "2011-04-29",
+          "website": "https://wise.com"}
     pl = {"source": "eba", "jurisdiction": "PL", "active": True, "name": "Kantor Polski S.A.", "key": "eba:2",
           "licence_type": "Payment institution", "status_date": "2012-01-01"}
-    recs = [uk, pl,
-            msb("M1", "WISE PAYMENTS CANADA INC."),
-            msb("M2", "KANTOR LIMITED"),                                   # 'Kantor' alone is not the same brand
-            msb("M3", "WISE PAYMENTS CANADA INC.", psp="No PSP registration or application"),
-            msb("M4", "WISE PAYMENTS CANADA INC.", lic="Foreign MSB"),
-            msb("M5", "WISE PAYMENTS CANADA INC.", services="Dealing in virtual currencies")]
-    tabs = cs.build(recs, tmp_path, None, today=dt.date(2026, 12, 17))
-    fi, da = tabs["Canada MSB shortlist (FI)"], tabs["Canada MSB shortlist (Digital Assets)"]
-    assert [r[2] for r in fi[1:]][0] == "M1" and [r[2] for r in da[1:]] == ["M5"]
-    assert not {"M2", "M3", "M4"} & {r[2] for r in fi[1:] + da[1:]}
-    row = dict(zip(fi[0], fi[1]))
-    assert row["UK / EEA licensed group entity (mandatory)"] == "Wise Payments Limited (GB)"
-    assert row["Operating for more than 2 years"].startswith("Yes - since 2011-04-29")
-    assert row["RPAA registration (Bank of Canada)"].startswith("Registered PSP")
-    assert row["Active staff / 10+ full-time employees"].startswith("Not in any public register")
-    # too young: everything after the two-year cut-off
-    young = [dict(uk, status_date="2026-01-01"), msb("M6", "WISE PAYMENTS CANADA INC.", reg="2026-03-01")]
-    assert len(cs.build(young, tmp_path, None, today=dt.date(2026, 12, 17))["Canada MSB shortlist (FI)"]) == 1
+    wise = dict(msb("M1", "WISE PAYMENTS CANADA INC."), website="www.wise.com")
+    recs = [uk, pl, wise, msb("M2", "KANTOR LIMITED"),
+            msb("M3", "NEW REMIT CANADA INC.", psp="PSP applied", reg="2026-03-01"),
+            msb("M4", "WISE PAYMENTS CANADA INC.", lic="Foreign MSB", address="LONDON, UNITED KINGDOM")]
+    counts = cs.annotate(recs, tmp_path, object(), today=dt.date(2026, 12, 17), minutes=0)
+    assert counts["screened"] == 4
+    col = dict(zip(cs.SCREEN_COLUMNS, wise["ca_screen"]))
+    assert col["Canadian office (FINTRAC address)"].startswith("Yes - 1 KING ST")
+    assert col["UK / EEA licensed group entity (mandatory)"].startswith("Yes - Wise Payments Limited (GB) [same website")
+    assert col["Operating for more than 2 years"].startswith("Yes - since 2011-04-29")
+    assert col["RPAA registration (Bank of Canada)"] == "Yes - registered PSP"
+    assert col["Active staff / 10+ full-time employees"].startswith("To confirm")
+    assert recs[3]["ca_screen"][2].startswith("No - none found")          # 'Kantor' is not the same brand
+    assert recs[4]["ca_screen"][5].startswith("Not shown - earliest date found 2026-03-01")
+    assert recs[4]["ca_screen"][7].startswith("In progress")
+    assert recs[5]["ca_screen"][0].startswith("No - foreign MSB")
+    tabs = build_tabs([r for r in recs if r["source"] == "fintrac"], [], {"finished": ""})
+    fi = tabs["Canada (FI)"]
+    assert fi[0][-len(cs.SCREEN_COLUMNS):] == cs.SCREEN_COLUMNS
+    assert all(len(row) == len(fi[0]) for row in fi)

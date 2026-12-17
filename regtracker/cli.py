@@ -499,13 +499,11 @@ def cmd_run(args, cfg, data_dir) -> int:
             if any(r.get("source") == "fintrac" for r in records):
                 try:
                     from . import canada_shortlist
-                    short = canada_shortlist.build(records, data_dir, ctx.session,
-                                                   minutes=float(cfg.get("canada_shortlist_minutes", 6)))
-                    extra.update(short)
-                    log.info("Canada MSB shortlists: %s", {k: len(v) - 1 for k, v in short.items()})
+                    log.info("Canada MSB screening columns: %s", canada_shortlist.annotate(
+                        records, data_dir, ctx.session, minutes=float(cfg.get("canada_screening_minutes", 6))))
                 except Exception as e:
-                    warnings.append(f"Canada MSB shortlist not built: {e}")
-                    log.warning("Canada MSB shortlist not built: %s", e)
+                    warnings.append(f"Canada MSB screening columns not filled: {e}")
+                    log.warning("Canada MSB screening columns not filled: %s", e)
             web_search = ctx.source_config("igm_acceptance_affiliates").get("web_search")
             if web_search:
                 from .sources.affiliate_web import search_tabs
