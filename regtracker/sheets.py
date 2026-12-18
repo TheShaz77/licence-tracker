@@ -185,6 +185,9 @@ def build_tabs(records: list, change_rows: list, run_info: dict, per_country: bo
             by_tab[cfd_tab(r.get("jurisdiction", ""), vertical)].append(row(r))
         for title in sorted(by_tab):
             tabs[title] = [vheader] + by_tab[title]
+    if verticals["Affiliates"]:
+        from .affiliate_contacts import append_contacts, load_contacts
+        append_contacts(tabs, [r for r in records if vertical_of(r) == "Affiliates"], load_contacts())
     validate_tabs(records, tabs, per_country)
     return tabs
 
@@ -275,7 +278,7 @@ def _is_mark(fmt: dict) -> bool:
     return False
 
 
-KEY_HEADERS = ("Jurisdiction", "Country", "Regulator", "Firm name")
+KEY_HEADERS = ("Jurisdiction", "Country", "Regulator", "Firm name", "Country / market", "Affiliate")
 
 
 def _key_cols(header: list) -> list:
@@ -304,7 +307,7 @@ def read_marks(sh, titles: list) -> dict:
                 out[title] = marks
                 continue
             cols = _key_cols([c.get("formattedValue", "") for c in rows[0]])
-            if "Firm name" not in [c.get("formattedValue", "") for c in rows[0]]:
+            if not {"Firm name", "Affiliate"}.intersection(c.get("formattedValue", "") for c in rows[0]):
                 continue                                  # not a list of firms
             for cells in rows[1:]:
                 fmt = next((c.get("userEnteredFormat") for c in cells if _is_mark(c.get("userEnteredFormat"))), None)
@@ -367,7 +370,8 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
         if marks_file is not None:
             os.makedirs(os.path.dirname(str(marks_file)) or ".", exist_ok=True)
             with open(marks_file, "w") as fh:
-                json.dump({t: m for t, m in marks.items() if m}, fh, indent=1, sort_keys=True)
+                json.dump({t: m for t, m in marks.items() if m and t != "Affiliate decision-makers"},
+                          fh, indent=1, sort_keys=True)
         log.info("Hand-made row marks found: %d", sum(len(m) for m in marks.values()))
     except Exception as e:
         log.warning("Could not read hand-made row marks (they are re-applied from the saved copy): %s", e)
