@@ -69,7 +69,7 @@
  "BM (CFD)": {
   "CMC Markets Bermuda Limited - BMA investment business licence": "HTTP 403",
   "IG International Limited - BMA investment business licence": "ok: 1 firms",
-  "date": "2026-12-17"
+  "date": "2026-12-18"
  },
  "BN": {
   "BDCB list of licensees (banks, finance companies, payment system operators, money changers, remitters)": "ok: 54 firms from 15 pages",
@@ -77,7 +77,7 @@
  },
  "BR (iGaming)": {
   "Brazil - companies authorised for fixed-odds betting and online games (SPA)": "ok: 76 firms",
-  "date": "2026-12-17"
+  "date": "2026-12-18"
  },
  "BS": {
   "CBOB supervised institutions - banks": "ok: 35 firms",
@@ -192,7 +192,7 @@
  },
  "ES (iGaming)": {
   "Spain - DGOJ licensed gambling operators": "ok: 77 firms from 30 pages",
-  "date": "2026-12-17"
+  "date": "2026-12-18"
  },
  "ET": {
   "NBE banks": "ok: 33 firms",
@@ -219,8 +219,8 @@
   "date": "2026-12-18"
  },
  "GE": {
-  "NBG register of payment service providers": "file link not found: no link matching 'list-of-psps-eng.*\\\\.xlsx$' on https://nbg.gov.ge/gw/api/ct/paymentsystem/providers/content/details",
-  "NBG register of virtual asset service providers (VASPs)": "file link not found: no link matching 'vasps-eng-[^/]*\\\\.xlsx' on https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps",
+  "NBG register of payment service providers": "ok: 41 firms",
+  "NBG register of virtual asset service providers (VASPs)": "ok: 45 firms",
   "date": "2026-12-18"
  },
  "GG": {
@@ -643,8 +643,8 @@
   "date": "2026-12-18"
  },
  "OM": {
-  "CBO licensed banks": "read failed: no firms matched",
-  "CBO money exchange companies": "read failed: no firms matched",
+  "CBO licensed banks": "ok: 21 firms",
+  "CBO money exchange companies": "ok: 16 firms",
   "date": "2026-12-18"
  },
  "PE": {
@@ -732,7 +732,7 @@
   "date": "2026-11-18"
  },
  "TO": {
-  "NRBT licensed financial institutions (banks and foreign exchange dealers)": "timeout (connect)",
+  "NRBT licensed financial institutions (banks and foreign exchange dealers)": "ok: 19 firms",
   "date": "2026-12-18"
  },
  "TR": {
