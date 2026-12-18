@@ -1,19 +1,19 @@
 url: https://cbo.gov.om/Pages/LicensedBanks.aspx
-bytes: 0  starts: b''
+bytes: 33  starts: b'An unexp'
 error: RuntimeError('no firms matched')
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
 data rows: 0  kept: 0
 type values: []
 first lines:
-''
+'An unexpected error has occurred.'
 
 url: https://cbo.gov.om/Pages/MoneyExchangeCompanies.aspx
-bytes: 0  starts: b''
+bytes: 33  starts: b'An unexp'
 error: RuntimeError('no firms matched')
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
 data rows: 0  kept: 0
 type values: []
 first lines:
-''
+'An unexpected error has occurred.'

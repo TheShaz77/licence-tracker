@@ -1,5 +1,5 @@
 url: https://www.eightcap.com/en/traders/about-us/
-bytes: 262140  starts: b'<!DOCTYP'
+bytes: 262303  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -10,7 +10,7 @@ first lines:
 '</p></div></div><div class="flex flex-col h-full fg-border-subtle border-t pt-2xl gap-3xl"><div class="flex flex-col gap-3xl xl:pr-5xl items-baseline flex-1"><p class="typography-label-md text-lg fg-text-default-black">FCA</p><p class="typography-body-md flex-1 overflow-hidden fg-text-default-black"'
 
 url: https://www.axi.com/au
-bytes: 760459  starts: b'<!DOCTYP'
+bytes: 760558  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -20,7 +20,7 @@ first lines:
 '<!DOCTYPE html><html data-dpl-id="e77acf089b200fde38bb833c5c84648e87472d96" lang="en-AU" dir="ltr" class="light group/html font_variable__SvpZj font_variable__omlP2 __variable_f5c400" data-design-system="v2" data-page-type="axi-main" data-scroll-behavior="smooth"><head><meta charSet="utf-8"/><link r'
 
 url: https://gleneagle.com.au/
-bytes: 272876  starts: b'<!doctyp'
+bytes: 272925  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -37,21 +37,21 @@ first lines:
 ''
 
 url: https://www.kcmtradeplus.com.au/
-bytes: 65955  starts: b'<!DOCTYP'
+bytes: 314232  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><!-- Last Published: Fri Dec 04 2026 12:33:50 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.kcmtradeplus.com.au" data-wf-page="63b788a9dc31a7f2cb834a70" data-wf-site="63b788a9dc31a7c8a0834a71" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.web'
-'<script>'
-'  var _paq = window._paq = window._paq || [];'
-'  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */'
-'  _paq.push(["setDoNotTrack", true]);'
-"  _paq.push(['trackPageView']);"
-"  _paq.push(['enableLinkTracking']);"
-'  (function() {'
+'<!DOCTYPE html><!-- Last Published: Fri Dec 18 2026 02:37:01 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.kcmtradeplus.com.au" data-wf-page="6aded42d7b7f265b0aff3014" data-wf-site="6aded42d7b7f265b0aff304d" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.web'
+'<meta name="google-site-verification" content="NOL6bMFl-GUcefyXfJXoA_FMs-02OfPh3j8idTBVvR8" />'
+'<meta name="google-site-verification" content="wTgioFzBEhpawQCuqDyV5l7o6vUuhy3YEtIKcrRizTQ" />'
+'<meta name="theme-color" content="#171e38" />'
+'<meta name="theme-color" content="#171e38" media="(prefers-color-scheme: light)" />'
+'<meta name="theme-color" content="#171e38" media="(prefers-color-scheme: dark)" />'
+'<meta name="msapplication-TileColor" content="#171e38" />'
+'<meta name="msapplication-navbutton-color" content="#171e38" />'
 
 url: https://multibank.exchange/en/about/regulations
 bytes: 174556  starts: b'<!DOCTYP'
@@ -63,7 +63,7 @@ type values: [('', 1)]
 first lines:
 '<!DOCTYPE html><html lang="en" dir="ltr" class="dwYJqa_variable"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2" as="font" crossorigin="" type="font/woff2"/><link'
 '$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentN'
-'<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement(\'script\');d.innerHTML="window.__CF$cv$params={r:\'a6b1223e8d656e10\',t:\'MTc5NzQ2MDIzOQ==\'};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new '
+'</body></html>'
 
 url: https://www.mitrade.com/en
 bytes: 149416  starts: b'<!DOCTYP'
@@ -83,7 +83,7 @@ first lines:
 '<path d="M5 18H19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
 
 url: https://pepperstone.com/en-au
-bytes: 449283  starts: b'<!DOCTYP'
+bytes: 437577  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -111,7 +111,7 @@ first lines:
 '</body></html>'
 
 url: https://www.zeromarkets.com/
-bytes: 546941  starts: b'<!DOCTYP'
+bytes: 547485  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -178,6 +178,23 @@ first lines:
 ''
 ''
 
+url: https://www.interactivebrokers.com.au/en/home.php
+bytes: 216069  starts: b'\n<!DOCTY'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+''
+'<!DOCTYPE html>'
+'<html dir="ltr" lang="en" data-theme="light">'
+'<head>'
+'<title>Home | Interactive Brokers Australia Pty. Ltd.</title>'
+'<meta charset="utf-8">'
+'<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">'
+'<meta name="description" content="Leading online trading solutions for traders, investors and advisors, with direct global access to stocks, options, futures, currencies and bonds. Transparent, low commissions and financing rates and support for best execution.">'
+
 url: https://advancedmarkets.com/company/
 bytes: 142043  starts: b'<!doctyp'
 error: None
@@ -213,21 +230,21 @@ first lines:
 "\t\tw[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],"
 
 url: https://capital.com/en-au
-bytes: 559567  starts: b'<!DOCTYP'
+bytes: 544845  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><html class="DHVbqa_html _3SJCXq_variable" dir="ltr" lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover"/><link rel="preload" as="image" href="https://static.capital.com/capital-v1-7-0/apps/cap'
-'    <script nonce="g9tCWDImAGgLCXsPTULb4w==">'
-'      (()=>{let a,b=(a=globalThis,a.__headerHeightInjectionState??={mutationObserver:null,observedHeader:null,previousHeaderHeight:0,resizeObserver:null},a.__headerHeightInjectionState),c=()=>{let a=document.getElementById("header");if(!a)return;let{height:c}=a.getBoundingClientRect();if(c>0){b.prev'
-'    </script>'
-'  </div><div class="MyiUmG_mainContent"><div class="ibKxCq_mbXl componentsContainer"><div class="fQqZ4a_container"><div class="hBvola_stack"><div class="hBvola_regulationVideoSticky"><section class="aFTfha_container kwzt4G_viewportWrapper"><div class="aFTfha_content kwzt4G_container"><div class="kwz'
-'</div></div></div></div><div class="hBvola_marketLayer"><section class="aFTfha_container aFTfha_bordered crfj1a_viewportWrapper"><picture class="PLDmOa_common ViX1fq_background"><img alt="MarketsFeature background" class="PLDmOa_fillParent" height="1083" loading="lazy" sizes="(min-width: 768px) 1920'
-'</div><div class="TIvQXW_links ibKxCq_showXs"><div class="gHaUCW_grid mBJYLW_root gHaUCW_gXs gHaUCW_inline"><a aria-label="App Store" class="eJGhtW_btnStore js-analyticsClick" data-type="home_platforms_Ios" href="https://capitalcom.onelink.me/700515151" rel="noopener noreferrer nofollow" target="_bl'
-'</div></li><li class="sGznxW_costHighlight"><h3 class="_3rItvW_text _3rItvW_sub _3rItvW_primary">No deposit or withdrawal fees</h3><div class="sGznxW_costHighlightDescription"><p>Trusted payments. Bank transfers, cards, digital wallets.</p>'
+'<!DOCTYPE html><html class="DHVbqa_html _3SJCXq_variable" dir="ltr" lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover"/><link rel="preload" as="image" href="https://static.capital.com/capital-v1-8-0/apps/cap'
+'(function () {'
+'  try {'
+'    var requestId = (function(n,f){var m=document.cookie.match(\'(^|; )\'+n+\'=([^;]*)\');return m&&m[2]?m[2]:f})("__cp_requestId","");'
+'    if (!requestId) return;'
+'    window["__cpDocumentRequestId"] = requestId;'
+'    sessionStorage.setItem("requestId", JSON.stringify(requestId));'
+'  } catch (error) {}'
 
 url: https://www.ebc.com/about-us/
 bytes: 84202  starts: b'"<!DOCTY'
@@ -240,7 +257,7 @@ first lines:
 '"<!DOCTYPE html>\\n<html lang=\\"en\\" data-fitter data-theme=\\"light\\" data-about-us-locale=\\"en\\">\\n  <head>\\n    <title>EBC Official Website | EBC Company Profile | EBC Financial Group<\\/title>\\n    <meta charset=\\"utf-8\\" \\/>\\n    <meta name=\\"viewport\\" content=\\"width=device-width, initial-scale='
 
 url: https://fusionmarkets.com/About-us/Who-we-are
-bytes: 684536  starts: b'<!DOCTYP'
+bytes: 684514  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -264,7 +281,7 @@ headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Wed Dec 16 2026 05:36:42 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.gomarkets.com" data-wf-page="6837a11fe2ddd352d8d73e11" data-wf-site="67d8fdfb81394c638e27c6c5" data-wf-intelli'
+'<!DOCTYPE html><!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Thu Dec 17 2026 01:57:25 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.gomarkets.com" data-wf-page="6837a11fe2ddd352d8d73e11" data-wf-site="67d8fdfb81394c638e27c6c5" data-wf-intelli'
 '(function(g,e,o,t,a,r,ge,tl,y,s){'
 'g.getElementsByTagName(o)[0].insertAdjacentHTML(\'afterbegin\',\'<style id="georedirect1760922765987style">body{opacity:0.0 !important;}</style>\');'
 "s=function(){g.getElementById('georedirect1760922765987style').innerHTML='body{opacity:1.0 !important;}';};"
@@ -272,3 +289,20 @@ first lines:
 "y.src='https://g10498469755.co/gr?id=-ObzAFaxdzsCWDPE8Qa6&refurl='+g.referrer+'&winurl='+encodeURIComponent(window.location);"
 't.parentNode.insertBefore(y,t);y.onerror=function(){s()};'
 'georedirect1760922765987loaded=function(redirect){var to=0;if(redirect){to=5000};'
+
+url: https://www.ig.com/au
+bytes: 773757  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<!--[if IE 10]><html class="ie10 nojs" lang="en-AU" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#" xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml">'
+'<![endif]-->'
+'<!--[if gt IE 10]><!-->'
+'<html class="gtie10 nojs" lang="en-AU" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#" xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml">'
+'<!--<![endif]--> <head> <meta charset="utf-8"/>'
+'<title>IG Australia – CFD and Share Trading Platform | IG AU</title>'
+'<meta name="description" class="swiftype" data-type="string" content="Trade over 18,000 markets with a CFD account, including shares, forex, indices, commodities, options, and more. "/>'
