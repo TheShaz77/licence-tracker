@@ -1,10 +1,10 @@
 url: https://www.vara.ae/en/licenses-and-register/public-register/
-bytes: 782858  starts: b'<!DOCTYP'
+bytes: 786484  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'VASP Name', 'type': 'Licence Type', 'id': 'Reference', 'lei': None, 'city': None, 'date': 'Licence Issued', 'status': 'Status', 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['VASP Name', 'Licence Type', 'Reference', 'Licensed Activities', 'Licence Issued', 'Status', 'CMA Registration Number']
-data rows: 64  kept: 64
-type values: [('VASP Licence', 64)]
+data rows: 65  kept: 65
+type values: [('VASP Licence', 65)]
 first lines:
 '<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charSet="utf-8"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/><meta name="generator" content="Gatsby 4.25.6"/><meta data-react-helmet="true" name="desc'
 '        px-[60px] transition-all duration-300 lg:flex 2xl:px-[100px] translate-y-0 bg-transparent"><div class="flex items-end" style="opacity:0;transform:translateY(20px) translateZ(0)"><a aria-label="Virtual Assets Regulatory Authority" href="/en/"><svg class="max-w-[75%]" width="200px" height="64p'
@@ -15,12 +15,12 @@ first lines:
 '      .st1 {'
 '        fill: #ba9248;'
 
-url: https://www.centralbank.ae/media/ffco0wgo/cb-register-oct-2026.pdf
-bytes: 623765  starts: b'%PDF-1.6'
+url: https://www.centralbank.ae/media/jzwdqulb/cb-register-nov-2026.pdf
+bytes: 625200  starts: b'%PDF-1.6'
 error: None
 columns used: {'name': 'Institution Name', 'type': 'License Type', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'Head office', 'end': None, 'exclude': None, 'require': None}
 headers: ['No', 'Institution Name', 'License Type', 'License Category', 'Head office', 'Identification Number', 'ﺮﻘﻤﻟا ﻲﺴﯿﺋﺮﻟا', 'ﺔ ﺼﺧﺮﻟا ﺔﺌﻓ', 'عﻮﻧ ﺔ ﺼﺧﺮﻟا', 'ﺔ ﺴﺳﺆﻤﻟا ﻢﺳا', 'ﻢ ﻗﺮﻟا']
 data rows: 346  kept: 240
-type values: [('Exchange Business', 62), ('National Company', 62), ('Representative Office', 53), ('Foreign Bank', 38), ('National Bank', 25), ('National Finance Company', 17), ('License Type', 6), ('', 2), ('Foreign Finance Company', 1)]
+type values: [('National Company', 63), ('Exchange Business', 61), ('Representative Office', 53), ('Foreign Bank', 38), ('National Bank', 25), ('National Finance Company', 17), ('License Type', 6), ('', 2), ('Foreign Finance Company', 1)]
 first lines:
 '(binary)'

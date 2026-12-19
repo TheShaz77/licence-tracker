@@ -1,5 +1,5 @@
 url: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Odeme+Hizmetleri/Elektronik+Para+Kuruluslari
-bytes: 157581  starts: b'<!DOCTYP'
+bytes: 157749  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'Kuruluş Unvanı', 'type': None, 'id': 'Kuruluş Kodu', 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['Sıra', 'Kuruluş Kodu', 'Kuruluş Unvanı', "6493 sayılı Kanun'un 12 nci Maddesinin Birinci Fıkrasında Belirtilen Ödeme Hizmetleri", "6493 sayılı Kanun'un 18 inci Maddesinin İkinci Fıkrası"]
@@ -16,7 +16,7 @@ first lines:
 '        <title>TCMB - Elektronik Para Kuruluşları</title>'
 
 url: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Odeme+Hizmetleri/Odeme+Kuruluslari
-bytes: 83307  starts: b'<!DOCTYP'
+bytes: 83475  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'Kuruluş Unvanı', 'type': None, 'id': 'Kuruluş Kodu', 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['Sıra', 'Kuruluş Kodu', 'Kuruluş Unvanı', "6493 sayılı Kanun'un 12 nci Maddesinin Birinci Fıkrasında Belirtilen Ödeme Hizmetleri"]
