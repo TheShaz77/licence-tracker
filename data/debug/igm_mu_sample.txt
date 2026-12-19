@@ -49,16 +49,6 @@ first lines:
 '<head>'
 '    <meta charset="utf-8">'
 
-url: https://corporate.stevenhills.mu/wp-content/uploads/2025/04/STEVENHILLS-FactSheet2-A4.pdf
-bytes: 324212  starts: b'%PDF-1.4'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'website', 'status']
-data rows: 1  kept: 1
-type values: [('', 1)]
-first lines:
-'(binary)'
-
 url: https://gra.govmu.org/gra/?page_id=1382
 bytes: 113461  starts: b'<!DOCTYP'
 error: None
@@ -209,7 +199,7 @@ first lines:
 '<meta name="title" content="SIC | Hospitality and Entertainment Cluster">'
 
 url: https://lexpress.mu/article/350113/bookmakers-course-gra-deboutee-cour
-bytes: 132035  starts: b'<!DOCTYP'
+bytes: 131985  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -222,11 +212,11 @@ first lines:
 '<head>'
 '    <meta charset="utf-8">'
 '    <meta name="viewport" content="width=device-width, initial-scale=1">'
-'    <meta name="csrf-token" content="9cj7ej6n9jmpPFu5DQQI9bzlSAVn5LzAtnMrEtWi">'
+'    <meta name="csrf-token" content="HuZhrvXRhcH6MeQV3ctWoPAjkcKAP7SXk1822B9J">'
 ''
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 277614  starts: b'<!DOCTYP'
+bytes: 277870  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -243,7 +233,7 @@ first lines:
 '<p>À l’appel de l’affaire, la GRA, représentée par l’avouée Saya Ragavoodoo, a déposé un affidavit en réplique à celui des bookmakers déposé le 4 février 2019. Me Jaykar Gujadhur, Senior Attorney, représentant les bookmakers s’est quant à lui référé au cas de Stevebook Ltd v GRA où la GRA avait été '
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 277308  starts: b'<!DOCTYP'
+bytes: 277521  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -260,7 +250,7 @@ first lines:
 '<p>À l’appel de l’affaire, la GRA, représentée par l’avouée Saya Ragavoodoo, a déposé un affidavit en réplique à celui des bookmakers déposé le 4 février 2019. Me Jaykar Gujadhur, Senior Attorney, représentant les bookmakers s’est quant à lui référé au cas de Stevebook Ltd v GRA où la GRA avait été '
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 277308  starts: b'<!DOCTYP'
+bytes: 277521  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']

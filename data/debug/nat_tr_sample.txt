@@ -1,39 +1,5 @@
-url: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Odeme+Hizmetleri/Elektronik+Para+Kuruluslari
-bytes: 157749  starts: b'<!DOCTYP'
-error: None
-columns used: {'name': 'Kuruluş Unvanı', 'type': None, 'id': 'Kuruluş Kodu', 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['Sıra', 'Kuruluş Kodu', 'Kuruluş Unvanı', "6493 sayılı Kanun'un 12 nci Maddesinin Birinci Fıkrasında Belirtilen Ödeme Hizmetleri", "6493 sayılı Kanun'un 18 inci Maddesinin İkinci Fıkrası"]
-data rows: 53  kept: 52
-type values: [('', 52)]
-first lines:
-'<!DOCTYPE html>'
-'<html lang="tr">'
-'<head>'
-'  <meta charset="utf-8">'
-'  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>'
-'   '
-'   '
-'        <title>TCMB - Elektronik Para Kuruluşları</title>'
-
-url: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Odeme+Hizmetleri/Odeme+Kuruluslari
-bytes: 83475  starts: b'<!DOCTYP'
-error: None
-columns used: {'name': 'Kuruluş Unvanı', 'type': None, 'id': 'Kuruluş Kodu', 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['Sıra', 'Kuruluş Kodu', 'Kuruluş Unvanı', "6493 sayılı Kanun'un 12 nci Maddesinin Birinci Fıkrasında Belirtilen Ödeme Hizmetleri"]
-data rows: 21  kept: 20
-type values: [('', 20)]
-first lines:
-'<!DOCTYPE html>'
-'<html lang="tr">'
-'<head>'
-'  <meta charset="utf-8">'
-'  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>'
-'   '
-'   '
-'        <title>TCMB - Ödeme Kuruluşları</title>'
-
 url: https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
-bytes: 35355  starts: b'\n<!docty'
+bytes: 35279  starts: b'\n<!docty'
 error: None
 columns used: {'name': '(guessed) Güncel Ünvan', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['No', 'Güncel Ünvan', 'Eski Ünvan (Varsa)']
@@ -48,20 +14,3 @@ first lines:
 '    <meta charset="utf-8">'
 '    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">'
 '    <meta http-equiv="X-UA-Compatible" content="IE=edge" />'
-
-url: https://www.bddk.org.tr/Kurulus/Liste/77
-bytes: 198490  starts: b'\r\n\r\n<!DO'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': 'website', 'email': None, 'phone': 'phone', 'country': None, 'regulator': None, 'address': 'address', 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'phone', 'address', 'website']
-data rows: 66  kept: 66
-type values: [('', 66)]
-first lines:
-''
-''
-'<!DOCTYPE html>'
-'<html>'
-'<head>'
-'    <meta name="viewport" content="width=device-width" />'
-'    <title>Kuruluş Listesi</title>'
-'    <link rel="shortcut icon" type="image/png" href="/Content/TemplateAssets/layout_images/favicon.ico" />'
