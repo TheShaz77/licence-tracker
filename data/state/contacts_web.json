@@ -472,11 +472,9 @@
 "period": "2025-11-30"
 },
 "ch:00941942": {
-"currency": "GBP",
 "employees": 1,
 "name": "J.P. WALTER LIMITED",
-"period": "2025-03-31",
-"revenue": 2921.0
+"period": "2026-03-31"
 },
 "ch:00943364": {
 "employees": 18,
@@ -1569,7 +1567,7 @@
 "ch:02280991": {
 "employees": 1,
 "name": "PENDLESIDE HOSPICE",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:02298409": {
 "employees": 3,
@@ -1950,6 +1948,11 @@
 "name": "KYTE BROKING LIMITED",
 "period": "2025-03-31",
 "revenue": 128078985.0
+},
+"ch:02786522": {
+"employees": 0,
+"name": "Bury Hospice Trading Limited",
+"period": "2026-03-31"
 },
 "ch:02786964": {
 "employees": 2,
@@ -2801,7 +2804,7 @@
 "ch:03538207": {
 "employees": 0,
 "name": "Dahabshiil Transfer Services Limited",
-"period": "2024-12-31"
+"period": "2025-12-31"
 },
 "ch:03539217": {
 "employees": 0,
@@ -3134,9 +3137,9 @@
 "period": "2025-03-31"
 },
 "ch:03700893": {
-"employees": 12,
+"employees": 10,
 "name": "Sawyer Bros. (Bookmakers) Limited",
-"period": "2025-05-31"
+"period": "2026-03-31"
 },
 "ch:03705152": {
 "employees": 1,
@@ -10754,7 +10757,7 @@
 "ch:06217969": {
 "employees": 0,
 "name": "PHILLIP WILSON LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:06218503": {
 "employees": 0,
@@ -13615,6 +13618,13 @@
 "employees": 8,
 "name": "NESWICK STREET STORES LIMITED",
 "period": "2025-09-30"
+},
+"ch:06987478": {
+"currency": "GBP",
+"employees": 2,
+"name": "Ashberg Limited",
+"period": "2026-08-31",
+"revenue": 192284.0
 },
 "ch:06988909": {
 "employees": 33,
@@ -16907,7 +16917,7 @@
 "ch:07566404": {
 "employees": 0,
 "name": "Ideas Projects Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:07567071": {
 "employees": 5,
@@ -18859,6 +18869,11 @@
 "employees": 0,
 "name": "Green Wings Travels Tourism Limited",
 "period": "2025-04-30"
+},
+"ch:07904245": {
+"employees": 5,
+"name": "HC Terminals Limited",
+"period": "2026-03-31"
 },
 "ch:07904390": {
 "employees": 1,
@@ -30012,6 +30027,11 @@
 "name": "SAMRIGYA CASH &amp; CARRY LTD",
 "period": "2025-06-30"
 },
+"ch:09617701": {
+"employees": 0,
+"name": "ILLIQUIDX LIMITED",
+"period": "2026-03-31"
+},
 "ch:09617947": {
 "employees": 23,
 "name": "KJ JOHAL LTD",
@@ -36539,6 +36559,11 @@
 "name": "THE NATIONAL GAMEKEEPERS' ORGANISATION LIMITED",
 "period": "2025-12-31"
 },
+"ch:10702052": {
+"employees": 3,
+"name": "UK ASIA REMIT LIMITED",
+"period": "2026-03-31"
+},
 "ch:10702131": {
 "employees": 5,
 "name": "Gurprem Ltd",
@@ -38427,6 +38452,11 @@
 "employees": 5,
 "name": "ALEM CASH &amp; CARRY LTD.",
 "period": "2025-07-31"
+},
+"ch:10885918": {
+"employees": 7,
+"name": "Plan2 Holdings Ltd",
+"period": "2026-03-31"
 },
 "ch:10887704": {
 "employees": 6,
@@ -55145,6 +55175,11 @@
 "name": "Smart Forecourt Limited",
 "period": "2025-03-31"
 },
+"ch:12506442": {
+"employees": 4,
+"name": "Bazar Money Transfer Ltd",
+"period": "2026-03-31"
+},
 "ch:12507209": {
 "employees": 3,
 "name": "SWOOSHTRANSFER LTD",
@@ -56542,6 +56577,11 @@
 "employees": 1,
 "name": "Super Fast Trading Ltd",
 "period": "2025-06-30"
+},
+"ch:12660089": {
+"employees": 3,
+"name": "Sterling Investment Management Limited",
+"period": "2026-03-31"
 },
 "ch:12660573": {
 "employees": 6,
@@ -66488,6 +66528,13 @@
 "name": "R CHEEMA CONVENIENCE STORES LTD",
 "period": "2025-12-31"
 },
+"ch:13800256": {
+"currency": "GBP",
+"employees": 3,
+"name": "NORTH ATLANTIC INVESTMENT SERVICES LIMITED",
+"period": "2026-03-31",
+"revenue": 4937334.0
+},
 "ch:13829890": {
 "employees": 1,
 "name": "INSTANT MOBILE FIX LTD",
@@ -74828,10 +74875,10 @@
 },
 "ch:14955733": {
 "currency": "GBP",
-"employees": 3,
+"employees": 2,
 "name": "QSM Asset Management Limited",
-"period": "2025-03-31",
-"revenue": 1244017.0
+"period": "2026-03-31",
+"revenue": 2376775.0
 },
 "ch:14955769": {
 "employees": 4,
@@ -87730,6 +87777,13 @@
 "name": "DG PARTNERS LLP",
 "period": "2026-03-31"
 },
+"ch:OC304213": {
+"currency": "GBP",
+"employees": 4,
+"name": "HARWOOD CAPITAL LLP",
+"period": "2026-03-31",
+"revenue": 839517.0
+},
 "ch:OC307036": {
 "employees": 0,
 "name": "KUVERA CAPITAL PARTNERS LLP",
@@ -88017,6 +88071,13 @@
 "name": "FODENS LLP",
 "period": "2026-03-31"
 },
+"ch:OC421665": {
+"currency": "GBP",
+"employees": 7,
+"name": "HARWOOD PRIVATE CAPITAL LLP",
+"period": "2026-03-31",
+"revenue": 2777618.0
+},
 "ch:OC421679": {
 "employees": 23,
 "name": "ASHGROVE CAPITAL LLP",
@@ -88062,6 +88123,13 @@
 "employees": 0,
 "name": "Favours Inc LLP",
 "period": "2026-03-31"
+},
+"ch:OC431086": {
+"currency": "GBP",
+"employees": 0,
+"name": "East X LLP",
+"period": "2026-03-31",
+"revenue": 29904395.0
 },
 "ch:OC431107": {
 "currency": "USD",
@@ -88173,6 +88241,11 @@
 "ch:OC454162": {
 "employees": 0,
 "name": "SCYLD Capital LLP",
+"period": "2025-12-31"
+},
+"ch:OC454965": {
+"employees": 1,
+"name": "NOVACORE CAPITAL LLP",
 "period": "2025-12-31"
 },
 "ch:OC457099": {
@@ -93676,7 +93749,7 @@
 "name": "RAEBURN CHRISTIE CLARK &amp; WALLACE LLP",
 "period": "2026-03-31"
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-18.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-19.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -93765,6 +93838,7 @@
 "Accounts_Bulk_Data-2026-12-16.zip",
 "Accounts_Bulk_Data-2026-12-17.zip",
 "Accounts_Bulk_Data-2026-12-18.zip",
+"Accounts_Bulk_Data-2026-12-19.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -101415,7 +101489,7 @@
 ]
 },
 "q:Q142199221": {
-"checked": "2026-11-19",
+"checked": "2026-12-19",
 "linkedin": "https://www.linkedin.com/company/csg-forte",
 "parent": "NEC",
 "parent_linkedin": "https://www.linkedin.com/company/nec",
@@ -110896,6 +110970,17 @@
 "parent_linkedin": "",
 "sites": [
 "http://www.oberlandbank.de"
+]
+},
+"q:Q2430761": {
+"checked": "2026-12-19",
+"employees": 440.0,
+"employees_year": "2020",
+"linkedin": "",
+"parent": "",
+"parent_linkedin": "",
+"sites": [
+"http://www.aufbaubank.de"
 ]
 },
 "q:Q24574696": {
@@ -247948,93 +248033,93 @@
 "website": "https://zyvest.com"
 },
 "wd:cc": {
-"AD": "2026-12-18",
-"AE": "2026-12-18",
-"AR": "2026-12-18",
-"AT": "2026-12-18",
-"AU": "2026-12-18",
-"AW": "2026-12-18",
-"BD": "2026-12-18",
-"BE": "2026-12-18",
-"BG": "2026-12-18",
-"BM": "2026-12-18",
-"BN": "2026-12-18",
-"BR": "2026-12-18",
-"BS": "2026-12-18",
-"BZ": "2026-12-18",
-"CA": "2026-12-18",
-"CH": "2026-12-18",
-"CL": "2026-12-18",
-"CO": "2026-12-18",
-"CR": "2026-12-18",
-"CW": "2026-12-18",
-"CY": "2026-12-18",
-"CZ": "2026-12-18",
-"DE": "2026-12-18",
-"DK": "2026-12-18",
-"DO": "2026-12-18",
-"EC": "2026-12-18",
-"EE": "2026-12-18",
-"EG": "2026-12-18",
-"ES": "2026-12-18",
-"ET": "2026-12-18",
-"FI": "2026-12-18",
-"FJ": "2026-12-18",
-"FR": "2026-12-18",
-"GB": "2026-12-18",
-"GE": "2026-12-18",
-"GG": "2026-12-18",
-"GM": "2026-12-18",
-"GR": "2026-12-18",
-"HK": "2026-12-18",
-"HR": "2026-12-18",
-"HU": "2026-12-18",
-"ID": "2026-12-18",
-"IE": "2026-12-18",
-"IM": "2026-12-18",
-"IN": "2026-12-18",
-"IS": "2026-12-18",
-"IT": "2026-12-18",
-"JE": "2026-12-18",
-"KR": "2026-12-18",
-"LI": "2026-12-18",
-"LT": "2026-12-18",
-"LU": "2026-12-18",
-"LV": "2026-12-18",
-"MC": "2026-12-18",
-"MD": "2026-12-18",
-"ME": "2026-12-18",
-"MN": "2026-12-18",
-"MT": "2026-12-18",
-"MU": "2026-12-18",
-"MW": "2026-12-18",
-"MY": "2026-12-18",
-"NA": "2026-12-18",
-"NG": "2026-12-18",
-"NL": "2026-12-18",
-"NO": "2026-12-18",
-"NZ": "2026-12-18",
-"OM": "2026-12-18",
-"PL": "2026-12-18",
-"PT": "2026-12-18",
-"RO": "2026-12-18",
-"RS": "2026-12-18",
-"SC": "2026-12-18",
-"SE": "2026-12-18",
-"SG": "2026-12-18",
-"SI": "2026-12-18",
-"SK": "2026-12-18",
-"SM": "2026-12-18",
-"TC": "2026-12-18",
-"TH": "2026-12-18",
-"TO": "2026-12-18",
-"TR": "2026-12-18",
-"TW": "2026-12-18",
-"US": "2026-12-18",
-"UY": "2026-12-18",
-"VC": "2026-12-18",
-"VG": "2026-12-18",
-"ZA": "2026-12-18"
+"AD": "2026-12-19",
+"AE": "2026-12-19",
+"AR": "2026-12-19",
+"AT": "2026-12-19",
+"AU": "2026-12-19",
+"AW": "2026-12-19",
+"BD": "2026-12-19",
+"BE": "2026-12-19",
+"BG": "2026-12-19",
+"BM": "2026-12-19",
+"BN": "2026-12-19",
+"BR": "2026-12-19",
+"BS": "2026-12-19",
+"BZ": "2026-12-19",
+"CA": "2026-12-19",
+"CH": "2026-12-19",
+"CL": "2026-12-19",
+"CO": "2026-12-19",
+"CR": "2026-12-19",
+"CW": "2026-12-19",
+"CY": "2026-12-19",
+"CZ": "2026-12-19",
+"DE": "2026-12-19",
+"DK": "2026-12-19",
+"DO": "2026-12-19",
+"EC": "2026-12-19",
+"EE": "2026-12-19",
+"EG": "2026-12-19",
+"ES": "2026-12-19",
+"ET": "2026-12-19",
+"FI": "2026-12-19",
+"FJ": "2026-12-19",
+"FR": "2026-12-19",
+"GB": "2026-12-19",
+"GE": "2026-12-19",
+"GG": "2026-12-19",
+"GM": "2026-12-19",
+"GR": "2026-12-19",
+"HK": "2026-12-19",
+"HR": "2026-12-19",
+"HU": "2026-12-19",
+"ID": "2026-12-19",
+"IE": "2026-12-19",
+"IM": "2026-12-19",
+"IN": "2026-12-19",
+"IS": "2026-12-19",
+"IT": "2026-12-19",
+"JE": "2026-12-19",
+"KR": "2026-12-19",
+"LI": "2026-12-19",
+"LT": "2026-12-19",
+"LU": "2026-12-19",
+"LV": "2026-12-19",
+"MC": "2026-12-19",
+"MD": "2026-12-19",
+"ME": "2026-12-19",
+"MN": "2026-12-19",
+"MT": "2026-12-19",
+"MU": "2026-12-19",
+"MW": "2026-12-19",
+"MY": "2026-12-19",
+"NA": "2026-12-19",
+"NG": "2026-12-19",
+"NL": "2026-12-19",
+"NO": "2026-12-19",
+"NZ": "2026-12-19",
+"OM": "2026-12-19",
+"PL": "2026-12-19",
+"PT": "2026-12-19",
+"RO": "2026-12-19",
+"RS": "2026-12-19",
+"SC": "2026-12-19",
+"SE": "2026-12-19",
+"SG": "2026-12-19",
+"SI": "2026-12-19",
+"SK": "2026-12-19",
+"SM": "2026-12-19",
+"TC": "2026-12-19",
+"TH": "2026-12-19",
+"TO": "2026-12-19",
+"TR": "2026-12-19",
+"TW": "2026-12-19",
+"US": "2026-12-19",
+"UY": "2026-12-19",
+"VC": "2026-12-19",
+"VG": "2026-12-19",
+"ZA": "2026-12-19"
 },
 "wd:lei:097900CAKA0000233454": {
 "checked": "2026-12-11",
@@ -249445,7 +249530,7 @@
 "q": ""
 },
 "wd:lei:254900QWGNL1STBZDC19": {
-"checked": "2026-11-19",
+"checked": "2026-12-19",
 "q": ""
 },
 "wd:lei:254900QZKBZPYDJXSB72": {
@@ -262164,6 +262249,7 @@
 "cfd_eu:porschebankromaniasa": "Q12738367",
 "cfd_eu:sberbankmagyarorszgzrtkrenmkdrszvnytrsasg": "Q112049927",
 "cfd_eu:smbcbankinternationalplc": "Q131553718",
+"cfd_eu:thringeraufbaubankanstaltdesffentlichenrechts": "Q2430761",
 "cfd_eu:unicreditbankhungaryzrt": "Q113466669",
 "cfd_eu:unicreditbanksa": "Q4682050",
 "cfd_eu:vistabankromaniasa": "Q12734873",
