@@ -1,5 +1,5 @@
 url: https://cbo.gov.om/Pages/LicensedBanks.aspx
-bytes: 225719  starts: b'\r\n<!DOCT'
+bytes: 225711  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
@@ -16,7 +16,7 @@ first lines:
 '            '
 
 url: https://cbo.gov.om/Pages/MoneyExchangeCompanies.aspx
-bytes: 219013  starts: b'\r\n<!DOCT'
+bytes: 219005  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']

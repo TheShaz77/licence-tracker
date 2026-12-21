@@ -1,29 +1,50 @@
 url: https://cbcg.me/en/core-functions/supervisory-function/banking-system/register-of-banks
-bytes: 244  starts: b'<html><h'
+bytes: 51293  starts: b'<!DOCTYP'
 error: RuntimeError('no firms matched')
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
 data rows: 0  kept: 0
 type values: []
 first lines:
-"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: <6713816920647894948><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+'<!DOCTYPE html>'
+'<html><head>'
+'<meta http-equiv="Pragma" content="no-cache"/>'
+'<meta http-equiv="Expires" content="-1"/>'
+'<meta http-equiv="CacheControl" content="no-cache"/>'
+'<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>'
+'<link rel="shortcut icon" href="data:;base64,iVBORw0KGgo="/>'
+''
 
 url: https://cbcg.me/en/core-functions/payment-system/registers/register-of-payment-institutions
-bytes: 244  starts: b'<html><h'
+bytes: 46673  starts: b'<!DOCTYP'
 error: RuntimeError('no firms matched')
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
 data rows: 0  kept: 0
 type values: []
 first lines:
-"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: <6713816920647912455><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+'<!DOCTYPE html>'
+'<html><head>'
+'<meta http-equiv="Pragma" content="no-cache"/>'
+'<meta http-equiv="Expires" content="-1"/>'
+'<meta http-equiv="CacheControl" content="no-cache"/>'
+'<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>'
+'<link rel="shortcut icon" href="data:;base64,iVBORw0KGgo="/>'
+''
 
 url: https://cbcg.me/en/core-functions/payment-system/registers/register-of-emoney-institutions
-bytes: 244  starts: b'<html><h'
+bytes: 51521  starts: b'<!DOCTYP'
 error: RuntimeError('no firms matched')
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
 data rows: 0  kept: 0
 type values: []
 first lines:
-"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: <6713816920647887710><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+'<!DOCTYPE html>'
+'<html><head>'
+'<meta http-equiv="Pragma" content="no-cache"/>'
+'<meta http-equiv="Expires" content="-1"/>'
+'<meta http-equiv="CacheControl" content="no-cache"/>'
+'<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>'
+'<link rel="shortcut icon" href="data:;base64,iVBORw0KGgo="/>'
+''
