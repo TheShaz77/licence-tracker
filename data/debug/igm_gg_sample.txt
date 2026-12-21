@@ -1,5 +1,5 @@
 url: https://www.gamblingcontrol.org/applications-guidance/egambling-licensees
-bytes: 609789  starts: b'\n<!DOCTY'
+bytes: 610843  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': 'type', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'type']
@@ -16,7 +16,7 @@ first lines:
 '  <meta name="generator" content="Wix.com Website Builder"/>'
 
 url: https://www.gamblingcontrol.org/temporary-egambling-licensees
-bytes: 547058  starts: b'\n<!DOCTY'
+bytes: 543003  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
@@ -33,7 +33,7 @@ first lines:
 '  <meta name="generator" content="Wix.com Website Builder"/>'
 
 url: https://www.gamblingcontrol.org/core-service-provider-associates
-bytes: 547563  starts: b'\n<!DOCTY'
+bytes: 551644  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
@@ -50,7 +50,7 @@ first lines:
 '  <meta name="generator" content="Wix.com Website Builder"/>'
 
 url: https://www.gamblingcontrol.org/category-1-and-2-associate-certificates
-bytes: 568384  starts: b'\n<!DOCTY'
+bytes: 568218  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']

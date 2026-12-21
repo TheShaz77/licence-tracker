@@ -21,7 +21,7 @@
   "BCRA aggregators": "ok: 99 firms",
   "BCRA collection services": "ok: 24 firms",
   "BCRA homepage": "disabled: discovery probe (current jurisdictions/data only)",
-  "BCRA payment account providers": "ok: 242 firms",
+  "BCRA payment account providers": "ok: 244 firms",
   "BCRA payment initiators": "ok: 5 firms",
   "CNV register of virtual asset service providers (PSAV)": "ok: 83 firms",
   "date": "2026-12-21"
@@ -107,7 +107,7 @@
   "Kahnawake casino software provider authorizations": "ok: 2 firms",
   "Kahnawake client provider authorizations (operators and their sites)": "ok: 52 firms",
   "Ontario registered internet gaming operators (probe)": "disabled: discovery probe (current jurisdictions/data only)",
-  "date": "2026-12-20"
+  "date": "2026-12-21"
  },
  "CH (CFD)": {
   "FINMA securities firms": "ok: 76 firms",
@@ -156,7 +156,7 @@
  },
  "CY (CFD)": {
   "Cyprus Investment Firms (CIFs) - ESMA register, as reported by CySEC": "ok: 309 firms",
-  "date": "2026-12-20"
+  "date": "2026-12-21"
  },
  "DE (iGaming)": {
   "Germany - GGL whitelist (online sports betting, slots, poker, casino)": "ok: 62 firms",
@@ -203,7 +203,7 @@
  },
  "EU (CFD)": {
   "ESMA register - investment firms dealing on own account (all EEA)": "ok: 2736 firms",
-  "date": "2026-12-20"
+  "date": "2026-12-21"
  },
  "FJ": {
   "RBF licensed institutions (banks, credit institutions, FX dealers, PSPs)": "ok: 22 firms",
@@ -216,7 +216,7 @@
  },
  "GB (iGaming)": {
   "UKGC register - remote and B2B gambling licences": "ok: 2332 firms",
-  "date": "2026-12-20"
+  "date": "2026-12-21"
  },
  "GE": {
   "NBG register of payment service providers": "ok: 41 firms",
@@ -237,7 +237,7 @@
   "Alderney core service provider associates": "ok: 3 firms",
   "Alderney eGambling licensees": "ok: 20 firms",
   "Alderney temporary eGambling licensees": "register is empty (the regulator lists no firms of this type)",
-  "date": "2026-12-20"
+  "date": "2026-12-21"
  },
  "GI (iGaming)": {
   "Gibraltar licence holders (B2C, B2B, support services)": "disconnected",

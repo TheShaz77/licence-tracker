@@ -730,6 +730,15 @@
     "website": "https://bonusscout.com/"
   },
   {
+    "name": "US FreeSlots",
+    "listing": "https://dash2.affpapa.com/profile/2c976eda-4b06-4d2f-b492-b8545187b7e3",
+    "markets": [
+      "US"
+    ],
+    "domain": "usfreeslots.com",
+    "website": "http://usfreeslots.com"
+  },
+  {
     "name": "George De Lima",
     "listing": "https://dash2.affpapa.com/profile/0628dd00-f3c6-4c06-b885-6be88df802cb",
     "markets": [
@@ -1171,17 +1180,5 @@
     ],
     "domain": "bonustly.com",
     "website": "https://bonustly.com"
-  },
-  {
-    "name": "FACTORY 351",
-    "listing": "https://dash2.affpapa.com/profile/104f5162-bf7f-40cd-a006-a28003fff63f",
-    "markets": [
-      "DE",
-      "ES",
-      "FR",
-      "IT"
-    ],
-    "domain": "factory351.com",
-    "website": "http://www.factory351.com"
   }
 ]

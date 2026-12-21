@@ -1,10 +1,10 @@
 url: https://fsaseychelles.sc/vasp/licensed-vasps
-bytes: 161769  starts: b'\n<!docty'
+bytes: 161721  starts: b'\n<!docty'
 error: None
 columns used: {'name': 'name', 'type': 'type', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['type', 'name']
 data rows: 18  kept: 9
-type values: [('virtual-asset-exchange-assessment', 7), ('wallet-service-provider-assessment', 4), ('virtual-asset-broking-assessment', 4), ('wallet-service-provider', 1), ('virtual-asset-exchange', 1), ('investment-provider-assessment', 1)]
+type values: [('virtual-asset-exchange-assessment', 6), ('wallet-service-provider-assessment', 3), ('virtual-asset-broking-assessment', 3), ('wallet-service-provider', 2), ('virtual-asset-exchange', 2), ('virtual-asset-broking', 1), ('investment-provider-assessment', 1)]
 first lines:
 ''
 '<!doctype html>'
