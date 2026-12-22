@@ -1,5 +1,5 @@
 url: https://api.hkma.gov.hk/public/bank-svf-info/register-svf-licensees?lang=en&segment=SVFLic&offset=0
-bytes: 2527  starts: b'{"header'
+bytes: 2524  starts: b'{"header'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'licence_no', 'lei': None, 'city': None, 'date': 'effective_date', 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'local_address', 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'local_address', 'licence_no', 'effective_date', 'latitude', 'longitude']
