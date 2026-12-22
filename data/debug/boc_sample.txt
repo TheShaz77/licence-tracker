@@ -1,13 +1,17 @@
   json 200    31520 bytes  https://www.bankofcanada.ca/rps-api/cif2/registry-decisions/enforcement/list/
 registered: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/
-  json 200  1240913 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
-  entries: 1935 from matching data, 1935 in the table -> using data
-  first entry raw: {"main_trade_name": "RemitSave", "en_legal_name": "", "fr_legal_name": "Les technologies financières RemitSave Inc.", "head_office_country": "Canada", "status": "Registered", "created_on": "2024-11-20 18:44:11", "registration_date": "2025-11-19", "has_violations": 0, "id": "d849ff6b-6fa7-ef11-a72d-000d3af39d00", "group_label": "registered"}
+  json 200  1252980 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
+  entries: 1954 from matching data, 1954 in the table -> using data
+  first entry raw: {"main_trade_name": "", "en_legal_name": "", "fr_legal_name": "PIREL INC.", "head_office_country": "Canada", "status": "Registered", "created_on": "2024-11-07 15:28:24", "registration_date": "2026-06-09", "has_violations": 0, "id": "ebc4d0e8-1c9d-ef11-8a69-6045bd60b625", "group_label": "registered"}
 applicant: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/
-  json 200  1240913 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
-  entries: 0 from matching data, 420 in the table -> using table
+  json 200  1252980 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/list
+  entries: 0 from matching data, 424 in the table -> using table
   first entry raw: {"Legal name": "100 Exchange Inc.", "Main trade name": "100 Exchange", "Head office country": "Canada", "Date of application": "2026-08-07", "detail_link": "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=79c0381b-9192-f111-b8dc-70a8a50df491"}
-status / group values (counted per page): {'registered / Registered': 1935, '- / -': 420}
+status / group values (counted per page): {'registered / Registered': 1954, '- / -': 424}
 detail page patterns: {'registered': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/psp-registry-details/?account_id={id}', 'applicant': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id={id}'}
-firms by status: {'registered': 1935, 'applicant': 420}
-detail pages: 0 fetched this run, 0 still to do, 2370 done in total
+firms by status: {'registered': 1954, 'applicant': 424}
+detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=e04f3b4b-c8e8-f111-84ea-70a8a50db6c8: {"v": 2, "email": "", "website": "https://Kourion.com", "seen": "2026-12-22", "phone": "", "city": "VANCOUVER", "address": "", "legal": "1560365 BC LTD", "trade": "https://kourion.com/", "status": ""}
+  json 200      787 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/e04f3b4b-c8e8-f111-84ea-70a8a50db6c8
+detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=5cdb2587-cfdc-f111-84ea-70a8a50dbdd9: {"v": 2, "email": "", "website": "", "seen": "2026-12-22", "phone": "", "city": "Markham", "address": "", "legal": "ACTIVE VAULT FINTECH LIMITED", "trade": "Active CA", "status": ""}
+  json 200      771 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/5cdb2587-cfdc-f111-84ea-70a8a50dbdd9
+detail pages: 24 fetched this run, 0 still to do, 2394 done in total

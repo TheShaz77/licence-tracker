@@ -13,7 +13,7 @@ first lines:
 '{"CNPJ": "09473806", "NOME_INSTITUICAO": "TODESCREDI S/A - CRÉDITO, FINANCIAMENTO E INVESTIMENTO", "SEGMENTO": "Sociedade de Crédito, Financiamento e Investimento", "ENDERECO": "ALAMEDA TODESCHINI", "COMPLEMENTO": "370", "BAIRRO": "VERONA", "CEP": "95700834", "MUNICIPIO": "BENTO GONÇALVES", "UF": "R'
 
 url: https://olinda.bcb.gov.br/olinda/servico/Instituicoes_em_funcionamento/versao/v1/odata/SedesBancoComMultCE?$top=100000&$format=json
-bytes: 65550  starts: b'{"@odata'
+bytes: 65546  starts: b'{"@odata'
 error: None
 columns used: ['BAIRRO', 'CARTEIRA_COMERCIAL', 'CEP', 'CNPJ', 'COMPLEMENTO', 'DDD', 'ENDERECO', 'E_MAIL', 'MUNICIPIO', 'MUNICIPIO_IBGE', 'NOME_INSTITUICAO', 'SEGMENTO', 'SITIO_NA_INTERNET', 'TELEFONE', 'UF']
 headers: None
