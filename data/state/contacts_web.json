@@ -113075,6 +113075,15 @@
 "http://www.fauna-flora.org"
 ]
 },
+"q:Q3078567": {
+"checked": "2026-12-22",
+"linkedin": "https://www.linkedin.com/company/fortuneo",
+"parent": "Crédit mutuel Arkéa",
+"parent_linkedin": "https://www.linkedin.com/company/credit-mutuel-arkea",
+"sites": [
+"https://www.fortuneo.fr"
+]
+},
 "q:Q3093140": {
 "checked": "2026-12-14",
 "linkedin": "",
@@ -249775,6 +249784,10 @@
 "checked": "2026-12-11",
 "q": "Q1160928"
 },
+"wd:lei:259400ES9KZ2TPBKUX43": {
+"checked": "2026-12-22",
+"q": ""
+},
 "wd:lei:259400HM2TR4U3LF5D43": {
 "checked": "2026-12-11",
 "q": "Q142437082"
@@ -253907,6 +253920,10 @@
 "checked": "2026-12-11",
 "q": "Q1203255"
 },
+"wd:lei:529900K171H9MPC51120": {
+"checked": "2026-12-22",
+"q": ""
+},
 "wd:lei:529900K1X7MTBPO82J91": {
 "checked": "2026-12-11",
 "q": ""
@@ -255173,6 +255190,10 @@
 },
 "wd:lei:529900TP68LKVLHKNE55": {
 "checked": "2026-12-11",
+"q": ""
+},
+"wd:lei:529900TPGTVU8EHK2750": {
+"checked": "2026-12-22",
 "q": ""
 },
 "wd:lei:529900TTA3TVKU7MBC69": {
@@ -257679,6 +257700,10 @@
 "checked": "2026-12-11",
 "q": "Q142437231"
 },
+"wd:lei:648800JPPMVG3GEZTM74": {
+"checked": "2026-12-22",
+"q": ""
+},
 "wd:lei:64880741U1SN9TUWJ897": {
 "checked": "2026-12-11",
 "q": "Q142437100"
@@ -259762,6 +259787,10 @@
 "wd:lei:969500EYG6U339D3TI84": {
 "checked": "2026-12-11",
 "q": "Q3006216"
+},
+"wd:lei:969500EYUH381IUM2589": {
+"checked": "2026-12-22",
+"q": "Q3078567"
 },
 "wd:lei:969500F3KYDJBFS4XM73": {
 "checked": "2026-12-11",
@@ -263350,6 +263379,7 @@
 "mica:9695000VFDEG5Z4JIY48": "Q142437159",
 "mica:9695001LQMTTVPIIQI05": "Q142437160",
 "mica:9695003EKRFOMYXJQL11": "Q137779159",
+"mica:9695003SJ7Z9C9HIGV14": "Q2110465",
 "mica:9695005CVRZDK63ZST85": "Q142437155",
 "mica:96950082Z6KUVA6TW686": "Q142437145",
 "mica:969500A0DYUNF5NX9R84": "Q142437138",
@@ -263357,6 +263387,7 @@
 "mica:969500D241WXU9J7MI33": "Q50258367",
 "mica:969500DBF3ZL9U0KUA51": "Q137779153",
 "mica:969500E5GFHK2RKF8251": "Q60965629",
+"mica:969500EYUH381IUM2589": "Q3078567",
 "mica:969500FUWSKQEO5J7H72": "Q142437143",
 "mica:969500FX8K40ZDW4F377": "Q137779160",
 "mica:969500O878F3MGJCYV50": "Q142437150",
