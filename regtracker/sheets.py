@@ -17,7 +17,6 @@ import os
 from collections import Counter, defaultdict
 
 from .diff import CHANGE_COLUMNS
-from .suppliers import INDEX, INPUT_TAB, MASTER, REVIEW, private_tab, supplier_tabs
 from .model import AFFILIATE_COLUMNS, CFD_COLUMNS, IGAMING_COLUMNS, SHEET_COLUMNS
 from .store import affiliate_row, cfd_row, igaming_row, record_row, sort_records
 
@@ -349,17 +348,14 @@ def _a1(title: str, row: int) -> str:
 
 
 def publish(records: list, change_rows: list, run_info: dict, log, per_country: bool = True, sh=None,
-            extra_tabs: dict | None = None, marks_file=None, supplier_context=None, suppliers_only=False):
+            extra_tabs: dict | None = None, marks_file=None):
     if sh is None:
         import gspread
         gc = gspread.service_account_from_dict(json.loads(os.environ["GOOGLE_SERVICE_ACCOUNT_JSON"]))
         sh = gc.open_by_key(os.environ["SHEET_ID"].strip())
 
-    if suppliers_only and supplier_context is None:
-        raise ValueError("Supplier context is required")
-    tabs = {} if suppliers_only else build_tabs(records, change_rows, run_info, per_country, extra_tabs)
-    worksheets = sh.worksheets()
-    existing = {ws.title: ws.id for ws in worksheets}
+    tabs = build_tabs(records, change_rows, run_info, per_country, extra_tabs)
+    existing = {ws.title: ws.id for ws in sh.worksheets()}
 
     # 0. hand-made marks (red / crossed-out rows): read them before anything moves, keep them on file
     marks = {}
@@ -369,37 +365,20 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
         except (OSError, ValueError):
             marks = {}
     try:
-        readable = [t for t in existing if t not in ("Summary", "Changes", "Source check", INPUT_TAB)]
+        readable = [t for t in existing if t not in ("Summary", "Changes", "Source check")]
         marks.update(read_marks(sh, readable))          # what is on the sheet now wins for tabs that exist
-        if marks_file is not None and not suppliers_only:
+        if marks_file is not None:
             os.makedirs(os.path.dirname(str(marks_file)) or ".", exist_ok=True)
             with open(marks_file, "w") as fh:
-                json.dump({t: m for t, m in marks.items() if m and t != "Affiliate decision-makers" and not private_tab(t)},
+                json.dump({t: m for t, m in marks.items() if m and t != "Affiliate decision-makers"},
                           fh, indent=1, sort_keys=True)
         log.info("Hand-made row marks found: %d", sum(len(m) for m in marks.values()))
     except Exception as e:
-        if suppliers_only:
-            raise RuntimeError("Could not read manual marks. No supplier tabs changed.") from None
         log.warning("Could not read hand-made row marks (they are re-applied from the saved copy): %s", e)
-    if supplier_context is not None:
-        try:
-            additions = supplier_tabs(sh, existing, supplier_context, marks)
-            tabs.update(additions)
-            log.info("Supplier views: %d companies, %d awaiting review, %d imported rows",
-                     len(additions[MASTER]) - 1, len(additions[REVIEW]) - 1,
-                     additions[INDEX][4][1])
-        except Exception as exc:
-            if suppliers_only:
-                raise RuntimeError(f"Supplier refresh failed ({type(exc).__name__}). Check input.") from None
-            # Never clear existing supplier tabs on an input or API failure.
-            log.warning("Supplier refresh skipped (%s). Check Supplier import headers and rows.", type(exc).__name__)
     # Google Sheets holds at most 10 million cells per spreadsheet. Never make room by silently
     # removing an all-countries tab: stop before changing the workbook and report the capacity issue.
     limit = int(os.environ.get("SHEET_CELL_LIMIT", "9800000"))
     cells = sum(max(len(rows), 2) * max((len(r) for r in rows), default=1) for rows in tabs.values())
-    if supplier_context is not None:
-        # The private input and other retained sheets also occupy grid space.
-        cells += sum(ws.row_count * ws.col_count for ws in worksheets if ws.title not in tabs)
     if cells > limit:
         raise RuntimeError(f"Google Sheet publication needs {cells:,} cells, above the safe limit of {limit:,}; "
                            "no tabs were changed")
@@ -408,9 +387,7 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
     missing = [t for t in tabs if t not in existing]
     if missing:
         reply = sh.batch_update({"requests": [
-            {"addSheet": {"properties": {"title": t, "gridProperties": {
-                "rowCount": max(len(tabs[t]), 2), "columnCount": max(map(len, tabs[t]), default=1)}}}}
-            for t in missing]})
+            {"addSheet": {"properties": {"title": t}}} for t in missing]})
         for t, rep in zip(missing, reply.get("replies", [])):
             existing[t] = rep["addSheet"]["properties"]["sheetId"]
 
@@ -428,10 +405,6 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
                            "gridProperties": {"rowCount": n_rows, "columnCount": n_cols,
                                               "frozenRowCount": 0 if title in ("Summary", "Source check") else 1}},
             "fields": "index,gridProperties(rowCount,columnCount,frozenRowCount)"}})
-        if suppliers_only:
-            update = reqs[-1]["updateSheetProperties"]
-            update["properties"].pop("index")
-            update["fields"] = update["fields"].removeprefix("index,")
         if title not in ("Summary", "Source check"):
             reqs.append({"setBasicFilter": {"filter": {"range": {
                 "sheetId": sid, "startRowIndex": 0, "endRowIndex": n_rows,
@@ -439,7 +412,7 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
     # the empty default tab of a brand-new spreadsheet, and country tabs ("Japan (JP)") with no firms
     # left, e.g. a country that has been excluded
     for title, sid in existing.items():
-        if suppliers_only or title in tabs:
+        if title in tabs:
             continue
         if title in ("Sheet1", "Feuille 1", "Hoja 1", "Foglio1", "Tabelle1") or title == "Licences" or re.search(r"\(([A-Z]{2}|CFD|iGaming|FI|Digital Assets|Affiliates)\)$", title) or title.endswith("(all countries)"):
             reqs.append({"deleteSheet": {"sheetId": sid}})
@@ -472,15 +445,6 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
     except Exception as e:
         log.warning("Could not colour flagged rows red: %s", e)
 
-    if suppliers_only:
-        # Verify the Google Sheet response without logging company names.
-        for title in (MASTER, REVIEW):
-            saved = sh.values_get("'" + title + "'!A:K").get("values", [])
-            expected = [row[:2] for row in tabs[title] if any(row)]
-            if [row[:2] for row in saved if any(row)] != expected:
-                raise RuntimeError(f"Readback mismatch on {title}")
-        log.info("Supplier readback verified. %d supplier tabs written.", len(tabs))
-        return
-    n_country = sum(not private_tab(t) for t in tabs) - len(FIXED_TABS) - len(extra_tabs or {})
+    n_country = len(tabs) - len(FIXED_TABS) - len(extra_tabs or {})
     log.info("Google Sheet updated: %d licences, %d country tabs, %d change rows",
              len(records), n_country, len(change_rows))

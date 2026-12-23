@@ -302,12 +302,6 @@ def cmd_run(args, cfg, data_dir) -> int:
         swiss = {**sources_cfg.get("ch_sro", {}), "directory_lookups_per_run": None, "timeout_minutes": 120}
         cfg = {**cfg, "sources": {**sources_cfg, "ch_sro": swiss}}
     ctx = make_context(cfg, data_dir)
-    if selected == "suppliers":
-        if args.no_sheets or not sheets.enabled():
-            log.error("Supplier refresh requires Google Sheets")
-            return 1
-        sheets.publish([], [], {}, log, supplier_context=ctx, suppliers_only=True)
-        return 0
     retire_guessed_snapshots(data_dir)
     prune_status(cfg, data_dir)
     all_events, problems, warnings, status = [], [], [], []
@@ -516,7 +510,7 @@ def cmd_run(args, cfg, data_dir) -> int:
                 extra.update(search_tabs(ctx, records, web_search))
             sheets.publish(records, recent_changes(data_dir, int(cfg.get("sheet_change_rows", 5000))), run_info, log,
                            per_country=bool(cfg.get("sheet_country_tabs", True)), extra_tabs=extra,
-                           marks_file=data_dir / "state" / "manual_marks.json", supplier_context=ctx)
+                           marks_file=data_dir / "state" / "manual_marks.json")
         except Exception as e:
             log.exception("Google Sheets update failed")
             problems.append(f"Google Sheets: {e}")
@@ -589,7 +583,7 @@ def main(argv=None) -> int:
     p.add_argument("-v", "--verbose", action="store_true")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
-    r.add_argument("--sources", help="Comma-separated source names, 'ch_sro_backfill' for all due Swiss directory checks, 'suppliers' for supplier tabs only, or 'snapshots' to republish saved records")
+    r.add_argument("--sources", help="Comma-separated source names, 'ch_sro_backfill' for all due Swiss directory checks, or 'snapshots' to republish saved records")
     r.add_argument("--no-sheets", action="store_true")
     r.add_argument("--no-email", action="store_true")
     r.add_argument("--no-contacts", action="store_true", help="skip register/Wikidata contact lookups")
