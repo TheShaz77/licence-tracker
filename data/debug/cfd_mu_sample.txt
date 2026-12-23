@@ -1,12 +1,12 @@
 url: https://www.fxtm.com/en/about/licensed-broker/
-bytes: 122149  starts: b'<!DOCTYP'
+bytes: 122150  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><!--7wAea39VTnKFsGxaT0RRt--><html><head><meta charSet="utf-8"/><link rel="preconnect" href="/" crossorigin=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="https://cdn.builder.io/api/v1/image/assets%2Fd1ea04c96fbd47f4'
+'<!DOCTYPE html><!--cSLLr2xWEFN4HDD_MRv8_--><html><head><meta charSet="utf-8"/><link rel="preconnect" href="/" crossorigin=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="https://cdn.builder.io/api/v1/image/assets%2Fd1ea04c96fbd47f4'
 '    html.ltr-layout body,'
 '    html.rtl-layout body {'
 '      visibility: visible;'
@@ -61,6 +61,23 @@ first lines:
 '\t<meta name="viewport" content="width=device-width">'
 '\t<meta name="generator" content="Framer 1038c38">'
 
+url: https://ibullcapital.com/about-us/legal-license/
+bytes: 78038  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en" class="no-js">'
+'<head>'
+'<meta charset="UTF-8">'
+'<meta name="viewport" content="width=device-width, initial-scale=1">'
+'<link rel="profile" href="http://gmpg.org/xfn/11">'
+"<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+'<!-- This site is optimized with the Yoast SEO plugin v28.0 - https://yoast.com/product/yoast-seo-wordpress/ -->'
+
 url: https://roycecapitals.com/en/regulation-licensing
 bytes: 86346  starts: b'<!doctyp'
 error: None
@@ -79,7 +96,7 @@ first lines:
 '    <meta name="mobile-web-app-capable" content="yes" />'
 
 url: https://www.gtcfx.com/en-intl/company/global-presence
-bytes: 266254  starts: b'<!DOCTYP'
+bytes: 267823  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -89,7 +106,7 @@ first lines:
 '<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charSet="utf-8"/><link rel="preconnect" href="/" crossorigin=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="https://gtcfx-bucket.s3.ap-southeast-1.amazonaws.com/logo/main-logo.webp" fe'
 
 url: https://www.puprime.com/
-bytes: 273787  starts: b'<!DOCTYP'
+bytes: 273537  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -106,21 +123,14 @@ first lines:
 '  gtag("consent", "default", {'
 
 url: https://www.ebc.com/
-bytes: 157868  starts: b'<!DOCTYP'
+bytes: 162626  starts: b'"<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html>'
-'<html lang="en" data-fitter data-theme="dark">'
-''
-'<head>'
-'  <title>EBC Financial Group | Your Trusted, Regulated, Trader First Broker</title>'
-'  <meta charset="utf-8" />'
-'  <meta name="viewport" content="width=device-width, initial-scale=1" />'
-"  <!-- Match the CSS breakpoints and URLs so only the current viewport's hero is fetched. -->"
+'"<!DOCTYPE html>\\n<html lang=\\"en\\" data-fitter data-theme=\\"dark\\">\\n\\n<head>\\n  <title>EBC Financial Group | Your Trusted, Regulated, Trader First Broker<\\/title>\\n  <meta charset=\\"utf-8\\" \\/>\\n  <meta name=\\"viewport\\" content=\\"width=device-width, initial-scale=1\\" \\/>\\n  <!-- Match the CSS bre'
 
 url: https://www.exness.com/
 bytes: 593771  starts: b'<!DOCTYP'
@@ -157,7 +167,7 @@ first lines:
 '\t<meta name="wot-verification" content="5bc181a09fa573443590"/>  '
 
 url: https://www.xs.com/
-bytes: 396963  starts: b'<!doctyp'
+bytes: 397157  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -174,7 +184,7 @@ first lines:
 '                w[l] = w[l] || [];'
 
 url: https://www.mitrade.com/
-bytes: 149417  starts: b'<!DOCTYP'
+bytes: 149785  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -208,7 +218,7 @@ first lines:
 '  function gtag(){dataLayer.push(arguments);}'
 
 url: https://tabtrade.com/
-bytes: 175578  starts: b'<!DOCTYP'
+bytes: 150699  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -224,8 +234,25 @@ first lines:
 "          if (storedTheme === 'light' || storedTheme === 'dark') {"
 '            theme = storedTheme;'
 
+url: https://www.vtmarkets.com/
+bytes: 405406  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en-CA">'
+'<head>'
+'    <!-- hreflang Start -->'
+'    '
+'<link rel="alternate" hreflang="x-default" href="https://www.vtmarkets.com/" />'
+'<link rel="alternate" hreflang="en" href="https://www.vtmarkets.com/" />'
+'<link rel="alternate" hreflang="zh-Hans" href="https://www.vtmarkets.com/cn/" />'
+
 url: https://www.ecmarkets.com/
-bytes: 422782  starts: b'<!DOCTYP'
+bytes: 422434  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -239,7 +266,7 @@ first lines:
 '  <meta name="viewport" content="width=device-width, initial-scale=1.0">'
 '  <link rel="profile" href="http://gmpg.org/xfn/11">'
 '  <title>Homepage - EC Markets</title>'
-'<link data-rocket-prefetch href="https://scripts.clarity.ms" rel="dns-prefetch">'
+'<link data-rocket-prefetch href="https://www.gstatic.com" rel="dns-prefetch">'
 
 url: https://www.axiory.com/
 bytes: 196543  starts: b'<!DOCTYP'
@@ -276,7 +303,7 @@ first lines:
 '        <!-- <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" /> -->'
 
 url: https://www.litefinance.org/
-bytes: 157489  starts: b'<!DOCTYP'
+bytes: 152823  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -291,6 +318,23 @@ first lines:
 '<!--[if IE 8 ]>'
 '<html class="ie ie8" lang="en"> <![endif]-->'
 '<!--[if (gte IE 9)|!(IE)]><!-->'
+
+url: https://www.monetamarkets.com/
+bytes: 374086  starts: b'\n  <!DOC'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+''
+'  <!DOCTYPE html>'
+'<html lang= "en-US" >'
+'  <head>'
+'                <script>'
+'                window.__CF_DATA__ = {'
+'                    ip: "172.206.39.210",'
+'                    countryCode: "us"'
 
 url: https://nordfx.com/
 bytes: 161333  starts: b'<!DOCTYP'
@@ -310,7 +354,7 @@ first lines:
 '<meta name="robots" content="all">'
 
 url: https://www.lirunex.com/
-bytes: 215193  starts: b'<!DOCTYP'
+bytes: 216988  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -339,14 +383,14 @@ first lines:
 '</p></div></div></div></section><section><div class="space-y-5xl mx-auto py-8xl max-w-360 xl:px-8xl md:px-5xl px-2xl 2xl:has-[[data-print-root=partner-revenue-calculator]]:max-w-[105rem]"><section><section class="grid grid-cols-1 md:grid-cols-2 gap-7xl"><div class="order-2 md:order-1"><h2 class="typ'
 
 url: https://www.dupoin.com/
-bytes: 1471493  starts: b'<!DOCTYP'
+bytes: 1471499  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><html dir="auto" lang="en" q:render="ssr" q:route="[area]" q:container="paused" q:version="1.19.2" q:base="/build/" q:locale="" q:manifest-hash="yk3vip" q:instance="w5zbkvq4m"><!--qv q:id=0 q:key=2USj:Xe_1--><!--qv q:s q:sref=0 q:key=--><!--qv q:id=1 q:key=L8eW:Xe_0--><!--qv q:id=2 q:'
+'<!DOCTYPE html><html dir="auto" lang="en" q:render="ssr" q:route="[area]" q:container="paused" q:version="1.19.2" q:base="/build/" q:locale="" q:manifest-hash="yk3vip" q:instance="cxmfe3v59l"><!--qv q:id=0 q:key=2USj:Xe_1--><!--qv q:s q:sref=0 q:key=--><!--qv q:id=1 q:key=L8eW:Xe_0--><!--qv q:id=2 q'
 'q-HFj8uime.js#_hW[1]" q:id="3" q:head><meta charSet="utf-8" q:head><meta name="google" content="notranslate" q:head><!--qv q:id=b5 q:key=y40K:Xe_3--><style q:style="p6k8jn-0" hidden>@font-face{font-style:normal;font-family:amplitude-regular;src:url(/fonts/amplitude-regular.otf);font-display:swap}@fo'
 'q-BkgShmly.js#_hW[1]'
 'q-IPj6vi2A.js#_hW[2]'
@@ -385,7 +429,7 @@ first lines:
 'Here are our subsidiary companies with their respective registration and licensing information.</p></div></div></div></div></section></div></div><div data-raven-section-index="1" data-raven-section-id="entityInfoSection-1" data-raven-slot="regulatory-information:regulatory-licence-1" data-raven-surf'
 ''
 'The company is licensed and regulated by the UAE Capital Market Authority (CMA) as a Category 1 Trading Broker for Over-the-Counter Derivatives Contracts &amp; Currencies Spot Markets, a Financial Products Dealer (Licence number 20200000243), and a Category 5 Financial Consultant (Licence number 202'
-'</body></html>'
+'<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement(\'script\');d.innerHTML="window.__CF$cv$params={r:\'a6e5a5620ac87427\',t:\'MTc5ODAxMDg3MA==\'};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new '
 
 url: https://thaurus.com/thaurus-broker-license-regulation/
 bytes: 177790  starts: b'<!DOCTYP'
@@ -444,7 +488,7 @@ first lines:
 '</body></html>'
 
 url: https://www.6itrade.com/
-bytes: 445844  starts: b'<!DOCTYP'
+bytes: 447089  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -478,7 +522,7 @@ first lines:
 '        "sameAs": ['
 
 url: https://www.trade.com/en/global/
-bytes: 274234  starts: b'\xef\xbb\xbf<!DOC'
+bytes: 274214  starts: b'\xef\xbb\xbf<!DOC'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -512,7 +556,7 @@ first lines:
 '  --cx-bg:           #000000;'
 
 url: https://www.landprime.com/en-GB
-bytes: 225697  starts: b'<!DOCTYP'
+bytes: 225515  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -537,6 +581,23 @@ first lines:
 '  } catch (e) {}'
 "  document.documentElement.setAttribute('data-auth', authed ? 'auth' : 'anon');"
 '})();'
+
+url: https://keytomarkets.com/
+bytes: 368055  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->'
+'<html lang="en-US" class="no-js">'
+'<!--<![endif]-->'
+'<head>'
+'\t<meta charset="UTF-8" />'
+'\t\t\t\t<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/>'
+'\t\t\t\t<link rel="profile" href="https://gmpg.org/xfn/11" />'
 
 url: https://www.triomarkets.com/
 bytes: 279843  starts: b'<!DOCTYP'
@@ -573,7 +634,7 @@ first lines:
 '  var IGNORE      = [];             '
 
 url: https://cxm.com/en/
-bytes: 522203  starts: b'<!DOCTYP'
+bytes: 520081  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -590,7 +651,7 @@ first lines:
 "set('data-earn-pending');if(p.test(location.pathname))set('data-earn-page');"
 
 url: https://neex.com/en/
-bytes: 293801  starts: b'<!DOCTYP'
+bytes: 293797  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -641,7 +702,7 @@ first lines:
 "            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);"
 
 url: https://trendo.com/
-bytes: 470684  starts: b'<!doctyp'
+bytes: 470009  starts: b'<!doctyp'
 error: RuntimeError('licence statement (firm name + licence number) no longer found on the page')
 columns used: None
 headers: None
@@ -658,14 +719,14 @@ first lines:
 '\t\t})(window,document,\'script\',\'dataLayer\');</script><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\\/7\\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("'
 
 url: https://www.givtrade.com/
-bytes: 131414  starts: b'<!DOCTYP'
+bytes: 131574  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><!-- Last Published: Mon Dec 21 2026 11:59:56 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.givtrade.com" data-wf-page="69c404622abac2ed3f88c99b" data-wf-site="69c404622abac2ed3f88c9b6" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-fi'
+'<!DOCTYPE html><!-- Last Published: Tue Dec 22 2026 17:36:23 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.givtrade.com" data-wf-page="69c404622abac2ed3f88c99b" data-wf-site="69c404622abac2ed3f88c9b6" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-fi'
 '<style>'
 '  [data-animation="text"] > div,'
 '  [data-animation="text"] > div > div {'
@@ -719,7 +780,7 @@ first lines:
 "<meta name='robots' content='max-image-preview:large' />"
 
 url: https://amana.app/mu/company/about
-bytes: 185419  starts: b'<!DOCTYP'
+bytes: 185603  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -736,7 +797,7 @@ first lines:
 '        rounded-xl border-gray-200 shadow border w-48 h-fit"><a class="text-center py-4 w-full transition-colors dark:text-white dark:hover:text-primary hover:text-primary border-b border-gray-200" href="/mu/markets/crypto"><span class="text-[0.875rem] undefined">Crypto</span></a><a class="text-cent'
 
 url: https://aurramarketsmu.com/
-bytes: 192956  starts: b'<!DOCTYP'
+bytes: 194188  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -750,6 +811,7 @@ first lines:
 'Regional Restrictions: Aurra does not offer services to residents of certain jurisdictions, including the United States of America, Canada, Hong Kong, North Korea, Iran and others. Please contact our dedicated support team for further enquiries.'
 ''
 'Website Usage Warning: Information provided on this website is for general reference and does not provide financial or investment advice that fulfils your personal financial objectives or needs. Please review our legal documentation to ensure you have a comprehensive understanding of all risks invol'
+'$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentN'
 
 url: https://www.ausglobaluk.com/
 bytes: 185333  starts: b'<!DOCTYP'
@@ -820,7 +882,7 @@ first lines:
 '\t<meta name="generator" content="Framer 72383dd">'
 
 url: https://born2trade.com/
-bytes: 211239  starts: b'<!DOCTYP'
+bytes: 211294  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -837,7 +899,7 @@ first lines:
 '      "name": "Born2trade",'
 
 url: https://www.btcdana.com/
-bytes: 468082  starts: b'<!DOCTYP'
+bytes: 468377  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -848,7 +910,7 @@ first lines:
 '</body></html>'
 
 url: https://www.capitalstreetfx.com/
-bytes: 396527  starts: b'<!DOCTYP'
+bytes: 386471  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -864,8 +926,42 @@ first lines:
 '\t<link rel="pingback" href="https://www.capitalstreetfx.com/xmlrpc.php" />'
 '\t    <script>'
 
+url: https://centrixmarkets.com/
+bytes: 82171  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en">'
+'  <head>'
+'    <meta charset="UTF-8" />'
+'    <meta name="viewport" content="width=device-width, initial-scale=1.0" />'
+'    <title>CENTRIX MARKETS - Home</title>'
+'    <!-- <link'
+'      rel="icon"'
+
+url: https://cginvest.com/
+bytes: 1038538  starts: b'<!doctyp'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!doctype html>'
+'<html lang="en-US">'
+'<head>'
+'\t<meta charset="UTF-8">'
+'\t<meta name="viewport" content="width=device-width, initial-scale=1">'
+'\t<link rel="profile" href="https://gmpg.org/xfn/11">'
+'\t    <script id="cg-layout-guard-script">'
+'    (function (document, window) {'
+
 url: https://eurotrader.com/
-bytes: 490189  starts: b'<!DOCTYP'
+bytes: 661191  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -933,7 +1029,7 @@ first lines:
 "j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src="
 
 url: https://finsaitrade.com/
-bytes: 218477  starts: b'<!DOCTYP'
+bytes: 218434  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -950,7 +1046,7 @@ first lines:
 'Broker 2024" loading="lazy" decoding="async" data-nimg="fill" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:contain;object-position:center;color:transparent;filter:brightness(0) invert(1)" src="/awards/wld-fi.png"/></div><p style="position:absolute;top:66.7'
 
 url: https://www.fintana.com/en/
-bytes: 147556  starts: b'\n<!docty'
+bytes: 147558  starts: b'\n<!docty'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -981,8 +1077,25 @@ first lines:
 "              gtag('config', 'G-67CXN6265P');"
 '            </script><script src="/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_BaXWYD15pLuDDxE58cNoCpYokome" noModule=""></script></head><body cz-shortcut-listen="true" class="poppins_f0a0e09d-module__iJWlhq__variable min-h-full flex flex-col"><div hidden=""><!--$--><!--/$--></div><noscript><img he'
 
+url: https://fotmarkets.com/
+bytes: 343300  starts: b'<!doctyp'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!doctype html>'
+'<html lang="en-US">'
+'<head>'
+'\t<meta charset="UTF-8">'
+'\t<meta name="viewport" content="width=device-width, initial-scale=1">'
+'\t<link rel="profile" href="https://gmpg.org/xfn/11">'
+"\t<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+''
+
 url: https://www.fptrading.com/
-bytes: 247159  starts: b'<!doctyp'
+bytes: 246323  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -998,8 +1111,25 @@ first lines:
 'window.loadGTM=function(){if(window.gtmLoaded)return;window.gtmLoaded=true;'
 "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':"
 
+url: https://fxbaylive.com/
+bytes: 229984  starts: b'<!doctyp'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!doctype html>'
+'<html lang="en-US">'
+'<head>'
+'    <meta charset="UTF-8">'
+'    <meta name="viewport" content="width=device-width, initial-scale=1">'
+'    <link rel="profile" href="//gmpg.org/xfn/11">'
+'    <title>Fxbay Live &#8211; Fxbay Live Global Limited</title>'
+"<meta name='robots' content='noindex, nofollow' />"
+
 url: https://gccbrokers.com/en
-bytes: 417840  starts: b'<!DOCTYP'
+bytes: 417703  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1124,6 +1254,23 @@ first lines:
 '<!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->'
 '<title>IST Markets | Forex &amp; CFD Broker | Transparent Pricing</title>'
 
+url: https://kiramarkets.com/
+bytes: 198170  starts: b'<!doctyp'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!doctype html>'
+'<html lang="en">'
+'<head>'
+'\t<meta charset="UTF-8">'
+'\t<meta name="viewport" content="width=device-width, initial-scale=1">'
+'\t<link rel="profile" href="https://gmpg.org/xfn/11">'
+"\t<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+''
+
 url: https://kudo.com/en
 bytes: 203102  starts: b'<!DOCTYP'
 error: None
@@ -1159,7 +1306,7 @@ first lines:
 '    <path d="M19.192 4.453a.75.75 0 0 1 .104.974l-.07.086-6.123 6.529 6.57 6.57a.75.75 0 0 1-.977 1.133l-.084-.073-6.535-6.534-6.53 6.966a.75.75 0 0 1-1.164-.94l.07-.086 6.562-7.002L4.47 5.53a.75.75 0 0 1 .976-1.133l.084.073 6.512 6.511 6.09-6.494a.75.75 0 0 1 1.06-.034z" fill="currentColor"/>'
 
 url: https://lhfx.com/
-bytes: 364662  starts: b'<!DOCTYP'
+bytes: 364824  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1210,7 +1357,7 @@ first lines:
 '\t<head>'
 
 url: https://mentomarkets.com/
-bytes: 144951  starts: b'<!doctyp'
+bytes: 145142  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1242,6 +1389,23 @@ first lines:
 '    <!-- Typography first: self-hosted + preloaded here so the fetch starts'
 '         before the parser reaches anything else. See build-fonts.mjs. -->'
 '    <link rel="preload" href="/assets/fonts/webfonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />'
+
+url: https://milescapitals.com/
+bytes: 99600  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en">'
+''
+'<head>'
+'    <meta charset="utf-8" />'
+'    <title>Miles Capital-Grow Your Capital Every Mile</title>'
+'    <meta content="width=device-width, initial-scale=1.0" name="viewport" />'
+'    <meta name="description" content="Miles capitals, Grow your capital every mile.">'
 
 url: https://monolithmarket.com/about/regulation
 bytes: 55095  starts: b'<!DOCTYP'
@@ -1278,7 +1442,7 @@ first lines:
 '          50%       { box-shadow: 0 8px 24px rgba(34,197,94,0.35), 0 0 0 8px rgba(34,197,94,0); }'
 
 url: https://www.novirmarkets.com/
-bytes: 707483  starts: b'\n<!DOCTY'
+bytes: 706534  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1294,8 +1458,25 @@ first lines:
 '  <meta http-equiv="X-UA-Compatible" content="IE=edge">'
 '  <meta name="generator" content="Wix.com Website Builder"/>'
 
+url: https://rg-markets.com/
+bytes: 292329  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html> '
+'<html lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# product: http://ogp.me/ns/product#" itemscope itemtype="http://schema.org/Offer"> '
+'<head>'
+'<meta charset="UTF-8" />'
+'<meta name="viewport" content="width=device-width, initial-scale=1" />'
+'<link rel="preload" href="https://rg-markets.com/wp-content/cache/fvm/min/1797783901-cssc7715e102c2b91628f640caa1a643459a39dfc5ece441e8ff32879a67b8cb.css" as="style" media="all" />'
+'<script data-cfasync="false">if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\\/7\\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]iebrowser/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?iebrowser=1"}el'
+'<script data-cfasync="false">class FVMLoader{constructor(e){this.triggerEvents=e,this.eventOptions={passive:!0},this.userEventListener=this.triggerListener.bind(this),this.delayedScripts={normal:[],async:[],defer:[]},this.allJQueries=[]}_addUserInteractionListener(e){this.triggerEvents.forEach(t=>wi'
+
 url: https://rinxo.com/
-bytes: 369817  starts: b'<!DOCTYP'
+bytes: 369444  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1306,13 +1487,13 @@ first lines:
 "                      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],"
 "                      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src="
 "                      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);"
-'                      })(window,document,\'script\',\'dataLayer\',\'GTM-NSCTH8MD\');</script><script src="/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body><div hidden=""><!--$--><!--/$--></div><main><header class="w-full sticky top-0 left-0 z-50 transition-all duration'
+'                      })(window,document,\'script\',\'dataLayer\',\'GTM-NSCTH8MD\');</script><script src="/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body><main><header class="w-full sticky top-0 left-0 z-50 transition-all duration-300 border-b-2 border-solid'
 '    bg-[#0A0A14] border-b-[#323232]"><div class="w-[96%] mx-auto px-3  py-3 "><nav class="w-full flex items-center justify-between py-2"><div class="flex items-start"><a class="flex items-start gap-3 z-50" href="/"><img alt="Rinxo logo" loading="lazy" width="133" height="30" decoding="async" data-ni'
 '                    inset 0 1px 0 rgba(255, 255, 255, 0.12),'
 '                    inset 0 -1px 0 rgba(255, 255, 255, 0.04)"><div class="absolute inset-x-0 top-0 h-[50%] rounded-t-[28px] pointer-events-none" style="background:linear-gradient(180deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.0) 100%)"></div><div class="absolute inset-0 rounded-[28px] pointer'
 
 url: https://www.securcapmu.com/
-bytes: 436958  starts: b'\n<!DOCTY'
+bytes: 437020  starts: b'\n<!DOCTY'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1327,6 +1508,23 @@ first lines:
 '  <meta name="viewport" content="width=device-width, initial-scale=1" id="wixDesktopViewport" />'
 '  <meta http-equiv="X-UA-Compatible" content="IE=edge">'
 '  <meta name="generator" content="Wix.com Website Builder"/>'
+
+url: https://sharewealthcapital.com/
+bytes: 89786  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en-US">'
+'<head>'
+'   <meta charset="utf-8">'
+'   <meta http-equiv="X-UA-Compatible" content="IE=edge">'
+'   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">'
+'   <title>Sharewealth Capital - Best forex brokers for online trading</title>'
+'   <link rel="icon" href="assets/images/sw_icon.png" type="image/x-icon">'
 
 url: https://skylinkscapital.com/en/
 bytes: 209343  starts: b'<!DOCTYP'
@@ -1371,7 +1569,24 @@ data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
 '<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/Bold-s.p.f4290cc1.ttf" as="font" crossorigin="" type="font/ttf"/><link rel="preload" href="/_next/static/media/Light-s.p.c00c'
-'</body></html>'
+'<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement(\'script\');d.innerHTML="window.__CF$cv$params={r:\'a6e5a7c848f2c5a2\',t:\'MTc5ODAxMDk2OA==\'};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new '
+
+url: https://srglobalmarkets.com/
+bytes: 43903  starts: b'<!doctyp'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!doctype html>'
+'<html lang="en">'
+'<head>'
+'  <meta charset="utf-8" />'
+'  <meta name="viewport" content="width=device-width, initial-scale=1" />'
+'  <title>SR Global Markets | Regulated Forex &amp; CFD Broker on MT5</title>'
+'  <meta name="description" content="Trade forex and CFDs on 80+ currency pairs, gold, indices, energy and 500+ shares with SR Global Markets, an FSC-regulated STP broker on MT5." />'
+'  <link rel="canonical" href="https://srglobalmarkets.com/" />'
 
 url: https://sthirix.com/
 bytes: 93577  starts: b'<!doctyp'
@@ -1425,7 +1640,7 @@ first lines:
 '    <!-- ✅ Meta Description -->'
 
 url: https://vcgmarkets.com/en
-bytes: 462155  starts: b'<!DOCTYP'
+bytes: 462354  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1475,8 +1690,42 @@ first lines:
 '        <meta http-equiv="X-UA-Compatible" content="IE=edge" />'
 '        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />'
 
+url: https://www.zedcapital.com/
+bytes: 160788  starts: b'<!-- Hea'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!-- Header Menu -->'
+'<!DOCTYPE html>'
+'<html lang="en">'
+''
+'    <head>'
+'        <meta charset="UTF-8" />'
+'        <meta name="viewport" content="width=device-width, initial-scale=1.0" />'
+''
+
+url: https://zyvest.com/
+bytes: 228061  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en-US" prefix="og: https://ogp.me/ns#">'
+'<head>'
+'\t<meta charset="UTF-8" />'
+'\t<meta name="viewport" content="width=device-width, initial-scale=1" />'
+'\t<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>'
+'\t'
+'<!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->'
+
 url: https://www.9cents.com/
-bytes: 109582  starts: b'<!DOCTYP'
+bytes: 111272  starts: b'<!DOCTYP'
 error: RuntimeError('licence statement (firm name + licence number) no longer found on the page')
 columns used: None
 headers: None
@@ -1503,7 +1752,7 @@ first lines:
 '<!DOCTYPE html><html lang="en" dir="ltr" class="__variable_5e81af __variable_385252 __variable_3ab197"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/_next/image?url=%2Fbrand%2Fmark-poster-hero.png&amp;w='
 
 url: https://www.basemarkets.com/
-bytes: 117630  starts: b'<!DOCTYP'
+bytes: 117882  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1517,7 +1766,24 @@ first lines:
 ''
 '</head><body class="home wp-singular page-template page-template-templates page-template-homepage page-template-templateshomepage-php page page-id-7 wp-embed-responsive wp-theme-blankslate wp-child-theme-blankslate-child-base header-dark browser_unknown page-homepage"><a href="#content" class="skip-'
 '</body></html>'
-'<!--HTML compressed, size saved 19.46%. From 131277 bytes, now 105732 bytes-->'
+'<!--HTML compressed, size saved 19.42%. From 131531 bytes, now 105984 bytes-->'
+
+url: https://bcm-markets.com/en/
+bytes: 72077  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en" dir="ltr">'
+'<head>'
+'<meta charset="UTF-8">'
+'<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5">'
+'<meta name="theme-color" content="#0C3B30">'
+'<meta name="apple-mobile-web-app-status-bar-style" content="default">'
+'<meta name="description" content="Trade Forex, Indices, Commodities and more with BCM Markets. Institutional-grade execution, transparent pricing, segregated funds.">'
 
 url: https://belleofx.com/
 bytes: 193346  starts: b'\n\n<!DOCT'
@@ -1571,7 +1837,7 @@ first lines:
 "<meta name='robots' content='noindex, nofollow' />"
 
 url: https://www.elev8.com/
-bytes: 506399  starts: b'<!DOCTYP'
+bytes: 358192  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1588,7 +1854,7 @@ first lines:
 '    url: location.href,'
 
 url: https://www.elpmarkets.com/
-bytes: 511498  starts: b'<!DOCTYP'
+bytes: 511883  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1621,6 +1887,23 @@ first lines:
 ''
 '\t<head>'
 
+url: https://www.icmbrokers.com/
+bytes: 17214  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en">'
+''
+'<head>'
+'    <meta name="viewport" content="width=device-width, initial-scale=1">'
+'    <link rel="shortcut icon" type="image/ico" href=https://www.icmbrokers.com/images/favicon.ico />'
+'    <title>ICM Brokers | Global Forex &amp; CFD Trading Platform MT5</title>'
+'    <meta name="description" content="Trade Forex, commodities, indices, and crypto with ICM Brokers. Access MT5 platform, competitive spreads, and professional trading services.">'
+
 url: https://jkvglobal.com/
 bytes: 214168  starts: b'<!DOCTYP'
 error: None
@@ -1639,7 +1922,7 @@ first lines:
 '<script data-optimized="1" type=\'text/javascript\'>var elementskit={resturl:\'https://jkvglobal.com/wp-json/elementskit/v1/\',}</script><script data-optimized="1" data-wp-strategy="defer" defer id="twentytwenty-js-js" src="https://jkvglobal.com/wp-content/litespeed/js/9be89c7a3566cb5072c8c3aa256b09c3.j'
 
 url: https://www.marketsall.com/en
-bytes: 83592  starts: b'\r\n<!DOCT'
+bytes: 83224  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1690,7 +1973,7 @@ first lines:
 '    <link rel="icon" type="image/png" href="/public/bundles/app/img/favicon/favicon-16x16.png" sizes="16x16">'
 
 url: https://mymaamarkets.com/
-bytes: 583805  starts: b'<!DOCTYP'
+bytes: 586569  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1703,7 +1986,7 @@ first lines:
 "      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src="
 "      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);"
 "      })(window,document,'script','dataLayer','GTM-MNQKCL48');"
-'    </script><script type="142f211c3303c04c6d6633b2-text/javascript">(function(){try{var t=localStorage.getItem(\'theme\');if(t!==\'dark\'&&t!==\'light\'){t=\'light\';}document.documentElement.classList.remove(\'light\',\'dark\');document.documentElement.classList.add(t);}catch(e){}})();</script><script src="/_'
+'    </script><script type="d0e4e9e005b3e17118ae3c55-text/javascript">(function(){try{var t=localStorage.getItem(\'theme\');if(t!==\'dark\'&&t!==\'light\'){t=\'light\';}document.documentElement.classList.remove(\'light\',\'dark\');document.documentElement.classList.add(t);}catch(e){}})();</script><script src="/_'
 '  relative'
 
 url: https://nuvesto.com/access-restricted/
@@ -1719,6 +2002,23 @@ first lines:
 ''
 '<script defer="" src="/assets/auth.js?v=446fc4f6e331"></script>'
 '<link href="/assets/mobile.css?v=4dd40f02a26c" rel="stylesheet"/><link rel="stylesheet" href="/assets/regional-notice.css?v=87bea97e1824"/><link rel="stylesheet" href="/assets/page-entry.css?v=1e225dfced89"/><link rel="stylesheet" href="/assets/site-language.css"><script type="application/json" id="'
+
+url: https://regulus.org/
+bytes: 144299  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en">'
+''
+'<head>'
+'    '
+'    <meta charset="UTF-8">'
+'    <meta name="viewport" content="width=device-width, initial-scale=1.0">'
+'    <meta name="robots" content="index, follow" />'
 
 url: https://strifor.org/
 bytes: 180789  starts: b'<!DOCTYP'
@@ -1738,7 +2038,7 @@ first lines:
 '        var f = d.getElementsByTagName(s)[0],'
 
 url: https://www.tibiglobe.com/our-company/
-bytes: 158676  starts: b'<!doctyp'
+bytes: 158961  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -1755,14 +2055,14 @@ first lines:
 '<link rel="alternate" href="https://www.tibiglobe.com/fr/our-company/" hreflang="fr" />'
 
 url: https://tradin.com/
-bytes: 427788  starts: b'<!DOCTYP'
+bytes: 429445  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><html data-dpl-id="dpl_ESRRo71nBUfvh7dsPGk2XuZoxKh5" class="min-h-dvh font-sans jH_X6W_variable Ngdv6q_variable ZntnYW_variable _0jD9Na_variable" data-scroll-behavior="smooth" dir="ltr" lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-s'
+'<!DOCTYPE html><html data-dpl-id="dpl_8uU8kriSDbKpYKDoKYLLqYTa5rj7" class="min-h-dvh font-sans jH_X6W_variable sIquSa_variable ZntnYW_variable _0jD9Na_variable" data-scroll-behavior="smooth" dir="ltr" lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-s'
 
 url: https://versus.trade/regulation/
 bytes: 121639  starts: b'<!DOCTYP'
@@ -1782,14 +2082,14 @@ first lines:
 '\t<link rel="icon" type="image/png" sizes="48x48" href="https://versus.trade/wp-content/themes/versus-trade/images/icons/favicon.webp">'
 
 url: https://www.yubit.com/en-US
-bytes: 484114  starts: b'<!DOCTYP'
+bytes: 492587  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><html lang="en-US" dir="ltr" class="theme-dex yubit dark" translate="no"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="https://cdn.staticyb.com/static/image/yubit/home/v2/gift-dark.svg"/><link rel'
+'<!DOCTYPE html><html lang="en-US" dir="ltr" class="theme-dex yubit dark" translate="no"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/_next/static/css/5e3a0f6a8c0dbd75.css" nonce="YmNmMzlkYzAtYTE5ZC00OWRlLWI5YzAtMjBiOD'
 '      rounded-[12px] p-[1px]'
 '       "><div class=""><div class=""><div class="relative w-full h-full rounded-[12px] skin-alt:rounded-[16px] overflow-hidden border border-line-divider-primary "><div class="relative z-10 w-full h-full text-text-primary overflow-hidden "><div class="w-[calc(100vw-48px)] max-md:w-[calc(100vw-32px)]'
 '" class="flex items-center text-[#8E8E92] hover:text-[#D4A455]" target="_blank" rel="noreferrer" aria-label="Instagram" style="--social-media-icon-url:url(https://cdn.staticyb.com/static/image/yubit/home/social-medias/instagram.svg)"><div class="w-6 h-6 max-md:w-5 max-md:h-5 bg-[image:var(--social-m'

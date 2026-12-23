@@ -10,8 +10,4 @@ applicant: https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list
 status / group values (counted per page): {'registered / Registered': 1954, '- / -': 424}
 detail page patterns: {'registered': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/psp-registry-details/?account_id={id}', 'applicant': 'https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id={id}'}
 firms by status: {'registered': 1954, 'applicant': 424}
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=e04f3b4b-c8e8-f111-84ea-70a8a50db6c8: {"v": 2, "email": "", "website": "https://Kourion.com", "seen": "2026-12-22", "phone": "", "city": "VANCOUVER", "address": "", "legal": "1560365 BC LTD", "trade": "https://kourion.com/", "status": ""}
-  json 200      787 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/e04f3b4b-c8e8-f111-84ea-70a8a50db6c8
-detail sample https://www.bankofcanada.ca/regulatory-oversight/retail-payments/list-of-applicants/psp-applicant-details/?account_id=5cdb2587-cfdc-f111-84ea-70a8a50dbdd9: {"v": 2, "email": "", "website": "", "seen": "2026-12-22", "phone": "", "city": "Markham", "address": "", "legal": "ACTIVE VAULT FINTECH LIMITED", "trade": "Active CA", "status": ""}
-  json 200      771 bytes  https://www.bankofcanada.ca/rps-api/cif2/accounts/5cdb2587-cfdc-f111-84ea-70a8a50dbdd9
-detail pages: 24 fetched this run, 0 still to do, 2394 done in total
+detail pages: 0 fetched this run, 0 still to do, 2394 done in total

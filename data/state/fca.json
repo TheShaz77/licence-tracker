@@ -4727,6 +4727,35 @@
 "status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (retail clients)",
 "website": "www.ybs.co.uk"
 },
+"1061053": {
+"_enriched": true,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "10379875",
+"phone": "+442045492204",
+"postcode": "SW1E 5BY",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1061053",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "Svelland Capital (UK) Ltd",
+"passports": "",
+"reference": "1061053",
+"register_url": "https://register.fca.org.uk/s/search?q=1061053&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "21/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
+"website": "www.svelland.com"
+},
 "1061351": {
 "_enriched": true,
 "active": true,
@@ -4813,6 +4842,35 @@
 "status_date": "09/11/2026",
 "status_detail": "FCA Authorised; may deal in CFDs, rolling spot forex (professional clients only)",
 "website": ""
+},
+"1063056": {
+"_enriched": true,
+"active": true,
+"city": "London",
+"email": "",
+"extra": {
+"business_type": "Institutional / prime broker or liquidity provider (guess)",
+"clients": "professional clients only",
+"companies_house": "OC461213",
+"phone": "+442080783280",
+"postcode": "W1J 8BB",
+"vertical": "CFD"
+},
+"jurisdiction": "GB",
+"key": "fca_cfd:1063056",
+"lei": "",
+"licence_type": "CFD / FX provider (FCA permission to deal in CFDs)",
+"name": "CAHOW CAPITAL LLP",
+"passports": "",
+"reference": "1063056",
+"register_url": "https://register.fca.org.uk/s/search?q=1063056&type=Companies",
+"regulator": "FCA",
+"services": "",
+"source": "fca_cfd",
+"status": "Active",
+"status_date": "11/12/2026",
+"status_detail": "FCA Authorised; may deal in CFDs, spread bets, rolling spot forex (professional clients only)",
+"website": "www.cahowcapital.com"
 },
 "1063561": {
 "_enriched": true,
@@ -89046,7 +89104,7 @@
 },
 "last_cfd_recheck": "2026-12-20",
 "last_full_recheck": "",
-"last_wide_frontier": "2026-12-16",
+"last_wide_frontier": "2026-12-23",
 "max_frn_seen": 1068848,
 "seed": {
 "checked": 1151401,
@@ -91385,7 +91443,7 @@
 "website": "www.odola.com"
 },
 "1044552": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91412,7 +91470,7 @@
 "website": ""
 },
 "1045688": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91439,7 +91497,7 @@
 "website": ""
 },
 "1047222": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "LONDON",
@@ -91466,7 +91524,7 @@
 "website": "www.remitly.com"
 },
 "1047531": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91493,7 +91551,7 @@
 "website": "www.nsave.com"
 },
 "1050385": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91520,7 +91578,7 @@
 "website": "www.computershare.com"
 },
 "1051568": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91547,7 +91605,7 @@
 "website": "www.aspireapp.com"
 },
 "1052174": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "",
@@ -91574,7 +91632,7 @@
 "website": "www.marex.com"
 },
 "1052569": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "Marlow",
@@ -91601,7 +91659,7 @@
 "website": "www.zovel.com"
 },
 "1053980": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91628,7 +91686,7 @@
 "website": "www.yapily.com"
 },
 "1054295": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "London",
@@ -91655,7 +91713,7 @@
 "website": ""
 },
 "1055683": {
-"_checked": "2026-12-22",
+"_checked": "2026-12-23",
 "_enriched": 2,
 "active": true,
 "city": "",
