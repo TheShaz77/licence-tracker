@@ -27,8 +27,8 @@
 "currency": "GBP",
 "employees": 153,
 "name": "Grand Pier Limited",
-"period": "2025-03-30",
-"revenue": 6557887.0
+"period": "2026-03-30",
+"revenue": 6852862.0
 },
 "ch:00189439": {
 "employees": 0,
@@ -504,7 +504,7 @@
 "ch:00998813": {
 "employees": 1,
 "name": "CORBETT BOOKMAKERS LTD",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:01005558": {
 "employees": 15,
@@ -633,7 +633,7 @@
 "ch:01161893": {
 "employees": 0,
 "name": "WILLIAM T. CORBETT (COURSE) LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:01162964": {
 "employees": 0,
@@ -1621,6 +1621,11 @@
 "name": "VILLAGE ROOTS (FRAMPTON) LIMITED",
 "period": "2025-06-29"
 },
+"ch:02367417": {
+"employees": 4,
+"name": "HAMAYON EXCHANGE LTD",
+"period": "2026-03-31"
+},
 "ch:02374162": {
 "employees": 0,
 "name": "MERCHANT SERVICES LIMITED",
@@ -2588,6 +2593,11 @@
 "employees": 1,
 "name": "PRICEWATCH LIMITED",
 "period": "2025-04-30"
+},
+"ch:03350371": {
+"employees": 0,
+"name": "HOSPICE OF THE GOOD SHEPHERD PROMOTIONS LIMITED",
+"period": "2026-03-31"
 },
 "ch:03352708": {
 "employees": 0,
@@ -3799,6 +3809,13 @@
 "name": "Pontypool Automatics Ltd",
 "period": "2025-07-31"
 },
+"ch:04064060": {
+"currency": "GBP",
+"employees": 22,
+"name": "INVESTMENT QUORUM LIMITED",
+"period": "2026-09-30",
+"revenue": 4043477.0
+},
 "ch:04066614": {
 "employees": 0,
 "name": "SNJ Stores Limited",
@@ -4559,6 +4576,11 @@
 "name": "Jahangir Hussain Limited",
 "period": "2026-02-28"
 },
+"ch:04378072": {
+"employees": 0,
+"name": "Mediatheme Limited",
+"period": "2026-03-31"
+},
 "ch:04382284": {
 "employees": 0,
 "name": "HOUGHTON SERVICE STATION LIMITED",
@@ -5292,6 +5314,11 @@
 "employees": 4,
 "name": "SWEETBIRD LIMITED",
 "period": "2025-04-30"
+},
+"ch:04565352": {
+"employees": 0,
+"name": "Financial Aims Ltd",
+"period": "2026-03-31"
 },
 "ch:04566563": {
 "employees": 2,
@@ -6122,6 +6149,11 @@
 "name": "MANOR COMMUNITY PHARMACY LIMITED",
 "period": "2025-06-30"
 },
+"ch:04794244": {
+"employees": 43,
+"name": "Edison Investment Research Limited",
+"period": "2025-12-31"
+},
 "ch:04794419": {
 "employees": 1,
 "name": "C. W. H. Racing Club Limited",
@@ -6793,7 +6825,7 @@
 "ch:05023444": {
 "employees": 6,
 "name": "ITAP GROUP LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:05024440": {
 "employees": 5,
@@ -7267,7 +7299,7 @@
 "ch:05148798": {
 "employees": 0,
 "name": "Poulter &amp; Booth Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:05150062": {
 "employees": 11,
@@ -7642,9 +7674,9 @@
 "period": "2025-03-31"
 },
 "ch:05242871": {
-"employees": 5,
+"employees": 6,
 "name": "THE POCKET ROCKET LIMITED",
-"period": "2025-09-30"
+"period": "2026-09-30"
 },
 "ch:05243811": {
 "employees": 9,
@@ -8096,7 +8128,7 @@
 "ch:05372854": {
 "employees": 2,
 "name": "Lancore Ltd",
-"period": "2025-03-30"
+"period": "2026-03-30"
 },
 "ch:05372982": {
 "employees": 0,
@@ -10837,7 +10869,7 @@
 "ch:06235175": {
 "employees": 0,
 "name": "SPORTSBOOK LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:06235374": {
 "employees": 14,
@@ -14692,7 +14724,7 @@
 "ch:07188369": {
 "employees": 2,
 "name": "Diamond Games Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:07190359": {
 "employees": 10,
@@ -14953,6 +14985,13 @@
 "employees": 4,
 "name": "Ghag North East Ltd",
 "period": "2026-03-31"
+},
+"ch:07225900": {
+"currency": "USD",
+"employees": 4,
+"name": "ABANS GLOBAL LIMITED",
+"period": "2026-03-31",
+"revenue": 3016837.0
 },
 "ch:07227848": {
 "employees": 0,
@@ -17942,9 +17981,9 @@
 "period": "2024-12-31"
 },
 "ch:07743120": {
-"employees": 1,
+"employees": 0,
 "name": "THE PROFESSIONAL FUNDRAISER LIMITED",
-"period": "2025-03-29"
+"period": "2026-03-29"
 },
 "ch:07744075": {
 "employees": 5,
@@ -19442,9 +19481,9 @@
 "period": "2025-06-30"
 },
 "ch:07989136": {
-"employees": 8,
+"employees": 9,
 "name": "APFIN LTD",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:07990435": {
 "currency": "GBP",
@@ -22216,9 +22255,9 @@
 "period": "2026-01-31"
 },
 "ch:08403673": {
-"employees": 28,
+"employees": 29,
 "name": "G Gaming Limited",
-"period": "2025-06-30"
+"period": "2026-06-30"
 },
 "ch:08409414": {
 "employees": 1,
@@ -23232,9 +23271,9 @@
 "period": "2025-10-31"
 },
 "ch:08596151": {
-"employees": 1,
-"name": "LOTTERY FUNDRAISING SERVICES LTD",
-"period": "2025-04-05"
+"employees": 48,
+"name": "LOTTERY FUNDRAISING SERVICES",
+"period": "2026-03-31"
 },
 "ch:08597062": {
 "employees": 6,
@@ -27381,7 +27420,7 @@
 "ch:09212141": {
 "employees": 17,
 "name": "TOWER LOTTERY PARTNERSHIP LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:09212182": {
 "employees": 0,
@@ -30374,7 +30413,7 @@
 "ch:09660317": {
 "employees": 0,
 "name": "ACQUIRED LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:09660830": {
 "employees": 3,
@@ -31277,6 +31316,11 @@
 "name": "TARA SONS LTD",
 "period": "2026-09-30"
 },
+"ch:09777255": {
+"employees": 0,
+"name": "Saveable Limited",
+"period": "2026-03-31"
+},
 "ch:09777810": {
 "employees": 3,
 "name": "S &amp; K (MCR) LTD",
@@ -31578,6 +31622,13 @@
 "employees": 4,
 "name": "ERCIYES LIMITED",
 "period": "2025-11-30"
+},
+"ch:09811258": {
+"currency": "GBP",
+"employees": 2,
+"name": "SALONICA CAPITAL LIMITED",
+"period": "2026-03-31",
+"revenue": 421109.0
 },
 "ch:09812445": {
 "employees": 13,
@@ -31950,9 +32001,9 @@
 "period": "2025-11-30"
 },
 "ch:09858266": {
-"employees": 0,
+"employees": 48,
 "name": "SHUA LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:09858515": {
 "employees": 2,
@@ -32821,6 +32872,11 @@
 "ch:10072744": {
 "employees": 0,
 "name": "CARTHAGO LTD",
+"period": "2026-03-31"
+},
+"ch:10091224": {
+"employees": 11,
+"name": "AMULET PRIVATE OFFICE LIMITED",
 "period": "2026-03-31"
 },
 "ch:10091816": {
@@ -35900,6 +35956,11 @@
 "name": "TAYKA LTD",
 "period": "2026-03-31"
 },
+"ch:10574930": {
+"employees": 1,
+"name": "Prostream FX Ltd",
+"period": "2025-12-31"
+},
 "ch:10590239": {
 "employees": 5,
 "name": "BVMG LIMITED",
@@ -36142,10 +36203,10 @@
 },
 "ch:10661695": {
 "currency": "GBP",
-"employees": 13,
-"name": "MY EU PAY LTD.",
-"period": "2025-03-31",
-"revenue": 11326696.0
+"employees": 18,
+"name": "MY EU PAY LIMITED",
+"period": "2026-03-31",
+"revenue": 9309099.0
 },
 "ch:10661881": {
 "employees": 12,
@@ -38464,6 +38525,11 @@
 "employees": 6,
 "name": "Premier Retail Stores Ltd",
 "period": "2025-07-31"
+},
+"ch:10882520": {
+"employees": 96,
+"name": "WINTERMUTE TRADING LTD",
+"period": "2025-12-31"
 },
 "ch:10883130": {
 "employees": 11,
@@ -41054,6 +41120,13 @@
 "name": "The Seat Lottery Society",
 "period": "2026-01-31"
 },
+"ch:11185551": {
+"currency": "GBP",
+"employees": 2,
+"name": "CUBLOX LIMITED",
+"period": "2026-03-31",
+"revenue": 2717520.0
+},
 "ch:11190127": {
 "employees": 0,
 "name": "R &amp; R EUROPE LTD",
@@ -42450,7 +42523,7 @@
 "ch:11341948": {
 "employees": 0,
 "name": "TRIPLE TEE FAST CONNECT LTD.",
-"period": "2025-05-31"
+"period": "2026-05-31"
 },
 "ch:11342102": {
 "employees": 5,
@@ -47573,8 +47646,8 @@
 },
 "ch:11854847": {
 "employees": 2,
-"name": "SOCCER POTS LIMITED",
-"period": "2025-03-31"
+"name": "Soccer Pots Limited",
+"period": "2026-03-31"
 },
 "ch:11854897": {
 "employees": 0,
@@ -54394,11 +54467,9 @@
 "period": "2026-01-31"
 },
 "ch:12431685": {
-"currency": "GBP",
-"employees": 2,
-"name": "Finthesis Ltd",
-"period": "2025-01-31",
-"revenue": 2007825.0
+"employees": 0,
+"name": "FINTHESIS LTD",
+"period": "2026-01-31"
 },
 "ch:12431718": {
 "employees": 0,
@@ -55814,7 +55885,7 @@
 "ch:12578874": {
 "employees": 1,
 "name": "COLIBRIX LIMITED",
-"period": "2025-04-30"
+"period": "2025-12-31"
 },
 "ch:12580180": {
 "employees": 3,
@@ -57803,6 +57874,11 @@
 "employees": 12,
 "name": "SSDDK LTD",
 "period": "2025-08-31"
+},
+"ch:12866788": {
+"employees": 0,
+"name": "EXEPAY LTD",
+"period": "2026-03-31"
 },
 "ch:12868109": {
 "employees": 3,
@@ -72411,7 +72487,7 @@
 "ch:14708945": {
 "employees": 2,
 "name": "JPS GAMING &amp; LEISURE LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:14709245": {
 "employees": 3,
@@ -81661,8 +81737,8 @@
 },
 "ch:15660845": {
 "employees": 0,
-"name": "PLUM NEWCO LIMITED",
-"period": "2025-03-31"
+"name": "Plum Fintech Payments Limited",
+"period": "2026-03-31"
 },
 "ch:15660885": {
 "employees": 4,
@@ -87855,6 +87931,13 @@
 "name": "Global Leisure Partners LLP",
 "period": "2026-03-31"
 },
+"ch:OC308135": {
+"currency": "GBP",
+"employees": 5,
+"name": "Horizon3 Investment Management LLP",
+"period": "2026-03-31",
+"revenue": 13907.0
+},
 "ch:OC308319": {
 "currency": "GBP",
 "employees": 11,
@@ -87969,6 +88052,11 @@
 "name": "HEMERA CAPITAL MANAGEMENT LLP",
 "period": "2026-03-31"
 },
+"ch:OC342915": {
+"employees": 0,
+"name": "ADG CAPITAL MANAGEMENT LLP",
+"period": "2026-03-31"
+},
 "ch:OC344617": {
 "currency": "GBP",
 "employees": 0,
@@ -88046,6 +88134,11 @@
 "employees": 0,
 "name": "APFS Financial Solutions LLP",
 "period": "2025-03-31"
+},
+"ch:OC363584": {
+"employees": 0,
+"name": "GLIDER TRADING LLP",
+"period": "2026-03-31"
 },
 "ch:OC363748": {
 "employees": 0,
@@ -88130,6 +88223,11 @@
 "name": "FODENS LLP",
 "period": "2026-03-31"
 },
+"ch:OC420189": {
+"employees": 0,
+"name": "ADG SECURITIES LLP",
+"period": "2026-03-31"
+},
 "ch:OC421665": {
 "currency": "GBP",
 "employees": 7,
@@ -88157,7 +88255,7 @@
 "ch:OC425438": {
 "employees": 4,
 "name": "Paul Brown LLP",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:OC426876": {
 "currency": "GBP",
@@ -88272,10 +88370,10 @@
 },
 "ch:OC450608": {
 "currency": "GBP",
-"employees": 0,
+"employees": 1,
 "name": "Camrose Capital Investment Partners LLP",
-"period": "2025-03-31",
-"revenue": 807053.0
+"period": "2026-03-31",
+"revenue": 5118205.0
 },
 "ch:OC450805": {
 "employees": 2,
@@ -88317,6 +88415,11 @@
 "ch:OC457099": {
 "employees": 1,
 "name": "Haverstock Capital LLP",
+"period": "2026-03-31"
+},
+"ch:OC457264": {
+"employees": 2,
+"name": "LEESIDE CAPITAL PARTNERS LLP",
 "period": "2026-03-31"
 },
 "ch:OC457716": {
@@ -88424,7 +88527,7 @@
 "ch:SC066876": {
 "employees": 0,
 "name": "BELLMATIC LEISURE LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:SC072426": {
 "currency": "GBP",
@@ -91757,7 +91860,7 @@
 "ch:SC692920": {
 "employees": 3,
 "name": "Pubtech Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:SC693359": {
 "employees": 16,
@@ -93798,6 +93901,11 @@
 "name": "Vd Shops Ltd",
 "period": "2026-02-28"
 },
+"ch:SC839827": {
+"employees": 1,
+"name": "Subtech Ltd",
+"period": "2026-03-31"
+},
 "ch:SC845252": {
 "employees": 3,
 "name": "HALDANE TAY STORE LTD",
@@ -93820,7 +93928,7 @@
 "name": "RAEBURN CHRISTIE CLARK &amp; WALLACE LLP",
 "period": "2026-03-31"
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-22.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-23.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -93911,6 +94019,7 @@
 "Accounts_Bulk_Data-2026-12-18.zip",
 "Accounts_Bulk_Data-2026-12-19.zip",
 "Accounts_Bulk_Data-2026-12-22.zip",
+"Accounts_Bulk_Data-2026-12-23.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -94080,6 +94189,8 @@
 "igm_gb:102636": "17552202",
 "igm_gb:102711": "17138611",
 "igm_gb:102769": "16846421",
+"igm_gb:102897": "17436367",
+"igm_gb:102898": "16781506",
 "igm_gb:1034": "03822566",
 "igm_gb:104": "15987929",
 "igm_gb:10508": "05031615",
@@ -95773,7 +95884,7 @@
 ]
 },
 "q:Q110778747": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -95832,7 +95943,7 @@
 ]
 },
 "q:Q111355785": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -96465,7 +96576,7 @@
 ]
 },
 "q:Q1151402": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 1300.0,
 "employees_year": "",
 "linkedin": "",
@@ -96716,7 +96827,7 @@
 ]
 },
 "q:Q116973080": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 26.0,
 "employees_year": "2020",
 "linkedin": "",
@@ -97010,7 +97121,7 @@
 ]
 },
 "q:Q120973101": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -98339,7 +98450,7 @@
 ]
 },
 "q:Q1300943": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 775.0,
 "employees_year": "2024",
 "linkedin": "",
@@ -98952,13 +99063,13 @@
 ]
 },
 "q:Q131907874": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "EUR",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
-"revenue": 10919531.0,
-"revenue_year": "2024",
+"revenue": 7619522.0,
+"revenue_year": "2025",
 "sites": [
 "https://spark.ngo"
 ]
@@ -99425,7 +99536,7 @@
 ]
 },
 "q:Q135683185": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "PayPal Holdings",
@@ -99894,7 +100005,7 @@
 ]
 },
 "q:Q137272273": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -100728,7 +100839,7 @@
 ]
 },
 "q:Q137779199": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -100917,7 +101028,7 @@
 ]
 },
 "q:Q138932758": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 26.0,
 "employees_year": "2025",
 "linkedin": "",
@@ -101579,7 +101690,7 @@
 ]
 },
 "q:Q142262248": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "https://www.linkedin.com/company/hansen-&-heinrich-ag",
 "parent": "",
 "parent_linkedin": "",
@@ -103533,7 +103644,7 @@
 ]
 },
 "q:Q14715762": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 159.0,
 "employees_year": "2020",
 "linkedin": "",
@@ -103763,7 +103874,7 @@
 ]
 },
 "q:Q1508234": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "Cerberus Capital Management",
 "parent_linkedin": "https://www.linkedin.com/company/cerberus-capital-management",
@@ -104361,7 +104472,7 @@
 ]
 },
 "q:Q1522721": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -104431,17 +104542,20 @@
 ]
 },
 "q:Q153417": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
-"employees": 453000.0,
-"employees_year": "2018",
+"employees": 403000.0,
+"employees_year": "2026",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
-"revenue": 148258000000.0,
-"revenue_year": "2022",
+"revenue": 147600000000.0,
+"revenue_year": "2026",
 "sites": [
-"https://www.kroger.com"
+"https://www.kroger.com",
+"https://thekrogercozerohungerzerowastefoundation.com",
+"https://ir.kroger.com",
+"https://www.thekrogerco.com"
 ]
 },
 "q:Q1535595": {
@@ -104463,7 +104577,7 @@
 ]
 },
 "q:Q15401349": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 3830.0,
 "employees_year": "2020",
 "linkedin": "",
@@ -105636,7 +105750,7 @@
 ]
 },
 "q:Q16920292": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 1300.0,
 "employees_year": "2024",
 "linkedin": "https://www.linkedin.com/company/imc-financial-markets",
@@ -105666,14 +105780,14 @@
 ]
 },
 "q:Q16959310": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
 "sites": []
 },
 "q:Q16968655": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -105696,7 +105810,7 @@
 ]
 },
 "q:Q16973118": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -105769,7 +105883,7 @@
 ]
 },
 "q:Q17001443": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -107026,7 +107140,7 @@
 ]
 },
 "q:Q18205529": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -107640,7 +107754,7 @@
 ]
 },
 "q:Q186047": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 797.0,
 "employees_year": "2020",
 "linkedin": "",
@@ -108035,7 +108149,7 @@
 ]
 },
 "q:Q1917753": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -108199,7 +108313,7 @@
 ]
 },
 "q:Q193559": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 336.0,
 "employees_year": "2021",
 "linkedin": "",
@@ -108210,7 +108324,7 @@
 ]
 },
 "q:Q1937850": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 17500.0,
 "employees_year": "2022",
 "linkedin": "",
@@ -109735,13 +109849,13 @@
 ]
 },
 "q:Q2299472": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
-"revenue": 10424874.0,
-"revenue_year": "2023",
+"revenue": 10393773.0,
+"revenue_year": "2024",
 "sites": [
 "https://www.fellowshipfnd.com"
 ]
@@ -110740,7 +110854,7 @@
 ]
 },
 "q:Q23133268": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -111721,7 +111835,7 @@
 ]
 },
 "q:Q25775": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -112166,7 +112280,7 @@
 ]
 },
 "q:Q2831861": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "employees": 250000.0,
 "employees_year": "",
@@ -112176,7 +112290,7 @@
 "revenue": 77649700000.0,
 "revenue_year": "2022",
 "sites": [
-"https://www.albertsonscompanies.com"
+"https://albertsonscompanies.com/home/default.aspx"
 ]
 },
 "q:Q28401169": {
@@ -112481,7 +112595,7 @@
 ]
 },
 "q:Q28971925": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -112554,7 +112668,7 @@
 ]
 },
 "q:Q2902305": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -112667,7 +112781,7 @@
 "sites": []
 },
 "q:Q295774": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 4800.0,
 "employees_year": "2020",
 "linkedin": "",
@@ -112891,7 +113005,7 @@
 ]
 },
 "q:Q30257887": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -113304,7 +113418,7 @@
 ]
 },
 "q:Q3272257": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -113448,7 +113562,7 @@
 ]
 },
 "q:Q3492905": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 5500.0,
 "employees_year": "",
 "linkedin": "",
@@ -113459,7 +113573,7 @@
 ]
 },
 "q:Q3511946": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -113571,7 +113685,7 @@
 ]
 },
 "q:Q3658429": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 82000.0,
 "employees_year": "",
 "linkedin": "",
@@ -113657,7 +113771,7 @@
 ]
 },
 "q:Q38819634": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -113867,7 +113981,7 @@
 ]
 },
 "q:Q43895808": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -114153,7 +114267,7 @@
 ]
 },
 "q:Q4746242": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -114320,7 +114434,7 @@
 ]
 },
 "q:Q483551": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "employees": 2330000.0,
 "employees_year": "2024",
@@ -114834,7 +114948,7 @@
 ]
 },
 "q:Q509255": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -115043,7 +115157,7 @@
 ]
 },
 "q:Q5291323": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -115150,7 +115264,7 @@
 ]
 },
 "q:Q540891": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -115428,25 +115542,25 @@
 ]
 },
 "q:Q5570289": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
-"revenue": 1536139.0,
-"revenue_year": "2023",
+"revenue": 2258649.0,
+"revenue_year": "2024",
 "sites": [
 "http://www.globalexchange.org"
 ]
 },
 "q:Q55804268": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
-"revenue": 7962438.0,
-"revenue_year": "2023",
+"revenue": 7483781.0,
+"revenue_year": "2024",
 "sites": [
 "http://www.shanti.org"
 ]
@@ -115903,7 +116017,7 @@
 ]
 },
 "q:Q5972276": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -115938,7 +116052,7 @@
 ]
 },
 "q:Q601321": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -116180,7 +116294,7 @@
 ]
 },
 "q:Q65": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -116261,7 +116375,7 @@
 ]
 },
 "q:Q65760793": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -116270,7 +116384,7 @@
 ]
 },
 "q:Q65881": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -116300,7 +116414,7 @@
 ]
 },
 "q:Q6654568": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 1231.0,
 "employees_year": "2020",
 "linkedin": "",
@@ -116350,7 +116464,7 @@
 ]
 },
 "q:Q672170": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -116600,7 +116714,7 @@
 ]
 },
 "q:Q6886673": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 489.0,
 "employees_year": "2020",
 "linkedin": "",
@@ -116694,7 +116808,7 @@
 "sites": []
 },
 "q:Q7002903": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 1488.0,
 "employees_year": "",
 "linkedin": "",
@@ -116945,7 +117059,7 @@
 ]
 },
 "q:Q739084": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "employees": 68108.0,
 "employees_year": "2020",
@@ -117130,7 +117244,7 @@
 "sites": []
 },
 "q:Q752941": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 175000.0,
 "employees_year": "",
 "linkedin": "",
@@ -117324,7 +117438,7 @@
 ]
 },
 "q:Q7692685": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -117412,7 +117526,7 @@
 ]
 },
 "q:Q7800861": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -117442,7 +117556,7 @@
 ]
 },
 "q:Q7850758": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -117463,7 +117577,7 @@
 ]
 },
 "q:Q7899844": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -117472,7 +117586,7 @@
 ]
 },
 "q:Q7934906": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -117481,7 +117595,7 @@
 ]
 },
 "q:Q7935247": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -117519,7 +117633,7 @@
 ]
 },
 "q:Q795486": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "employees": 30000.0,
 "employees_year": "",
 "linkedin": "",
@@ -117969,7 +118083,7 @@
 ]
 },
 "q:Q841458": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -118186,7 +118300,7 @@
 ]
 },
 "q:Q917131": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "currency": "USD",
 "linkedin": "",
 "parent": "",
@@ -118300,7 +118414,7 @@
 ]
 },
 "q:Q946080": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -118309,7 +118423,7 @@
 ]
 },
 "q:Q948360": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "",
 "parent": "",
 "parent_linkedin": "",
@@ -118339,7 +118453,7 @@
 ]
 },
 "q:Q95552428": {
-"checked": "2026-11-23",
+"checked": "2026-12-23",
 "linkedin": "https://www.linkedin.com/company/molliepayments",
 "parent": "",
 "parent_linkedin": "",
@@ -248132,93 +248246,93 @@
 "website": "https://zyvest.com"
 },
 "wd:cc": {
-"AD": "2026-12-22",
-"AE": "2026-12-22",
-"AR": "2026-12-22",
-"AT": "2026-12-22",
-"AU": "2026-12-22",
-"AW": "2026-12-22",
-"BD": "2026-12-22",
-"BE": "2026-12-22",
-"BG": "2026-12-22",
-"BM": "2026-12-22",
-"BN": "2026-12-22",
-"BR": "2026-12-22",
-"BS": "2026-12-22",
-"BZ": "2026-12-22",
-"CA": "2026-12-22",
-"CH": "2026-12-22",
-"CL": "2026-12-22",
-"CO": "2026-12-22",
-"CR": "2026-12-22",
-"CW": "2026-12-22",
-"CY": "2026-12-22",
-"CZ": "2026-12-22",
-"DE": "2026-12-22",
-"DK": "2026-12-22",
-"DO": "2026-12-22",
-"EC": "2026-12-22",
-"EE": "2026-12-22",
-"EG": "2026-12-22",
-"ES": "2026-12-22",
-"ET": "2026-12-22",
-"FI": "2026-12-22",
-"FJ": "2026-12-22",
-"FR": "2026-12-22",
-"GB": "2026-12-22",
-"GE": "2026-12-22",
-"GG": "2026-12-22",
-"GM": "2026-12-22",
-"GR": "2026-12-22",
-"HK": "2026-12-22",
-"HR": "2026-12-22",
-"HU": "2026-12-22",
-"ID": "2026-12-22",
-"IE": "2026-12-22",
-"IM": "2026-12-22",
-"IN": "2026-12-22",
-"IS": "2026-12-22",
-"IT": "2026-12-22",
-"JE": "2026-12-22",
-"KR": "2026-12-22",
-"LI": "2026-12-22",
-"LT": "2026-12-22",
-"LU": "2026-12-22",
-"LV": "2026-12-22",
-"MC": "2026-12-22",
-"MD": "2026-12-22",
-"ME": "2026-12-22",
-"MN": "2026-12-22",
-"MT": "2026-12-22",
-"MU": "2026-12-22",
-"MW": "2026-12-22",
-"MY": "2026-12-22",
-"NA": "2026-12-22",
-"NG": "2026-12-22",
-"NL": "2026-12-22",
-"NO": "2026-12-22",
-"NZ": "2026-12-22",
-"OM": "2026-12-22",
-"PL": "2026-12-22",
-"PT": "2026-12-22",
-"RO": "2026-12-22",
-"RS": "2026-12-22",
-"SC": "2026-12-22",
-"SE": "2026-12-22",
-"SG": "2026-12-22",
-"SI": "2026-12-22",
-"SK": "2026-12-22",
-"SM": "2026-12-22",
-"TC": "2026-12-22",
-"TH": "2026-12-22",
-"TO": "2026-12-22",
-"TR": "2026-12-22",
-"TW": "2026-12-22",
-"US": "2026-12-22",
-"UY": "2026-12-22",
-"VC": "2026-12-22",
-"VG": "2026-12-22",
-"ZA": "2026-12-22"
+"AD": "2026-12-23",
+"AE": "2026-12-23",
+"AR": "2026-12-23",
+"AT": "2026-12-23",
+"AU": "2026-12-23",
+"AW": "2026-12-23",
+"BD": "2026-12-23",
+"BE": "2026-12-23",
+"BG": "2026-12-23",
+"BM": "2026-12-23",
+"BN": "2026-12-23",
+"BR": "2026-12-23",
+"BS": "2026-12-23",
+"BZ": "2026-12-23",
+"CA": "2026-12-23",
+"CH": "2026-12-23",
+"CL": "2026-12-23",
+"CO": "2026-12-23",
+"CR": "2026-12-23",
+"CW": "2026-12-23",
+"CY": "2026-12-23",
+"CZ": "2026-12-23",
+"DE": "2026-12-23",
+"DK": "2026-12-23",
+"DO": "2026-12-23",
+"EC": "2026-12-23",
+"EE": "2026-12-23",
+"EG": "2026-12-23",
+"ES": "2026-12-23",
+"ET": "2026-12-23",
+"FI": "2026-12-23",
+"FJ": "2026-12-23",
+"FR": "2026-12-23",
+"GB": "2026-12-23",
+"GE": "2026-12-23",
+"GG": "2026-12-23",
+"GM": "2026-12-23",
+"GR": "2026-12-23",
+"HK": "2026-12-23",
+"HR": "2026-12-23",
+"HU": "2026-12-23",
+"ID": "2026-12-23",
+"IE": "2026-12-23",
+"IM": "2026-12-23",
+"IN": "2026-12-23",
+"IS": "2026-12-23",
+"IT": "2026-12-23",
+"JE": "2026-12-23",
+"KR": "2026-12-23",
+"LI": "2026-12-23",
+"LT": "2026-12-23",
+"LU": "2026-12-23",
+"LV": "2026-12-23",
+"MC": "2026-12-23",
+"MD": "2026-12-23",
+"ME": "2026-12-23",
+"MN": "2026-12-23",
+"MT": "2026-12-23",
+"MU": "2026-12-23",
+"MW": "2026-12-23",
+"MY": "2026-12-23",
+"NA": "2026-12-23",
+"NG": "2026-12-23",
+"NL": "2026-12-23",
+"NO": "2026-12-23",
+"NZ": "2026-12-23",
+"OM": "2026-12-23",
+"PL": "2026-12-23",
+"PT": "2026-12-23",
+"RO": "2026-12-23",
+"RS": "2026-12-23",
+"SC": "2026-12-23",
+"SE": "2026-12-23",
+"SG": "2026-12-23",
+"SI": "2026-12-23",
+"SK": "2026-12-23",
+"SM": "2026-12-23",
+"TC": "2026-12-23",
+"TH": "2026-12-23",
+"TO": "2026-12-23",
+"TR": "2026-12-23",
+"TW": "2026-12-23",
+"US": "2026-12-23",
+"UY": "2026-12-23",
+"VC": "2026-12-23",
+"VG": "2026-12-23",
+"ZA": "2026-12-23"
 },
 "wd:lei:097900CAKA0000233454": {
 "checked": "2026-12-11",
