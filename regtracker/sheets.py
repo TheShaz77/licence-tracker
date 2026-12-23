@@ -365,7 +365,8 @@ def publish(records: list, change_rows: list, run_info: dict, log, per_country: 
         except (OSError, ValueError):
             marks = {}
     try:
-        readable = [t for t in existing if t not in ("Summary", "Changes", "Source check")]
+        # Only read row data from tabs this run owns. Other worksheets may be private.
+        readable = [t for t in tabs if t in existing and t not in ("Summary", "Changes", "Source check")]
         marks.update(read_marks(sh, readable))          # what is on the sheet now wins for tabs that exist
         if marks_file is not None:
             os.makedirs(os.path.dirname(str(marks_file)) or ".", exist_ok=True)
