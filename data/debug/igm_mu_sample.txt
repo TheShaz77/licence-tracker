@@ -76,6 +76,23 @@ first lines:
 '                <base href="https://booksystem.mu/" />'
 '\t<meta http-equiv="content-type" content="text/html; charset=utf-8" />'
 
+url: https://gra.govmu.org/gra/?page_id=1382
+bytes: 113461  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html>'
+'<html lang="en-US">'
+'<head>'
+'<meta charset="UTF-8">'
+'<meta name="viewport" content="width=device-width, initial-scale=1">'
+'<link rel="profile" href="https://gmpg.org/xfn/11">'
+''
+'<title>Licencees &#8211; Gambling Regulatory Authority</title>'
+
 url: https://www.casinosofmauritius.mu/about-us
 bytes: 51146  starts: b'<!DOCTYP'
 error: None
@@ -126,6 +143,16 @@ first lines:
 '    <title> SMS PARIAZ LTD</title>'
 '    <link rel="stylesheet" href="https://www.smspariaz.com/style/reset.css"/>'
 '    <!-- reference your copy Font Awesome here (from our CDN or by hosting yourself) -->'
+
+url: https://gra.govmu.org/gra/wp-content/uploads/2021/02/Conditions-for-SMS-PARIAZ-LTD-Bookmaker-Local-Horse-Race.pdf
+bytes: 100557  starts: b'%PDF-1.7'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'(binary)'
 
 url: https://gra.govmu.org/gra/wp-content/uploads/2026/03/GRA-PRESS-COMMUNIQUE-SUSPENSION-OF-BET-593-LTD-LICENCES-WITH-IMMEDIATE-EFFECT-04.03.2026.pdf
 bytes: 165415  starts: b'%PDF-1.7'
@@ -216,7 +243,7 @@ first lines:
 '<meta name="title" content="SIC | Hospitality and Entertainment Cluster">'
 
 url: https://lexpress.mu/article/350113/bookmakers-course-gra-deboutee-cour
-bytes: 131617  starts: b'<!DOCTYP'
+bytes: 132238  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -229,11 +256,11 @@ first lines:
 '<head>'
 '    <meta charset="utf-8">'
 '    <meta name="viewport" content="width=device-width, initial-scale=1">'
-'    <meta name="csrf-token" content="b66aIKcaBigXSJzdvfgncU8SQmKnamIgesaL0Fgi">'
+'    <meta name="csrf-token" content="4APXw43ooPOJwxxbAjqbzoRnNEzXmb0dhAYmpkVt">'
 ''
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 273335  starts: b'<!DOCTYP'
+bytes: 272835  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -250,7 +277,7 @@ first lines:
 '<p>À l’appel de l’affaire, la GRA, représentée par l’avouée Saya Ragavoodoo, a déposé un affidavit en réplique à celui des bookmakers déposé le 4 février 2019. Me Jaykar Gujadhur, Senior Attorney, représentant les bookmakers s’est quant à lui référé au cas de Stevebook Ltd v GRA où la GRA avait été '
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 272895  starts: b'<!DOCTYP'
+bytes: 272567  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
@@ -267,7 +294,7 @@ first lines:
 '<p>À l’appel de l’affaire, la GRA, représentée par l’avouée Saya Ragavoodoo, a déposé un affidavit en réplique à celui des bookmakers déposé le 4 février 2019. Me Jaykar Gujadhur, Senior Attorney, représentant les bookmakers s’est quant à lui référé au cas de Stevebook Ltd v GRA où la GRA avait été '
 
 url: https://defimedia.info/non-renouvellement-de-permis-des-bookmakers-contestent-une-decision-de-la-gra
-bytes: 272895  starts: b'<!DOCTYP'
+bytes: 272567  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']

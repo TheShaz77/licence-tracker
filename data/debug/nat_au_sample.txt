@@ -14,13 +14,3 @@ first lines:
 '<meta name="MobileOptimized" content="width" />'
 '<meta name="HandheldFriendly" content="true" />'
 '<meta name="viewport" content="width=device-width, initial-scale=1.0" />'
-
-url: https://www.asic.gov.au/online-services/search-asic-s-registers/professional-registers/
-bytes: 8436003  starts: b'[{"_id":'
-error: None
-columns used: {'name': 'CRED_LIC_NAME', 'type': 'REGISTER_NAME', 'id': 'CRED_LIC_NUM', 'lei': None, 'city': 'CRED_LIC_LOCALITY', 'date': 'CRED_LIC_START_DT', 'status': 'CRED_LIC_STATUS', 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': 'CRED_LIC_LOCALITY', 'end': None, 'exclude': None, 'require': None}
-headers: ['_id', 'REGISTER_NAME', 'CRED_LIC_NUM', 'CRED_LIC_NAME', 'CRED_LIC_START_DT', 'CRED_LIC_END_DT', 'CRED_LIC_STATUS', 'CRED_LIC_ABN_ACN', 'CRED_LIC_AFSL_NUM', 'CRED_LIC_STATUS_HISTORY', 'CRED_LIC_LOCALITY', 'CRED_LIC_STATE', 'CRED_LIC_PCODE', 'CRED_LIC_LAT', 'CRED_LIC_LNG', 'CRED_LIC_EDRS', 'CRED_LIC_BN', 'CRED_LIC_AUTHORISATIONS']
-data rows: 4300  kept: 4300
-type values: [('Credit Licence', 4300)]
-first lines:
-'[{"_id": 1, "REGISTER_NAME": "Credit Licence", "CRED_LIC_NUM": "219612", "CRED_LIC_NAME": "RELI CAPITAL LTD", "CRED_LIC_START_DT": "04/10/2010", "CRED_LIC_END_DT": null, "CRED_LIC_STATUS": "APPR", "CRED_LIC_ABN_ACN": "80005443292", "CRED_LIC_AFSL_NUM": "219612", "CRED_LIC_STATUS_HISTORY": null, "CRE'

@@ -46,12 +46,12 @@ first lines:
 ''
 
 url: https://www.cmfchile.cl/institucional/mercados/descargar_consulta?mercado=B&Estado=VI&entidad=TCEEM
-bytes: 430  starts: b'\xef\xbb\xbfR.U.T'
+bytes: 477  starts: b'\xef\xbb\xbfR.U.T'
 error: None
 columns used: {'name': 'Entidad', 'type': None, 'id': 'R.U.T.', 'lei': None, 'city': None, 'date': None, 'status': 'Seleccione: VigentesNo VigentesTodas', 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['R.U.T.', 'Entidad', 'Seleccione: VigentesNo VigentesTodas']
-data rows: 9  kept: 9
-type values: [('', 9)]
+data rows: 10  kept: 10
+type values: [('', 10)]
 first lines:
 'R.U.T.,Entidad,"Seleccione: VigentesNo VigentesTodas"'
 '96522900-0,"CRÉDITOS, ORGANIZACIÓN Y FINANZAS S.A.",Vigente'
@@ -59,8 +59,8 @@ first lines:
 '76265724-4,"INVERSIONES LP S.A.",Vigente'
 '85325100-3,"INVERSIONES Y TARJETAS S.A.",Vigente'
 '96623540-3,"MATIC KARD S.A.",Vigente'
+'77214066-5,"MERCADO PAGO EMISORA S.A.",Vigente'
 '96776000-5,"SOLVENTA TARJETAS S.A.",Vigente'
-'76967692-9,"TENPO PAYMENTS S.A.",Vigente'
 
 url: https://www.cmfchile.cl/institucional/mercados/descargar_consulta?mercado=B&Estado=VI&entidad=BCCOO
 bytes: 603  starts: b'\xef\xbb\xbfR.U.T'

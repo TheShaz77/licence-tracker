@@ -1,9 +1,9 @@
 url: https://olinda.bcb.gov.br/olinda/servico/Instituicoes_em_funcionamento/versao/v1/odata/SedesSociedades?$top=100000&$format=json
-bytes: 298401  starts: b'{"@odata'
+bytes: 297977  starts: b'{"@odata'
 error: None
 columns used: ['BAIRRO', 'CEP', 'CNPJ', 'COMPLEMENTO', 'DDD', 'ENDERECO', 'E_MAIL', 'MUNICIPIO', 'MUNICIPIO_IBGE', 'NOME_INSTITUICAO', 'SEGMENTO', 'SITIO_NA_INTERNET', 'TELEFONE', 'UF']
 headers: None
-data rows: 700  kept: 700
+data rows: 699  kept: 699
 type values: None
 first lines:
 '{"CNPJ": "39738065", "NOME_INSTITUICAO": "FFCRED SOCIEDADE DE CRÉDITO DIRETO S.A..", "SEGMENTO": "Sociedade de Crédito Direto", "ENDERECO": "AV. SETE DE SETEMBRO, N- 483", "COMPLEMENTO": "SALA 05D", "BAIRRO": "CENTRO", "CEP": "99700084", "MUNICIPIO": "ERECHIM", "UF": "RS", "DDD": "54", "TELEFONE": "'
