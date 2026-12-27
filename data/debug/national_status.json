@@ -195,9 +195,9 @@
   "date": "2026-12-27"
  },
  "ET": {
-  "NBE banks": "connection failed",
-  "NBE licensed money transfer agencies": "connection failed",
-  "NBE payment instrument issuers and payment system operators": "connection failed",
+  "NBE banks": "ok: 33 firms",
+  "NBE licensed money transfer agencies": "ok: 82 firms",
+  "NBE payment instrument issuers and payment system operators": "ok: 27 firms",
   "date": "2026-12-27",
   "nbe.gov.et homepage": "disabled: discovery probe (current jurisdictions/data only)"
  },
@@ -376,9 +376,9 @@
   "www.bnm.md homepage": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "ME": {
-  "CBCG register of banks": "disconnected",
-  "CBCG register of e-money institutions": "disconnected",
-  "CBCG register of payment institutions": "disconnected",
+  "CBCG register of banks": "read failed: no firms matched",
+  "CBCG register of e-money institutions": "read failed: no firms matched",
+  "CBCG register of payment institutions": "read failed: no firms matched",
   "date": "2026-12-27"
  },
  "MG": {
