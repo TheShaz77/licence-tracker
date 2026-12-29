@@ -1,5 +1,5 @@
 url: https://www.bcu.gub.uy/Servicios-Financieros-SSF/Paginas/bancos_Instituciones_Lst.aspx
-bytes: 128181  starts: b'\r\n<!DOCT'
+bytes: 128562  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'RAZÓN SOCIAL', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': 'TELÉFONO', 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['', 'RAZÓN SOCIAL', 'DIRECCIÓN', 'TELÉFONO', 'FAX']
@@ -16,7 +16,7 @@ first lines:
 '\tInstituciones'
 
 url: https://www.bcu.gub.uy/Servicios-Financieros-SSF/Paginas/emp_Trans_Fondos_Lst.aspx
-bytes: 125120  starts: b'\r\n<!DOCT'
+bytes: 125501  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'RAZÓN SOCIAL', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': 'TELÉFONO', 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['RAZÓN SOCIAL', 'DIRECCIÓN', 'TELÉFONO', 'FAX']
@@ -33,7 +33,7 @@ first lines:
 '\tEmpresas de Transferencia de Fondos'
 
 url: https://www.bcu.gub.uy/Servicios-Financieros-SSF/Paginas/emp_Serv_Fin_Lst.aspx
-bytes: 128662  starts: b'\r\n<!DOCT'
+bytes: 129043  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'RAZÓN SOCIAL', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': 'TELÉFONO', 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['RAZÓN SOCIAL', 'DIRECCIÓN', 'TELÉFONO', 'FAX']
@@ -50,7 +50,7 @@ first lines:
 '\tEmpresas de Servicios Financieros'
 
 url: https://www.bcu.gub.uy/Servicios-Financieros-SSF/Paginas/casas_Financieras_Lst.aspx
-bytes: 123047  starts: b'\r\n<!DOCT'
+bytes: 123428  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'RAZÓN SOCIAL', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': 'TELÉFONO', 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['RAZÓN SOCIAL', 'DIRECCIÓN', 'TELÉFONO', 'FAX']
@@ -67,7 +67,7 @@ first lines:
 '\tCasas Financieras'
 
 url: https://www.bcu.gub.uy/Servicios-Financieros-SSF/Paginas/casas_cambio.aspx
-bytes: 132911  starts: b'\r\n<!DOCT'
+bytes: 133292  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': 'RAZÓN SOCIAL', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': 'TELÉFONO', 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['RAZÓN SOCIAL', 'DIRECCIÓN', 'TELÉFONO', 'FAX']

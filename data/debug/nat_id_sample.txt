@@ -19,7 +19,7 @@ first lines:
 '(binary)'
 
 url: https://www.bi.go.id/en/layanan/informasi-perizinan/sistem-pembayaran/default.aspx
-bytes: 18910  starts: b'<!-- sav'
+bytes: 18912  starts: b'<!-- sav'
 error: RuntimeError('no matching table on the page; table headers were: []')
 columns used: None
 headers: None

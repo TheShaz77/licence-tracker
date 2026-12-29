@@ -1,16 +1,9 @@
 url: https://fra.gov.eg/en/%D8%B3%D8%AC%D9%84%D8%A7%D8%AA-%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84/page/{page}/
-bytes: 181595  starts: b'\xef\xbb\xbf<!DOC'
-error: None
+bytes: 0  starts: b''
+error: RuntimeError("page 16: HTTPSConnectionPool(host='fra.gov.eg', port=443): Max retries exceeded with url: /en/%D8%B3%D8%AC%D9%84%D8%A7%D8%AA-%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84/page/16/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))")
 columns used: {'name': 'Company', 'type': 'Company', 'id': None, 'lei': None, 'city': None, 'date': 'Licensing Date', 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['', 'Company', 'Licensing Date']
-data rows: 11  kept: 11
-type values: [('جمعيه رجال اعمال اسكندريه مشروع تنميه المنشات الصغيره والحرفيه', 1), ('تساهيل للتمويل متناهي الصغر TASAHEEL MICROFINANCE COMPANY SAE TASAHEEL', 1), ('جمعيه تنميه المجتمع المحلي بعصفور', 1), ('الجمعيه المصريه لتنميه وتطوير المشروعات (لييد)', 1), ('جمعيه تنميه المشروعات الصغيره والنهوض بالمجتمع', 1), ('جمعيه تنميه المجتمع المحلي بالصريف والجوهري', 1), ('المؤسسه المصريه للتمويل', 1), ('جمعيه سيدات الاعمال لتنميه الصناعات الصغيره والمتوسطه بالدقهليه', 1), ('جمعيه شروق مصر للقروض متناهيه الصغر', 1), ('جمعيه تنميه المشروعات الصغيره ببورسعيدمشروع تنميه المنشات الصغيره والحرفيه', 1), ('خدمات المشاريع المتناهيه الصغر ريفي', 1)]
+data rows: 20  kept: 20
+type values: [('العربي الافريقي الدولي للتاجير التمويلي', 1), ('جمعيه تنميه المجتمع المحلي بالمطريه المنتزه', 1), ('المصريه لخدمات التاجير التمويلي فين ليس (المصريه لخدمات التاجير التمويلي فين ليز سابقا)', 1), ('جمعيه رجال اعمال بسيون الغربيه', 1), ('اميل للخدمات الماليه ( امل مصر للتاجير التمويلي سابقا ) (توشكي للتاجير التمويلي سابقا)', 1), ('جمعيه الاصلاح لتنميه المجتمع', 1), ('بلتون للتاجير التمويلي والتخصيم (بلتون للتاجير التمويلي سابقا )', 1), ('جمعيه الوحده الاجتماعيه السكنيه بمدينه الصف الجيزه', 1), ('التجاري الدولي للتمويل', 1), ('الجمعيه المصريه للشباب والتنميه', 1), ('ايزيليس للتاجير التمويلي EASYLEASE', 1), ('فليند لتمويل المشروعات الصغيره والمتوسطه FLEND SME FINANCING', 1), ('جمعيه تنميه المجتمع لذوي الاحتياجات الخاصه بطهطا', 1), ('جي بي للتاجير التمويلي G B LEASE SAE', 1), ('الاهلي كابيتال للتمويل متناهي الصغر تمكين', 1), ('المؤسسه المصريه للتنميه والتدريب', 1), ('مصر فاينانس للخدمات الماليه', 1), ('سهل لتمويل المشروعات المتوسطه والصغري SAHL FOR FINANCE SMALL AND MEDIUM PROJECTS', 1), ('جمعيه رؤيه للتنميه بطهطا', 1), ('تدبير للتاجير التمويلي و التخصيم', 1)]
 first lines:
-'<!DOCTYPE html>'
-'<html lang="en-US">'
-'<head>'
-'    <meta charset="UTF-8">'
-'    <!-- Set the viewport width to device width for mobile -->'
-'    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>'
-'    <title>Registers in the Financing Sector &#8211; Page 36 &#8211; الهيئة العامة للرقابة المالية</title>'
-"<meta name='robots' content='max-image-preview:large' />"
+''
