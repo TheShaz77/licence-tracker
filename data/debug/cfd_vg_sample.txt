@@ -1,5 +1,5 @@
 url: https://cfds.thebcr.com/
-bytes: 325980  starts: b'<!DOCTYP'
+bytes: 326217  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -16,7 +16,7 @@ first lines:
 '    <meta name="viewport" content="width=device-width, initial-scale=1.0" />'
 
 url: https://www.fibogroup.com/
-bytes: 64922  starts: b'<!DOCTYP'
+bytes: 65008  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -84,14 +84,14 @@ first lines:
 '\t<meta name="generator" content="Framer 1038c38">'
 
 url: https://zitaplus.com/
-bytes: 79125  starts: b'\xef\xbb\xbf<!DOC'
+bytes: 79215  starts: b'\xef\xbb\xbf<!DOC'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
 data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
-'<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>Regulated Forex Broker in UAE | ZitaPlus</title><meta name=description content="Trade forex, commodities, indices, stocks, and energy instruments at ZitaPlus with top-tier pricing and fast execution."><meta name=keywords content=English><'
+'<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>ZitaPlus: Forex Broker and Liquidity Provider</title><meta name=description content="Trade forex, commodities, indices, stocks, and energy instruments at ZitaPlus with top-tier pricing and fast execution."><meta name=keywords content=Engl'
 'else{if(response.indexOf("message:202008")>-1){openModal(\'Error!\',\'It looks like you are already registered. Please log in to continue.\',\'error\');}'
 'else if(response.indexOf("message:202009")>-1){openModal(\'Error!\',\'An error has occurred. Please refresh the page and try again.\',\'error\');}'
 'else if(response.indexOf("message:202011")>-1){openModal(\'Error!\',\'Unfortunately, we are unable to accept registrations from your country at this time. For further assistance, please contact our support team.\',\'error\');}'
@@ -101,7 +101,7 @@ first lines:
 'else if(response.indexOf("message:202018")>-1){openModal(\'Error!\',\'Country information could not be found.\',\'error\');}'
 
 url: https://zooe.com/
-bytes: 208664  starts: b'<!doctyp'
+bytes: 208696  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -135,7 +135,7 @@ first lines:
 ''
 
 url: https://www.instaforex.com/
-bytes: 360556  starts: b'<!DOCTYP'
+bytes: 364254  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
