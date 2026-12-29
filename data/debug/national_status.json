@@ -115,11 +115,11 @@
  },
  "CL": {
   "CMF fintech register (Registro de Prestadores de Servicios Financieros) (probe)": "disabled: discovery probe (current jurisdictions/data only)",
-  "CMF register - bank subsidiaries operating payment cards": "ok: 2 firms",
-  "CMF register - non-bank credit card issuers": "ok: 10 firms",
-  "CMF register - non-bank prepaid card issuers (e-money)": "ok: 15 firms",
-  "CMF register - payment card operators (acquirers)": "ok: 10 firms",
-  "CMF register - savings and credit cooperatives": "ok: 7 firms",
+  "CMF register - bank subsidiaries operating payment cards": "timeout (connect)",
+  "CMF register - non-bank credit card issuers": "timeout (connect)",
+  "CMF register - non-bank prepaid card issuers (e-money)": "timeout (connect)",
+  "CMF register - payment card operators (acquirers)": "timeout (connect)",
+  "CMF register - savings and credit cooperatives": "timeout (connect)",
   "date": "2026-12-28"
  },
  "CN": {
@@ -267,7 +267,7 @@
  "ID": {
   "BI e-licensing": "disabled: discovery probe (current jurisdictions/data only)",
   "BI licensed institutions (probe)": "disabled: discovery probe (current jurisdictions/data only)",
-  "BI licensed payment system institutions": "ok: 10 firms",
+  "BI licensed payment system institutions": "read failed: no matching table on the page; table headers were: []",
   "BI payment service providers list": "disabled: discovery probe (current jurisdictions/data only)",
   "OJK homepage": "disabled: discovery probe (current jurisdictions/data only)",
   "OJK licensed digital financial asset (crypto) traders, exchange, clearing and custodian": "ok: 23 firms",
@@ -376,9 +376,9 @@
   "www.bnm.md homepage": "disabled: discovery probe (current jurisdictions/data only)"
  },
  "ME": {
-  "CBCG register of banks": "read failed: no firms matched",
-  "CBCG register of e-money institutions": "read failed: no firms matched",
-  "CBCG register of payment institutions": "read failed: no firms matched",
+  "CBCG register of banks": "disconnected",
+  "CBCG register of e-money institutions": "disconnected",
+  "CBCG register of payment institutions": "disconnected",
   "date": "2026-12-28"
  },
  "MG": {
@@ -736,9 +736,9 @@
   "date": "2026-12-28"
  },
  "TR": {
-  "BDDK banks": "ok: 66 firms",
-  "CBRT e-money institutions": "ok: 52 firms",
-  "CBRT payment institutions": "ok: 20 firms",
+  "BDDK banks": "timeout",
+  "CBRT e-money institutions": "connection failed",
+  "CBRT payment institutions": "connection failed",
   "SPK crypto asset service providers": "ok: 44 firms",
   "SPK crypto list page": "disabled: discovery probe (current jurisdictions/data only)",
   "date": "2026-12-28"
@@ -757,11 +757,11 @@
   "date": "2026-12-28"
  },
  "UY": {
-  "BCU banks": "ok: 11 firms",
-  "BCU exchange houses": "ok: 30 firms",
-  "BCU financial houses": "ok: 1 firms",
-  "BCU financial services companies": "ok: 18 firms",
-  "BCU funds transfer companies": "ok: 7 firms",
+  "BCU banks": "timeout (connect)",
+  "BCU exchange houses": "timeout (connect)",
+  "BCU financial houses": "timeout (connect)",
+  "BCU financial services companies": "timeout (connect)",
+  "BCU funds transfer companies": "timeout (connect)",
   "BCU payment system register - e-money issuers (probe)": "disabled: discovery probe (current jurisdictions/data only)",
   "BCU virtual asset service providers (probe - register empty so far)": "disabled: discovery probe (current jurisdictions/data only)",
   "date": "2026-12-28"
