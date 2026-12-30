@@ -16,7 +16,7 @@ first lines:
 '    <link rel="stylesheet" href="/static/eng/css/new/sub_new1.css" />'
 
 url: https://www.fss.or.kr/eng/fncco/engCoreMngmt/fisisBank.do?menuNo=400114
-bytes: 180501  starts: b'<!DOCTYP'
+bytes: 180545  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': '(guessed) Category', 'type': 'Category', 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['Category', 'Basic Financial Information', 'Key Management Indicators']

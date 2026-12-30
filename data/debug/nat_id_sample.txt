@@ -8,18 +8,18 @@ type values: [('', 23)]
 first lines:
 '(binary)'
 
-url: https://www.ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Documents/Daftar%20Penyelengara%20ITSK%20Posisi%2014%20Desember%202026.pdf
-bytes: 5080492  starts: b'%PDF-1.4'
+url: https://www.ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Documents/Daftar%20Penyelenggara%20ITSK%20Posisi%2029%20Desember%202026.pdf
+bytes: 6089894  starts: b'%PDF-1.4'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name']
-data rows: 21  kept: 21
-type values: [('', 21)]
+data rows: 23  kept: 23
+type values: [('', 23)]
 first lines:
 '(binary)'
 
 url: https://www.bi.go.id/en/layanan/informasi-perizinan/sistem-pembayaran/default.aspx
-bytes: 18912  starts: b'<!-- sav'
+bytes: 18910  starts: b'<!-- sav'
 error: RuntimeError('no matching table on the page; table headers were: []')
 columns used: None
 headers: None
