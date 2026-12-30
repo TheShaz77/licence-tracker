@@ -1,5 +1,5 @@
 url: https://cfds.thebcr.com/
-bytes: 326217  starts: b'<!DOCTYP'
+bytes: 326208  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -16,7 +16,7 @@ first lines:
 '    <meta name="viewport" content="width=device-width, initial-scale=1.0" />'
 
 url: https://www.fibogroup.com/
-bytes: 65008  starts: b'<!DOCTYP'
+bytes: 64947  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -50,7 +50,7 @@ first lines:
 '//# sourceURL=breeze-prefetch-js-extra</script> <link rel="https://api.w.org/" href="https://www.ftdsystem.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.ftdsystem.com/wp-json/wp/v2/pages/21771" /><link rel="EditURI" type="application/rsd+xml" title="RSD'
 
 url: https://www.ifcmarkets.com/
-bytes: 196641  starts: b'<!DOCTYP'
+bytes: 196594  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -58,7 +58,7 @@ data rows: 1  kept: 1
 type values: [('', 1)]
 first lines:
 '<!DOCTYPE HTML><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"><head prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# article: http://ogp.me/ns/article#"><script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push==\'function\')w[g].push(i)})'
-"(window,'GTM-KCLGMJQ','google_tags_first_party');</script><script>(function(w,d,s,l){w[l]=w[l]||[];(function(){w[l].push(arguments);})('set', 'developer_id.dYzg1YT', true);"
+"(window,'GTM-KCLGMJQ','google_tags_first_party');</script><script>(function(w,d,s,l){w[l]=w[l]||[];"
 "\t\tw[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],"
 "\t\tj=d.createElement(s);j.async=true;j.src='/m59p/';"
 '\t\tf.parentNode.insertBefore(j,f);'
@@ -66,25 +66,8 @@ first lines:
 '        window.dataLayer = window.dataLayer || [];'
 '        function gtag(){dataLayer.push(arguments);}'
 
-url: https://www.trive.com/
-bytes: 891699  starts: b'<!doctyp'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'id', 'website', 'status']
-data rows: 1  kept: 1
-type values: [('', 1)]
-first lines:
-'<!doctype html>'
-'<!-- Made in Framer · framer.com ✨ -->'
-'<!-- Published Sep 25, 2026, 9:25 AM UTC -->'
-'<html lang="en-MT">'
-'<head>'
-'\t<meta charset="utf-8">'
-'\t<meta name="viewport" content="width=device-width">'
-'\t<meta name="generator" content="Framer 1038c38">'
-
 url: https://zitaplus.com/
-bytes: 79215  starts: b'\xef\xbb\xbf<!DOC'
+bytes: 79205  starts: b'\xef\xbb\xbf<!DOC'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -101,7 +84,7 @@ first lines:
 'else if(response.indexOf("message:202018")>-1){openModal(\'Error!\',\'Country information could not be found.\',\'error\');}'
 
 url: https://zooe.com/
-bytes: 208696  starts: b'<!doctyp'
+bytes: 208681  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -135,7 +118,7 @@ first lines:
 ''
 
 url: https://www.instaforex.com/
-bytes: 364254  starts: b'<!DOCTYP'
+bytes: 364340  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
