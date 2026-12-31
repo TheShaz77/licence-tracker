@@ -1838,6 +1838,11 @@
 "name": "CROWN FOODS LIMITED",
 "period": "2026-03-31"
 },
+"ch:02649752": {
+"employees": 0,
+"name": "CITICOURT &amp; CO LIMITED",
+"period": "2025-12-31"
+},
 "ch:02652783": {
 "employees": 1,
 "name": "FRIENDS LTD",
@@ -2585,7 +2590,7 @@
 "ch:03339521": {
 "employees": 0,
 "name": "OAKHAVEN LOTTERY COMPANY LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:03346403": {
 "employees": 5,
@@ -2965,6 +2970,13 @@
 "name": "CROSS CHANNEL ENTERPRISES LIMITED",
 "period": "2025-06-30"
 },
+"ch:03591241": {
+"currency": "GBP",
+"employees": 0,
+"name": "Hedge Funds Investment Management Limited",
+"period": "2025-12-31",
+"revenue": 1400.0
+},
 "ch:03597393": {
 "employees": 2,
 "name": "CENTRAL NEWS LIMITED",
@@ -3014,6 +3026,11 @@
 "employees": 2,
 "name": "TOTAL DOMINION LTD",
 "period": "2025-09-30"
+},
+"ch:03631066": {
+"employees": 0,
+"name": "GATE CAPITAL GROUP LTD",
+"period": "2026-03-31"
 },
 "ch:03631732": {
 "employees": 7,
@@ -4350,7 +4367,7 @@
 "ch:04305430": {
 "employees": 0,
 "name": "Divine Money Transfer Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:04306141": {
 "employees": 4,
@@ -6327,7 +6344,7 @@
 "ch:04852077": {
 "employees": 0,
 "name": "Acadian Leisure Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:04855199": {
 "employees": 12,
@@ -6764,9 +6781,9 @@
 "period": "2025-12-31"
 },
 "ch:04995400": {
-"employees": 6,
-"name": "ZAK MONEY EXCHANGE LIMITED",
-"period": "2025-03-31"
+"employees": 4,
+"name": "COBANQ LTD",
+"period": "2026-03-31"
 },
 "ch:04999322": {
 "employees": 4,
@@ -7456,7 +7473,7 @@
 "ch:05183966": {
 "employees": 1,
 "name": "JALLOH ENTERPRISE LIMITED",
-"period": "2024-12-31"
+"period": "2025-12-31"
 },
 "ch:05184397": {
 "employees": 2,
@@ -8278,7 +8295,7 @@
 "ch:05407668": {
 "employees": 0,
 "name": "Intergrity Services Limited",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:05408298": {
 "employees": 7,
@@ -10020,7 +10037,7 @@
 "ch:05935859": {
 "employees": 4,
 "name": "FERRO SERVICES LIMITED",
-"period": "2024-12-31"
+"period": "2025-12-31"
 },
 "ch:05935975": {
 "employees": 0,
@@ -11490,7 +11507,7 @@
 "ch:06407856": {
 "employees": 3,
 "name": "Sapien Capital Limited",
-"period": "2025-09-10"
+"period": "2026-09-10"
 },
 "ch:06408055": {
 "employees": 2,
@@ -11754,7 +11771,7 @@
 "ch:06485169": {
 "employees": 0,
 "name": "TOUCHSTONE GAMES LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:06486729": {
 "employees": 4,
@@ -11891,7 +11908,7 @@
 "ch:06525302": {
 "employees": 4,
 "name": "ADVANCE BUSINESS COM (EUROPE) LTD",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:06525428": {
 "employees": 4,
@@ -13279,7 +13296,7 @@
 "ch:06909016": {
 "employees": 0,
 "name": "LEK SECURITIES UK LIMITED",
-"period": "2024-12-31"
+"period": "2025-12-31"
 },
 "ch:06909772": {
 "currency": "GBP",
@@ -14923,6 +14940,11 @@
 "name": "Risq Capital Ltd",
 "period": "2025-12-31"
 },
+"ch:07210167": {
+"employees": 0,
+"name": "REMFORE LTD",
+"period": "2025-06-30"
+},
 "ch:07210335": {
 "employees": 1,
 "name": "NIKHIL PATEL LIMITED",
@@ -15662,6 +15684,11 @@
 "ch:07333059": {
 "employees": 11,
 "name": "Hogshill Stores Limited",
+"period": "2026-03-31"
+},
+"ch:07333833": {
+"employees": 6,
+"name": "COMPLETE FINANCIAL UK TRADING LIMITED",
 "period": "2026-03-31"
 },
 "ch:07334700": {
@@ -17780,6 +17807,13 @@
 "employees": 2,
 "name": "Om Shiv Limited",
 "period": "2025-07-31"
+},
+"ch:07690337": {
+"currency": "GBP",
+"employees": 10,
+"name": "Olympia Wealth Management Ltd",
+"period": "2025-12-31",
+"revenue": 4654680.0
 },
 "ch:07690746": {
 "employees": 10,
@@ -23658,6 +23692,11 @@
 "name": "A &amp; K MEXBOROUGH LIMITED",
 "period": "2025-08-31"
 },
+"ch:08681338": {
+"employees": 60,
+"name": "ROZE INT (PVT) LTD",
+"period": "2025-12-31"
+},
 "ch:08681727": {
 "employees": 2,
 "name": "INNOVTEC SOLUTIONS LTD",
@@ -24585,6 +24624,11 @@
 "name": "PAWN IT LIMITED",
 "period": "2025-12-31"
 },
+"ch:08812007": {
+"employees": 3,
+"name": "Dealglobe Limited",
+"period": "2025-12-31"
+},
 "ch:08812249": {
 "employees": 5,
 "name": "ULTRA STORES PREMIER LTD",
@@ -25012,7 +25056,7 @@
 "ch:08865887": {
 "employees": 5,
 "name": "EDALE UK MANAGEMENT LIMITED",
-"period": "2025-03-30"
+"period": "2026-03-30"
 },
 "ch:08866746": {
 "employees": 10,
@@ -27522,6 +27566,11 @@
 "name": "SAFENED LTD",
 "period": "2024-12-31"
 },
+"ch:09222120": {
+"employees": 2,
+"name": "SIGMA GAMING LIMITED",
+"period": "2026-03-31"
+},
 "ch:09222425": {
 "employees": 2,
 "name": "Colombian Coffee Ltd",
@@ -28004,7 +28053,7 @@
 "ch:09284056": {
 "employees": 4,
 "name": "MAGNA FINANCIAL LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:09285238": {
 "employees": 2,
@@ -29770,9 +29819,9 @@
 "period": "2025-04-30"
 },
 "ch:09569160": {
-"employees": 5,
+"employees": 4,
 "name": "BULLETPROOF GAMES LTD",
-"period": "2025-03-30"
+"period": "2026-03-30"
 },
 "ch:09569722": {
 "employees": 0,
@@ -30189,9 +30238,9 @@
 "period": "2025-06-30"
 },
 "ch:09618798": {
-"employees": 0,
+"employees": 2,
 "name": "ULTIMATE GAMING LTD",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:09619145": {
 "employees": 1,
@@ -32857,7 +32906,7 @@
 "ch:09964977": {
 "employees": 3,
 "name": "SENDSPEND LIMITED",
-"period": "2024-12-30"
+"period": "2025-12-30"
 },
 "ch:09965025": {
 "employees": 0,
@@ -32932,6 +32981,11 @@
 "ch:10072744": {
 "employees": 0,
 "name": "CARTHAGO LTD",
+"period": "2026-03-31"
+},
+"ch:10082289": {
+"employees": 3,
+"name": "FGC EXCHANGE LTD",
 "period": "2026-03-31"
 },
 "ch:10091224": {
@@ -39706,7 +39760,7 @@
 "ch:10998879": {
 "employees": 2,
 "name": "PELICAN PAYMENT SERVICES LTD",
-"period": "2024-12-31"
+"period": "2025-12-31"
 },
 "ch:11000067": {
 "employees": 0,
@@ -40547,8 +40601,8 @@
 },
 "ch:11096023": {
 "employees": 0,
-"name": "EDIPHY MARKETS LIMITED",
-"period": "2025-03-31"
+"name": "EDIPHY MARKETS LTD",
+"period": "2026-03-31"
 },
 "ch:11096265": {
 "employees": 0,
@@ -41415,7 +41469,7 @@
 "ch:11232235": {
 "employees": 2,
 "name": "YARKSH FX LIMITED",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:11232591": {
 "employees": 3,
@@ -43887,11 +43941,9 @@
 "period": "2025-07-31"
 },
 "ch:11454223": {
-"currency": "GBP",
 "employees": 2,
-"name": "XChange Finance Limited",
-"period": "2024-12-31",
-"revenue": 1200.0
+"name": "XCHANGE FINANCE LIMITED",
+"period": "2025-12-31"
 },
 "ch:11454659": {
 "employees": 0,
@@ -55378,7 +55430,7 @@
 "ch:12504761": {
 "employees": 4,
 "name": "HEWAD EXCHANGE LTD",
-"period": "2025-03-31"
+"period": "2026-03-31"
 },
 "ch:12505760": {
 "employees": 4,
@@ -88334,6 +88386,11 @@
 "period": "2026-03-31",
 "revenue": 1493662.0
 },
+"ch:OC396554": {
+"employees": 1,
+"name": "Flexagon Capital Solutions LLP",
+"period": "2026-03-31"
+},
 "ch:OC401960": {
 "currency": "GBP",
 "employees": 12,
@@ -94066,7 +94123,7 @@
 "name": "RAEBURN CHRISTIE CLARK &amp; WALLACE LLP",
 "period": "2026-03-31"
 },
-"ch:basic": "BasicCompanyDataAsOneFile-2026-12-30.zip",
+"ch:basic": "BasicCompanyDataAsOneFile-2026-12-31.zip",
 "ch:files": [
 "Accounts_Bulk_Data-2026-08-20.zip",
 "Accounts_Bulk_Data-2026-08-21.zip",
@@ -94163,6 +94220,7 @@
 "Accounts_Bulk_Data-2026-12-26.zip",
 "Accounts_Bulk_Data-2026-12-29.zip",
 "Accounts_Bulk_Data-2026-12-30.zip",
+"Accounts_Bulk_Data-2026-12-31.zip",
 "Accounts_Monthly_Data-April2026.zip",
 "Accounts_Monthly_Data-August2026.zip",
 "Accounts_Monthly_Data-December2025.zip",
@@ -94997,7 +95055,6 @@
 "igm_gb:5049": "01794927",
 "igm_gb:5051": "02263980",
 "igm_gb:50540": "FC035627",
-"igm_gb:5059": "06419933",
 "igm_gb:5060": "03458520",
 "igm_gb:5065": "03689508",
 "igm_gb:5067": "01757875",
@@ -95134,7 +95191,6 @@
 "igm_gb:54920": "SC230183",
 "igm_gb:54965": "12052929",
 "igm_gb:5502": "00723154",
-"igm_gb:5521": "03118313",
 "igm_gb:5542": "00876956",
 "igm_gb:5550": "00936729",
 "igm_gb:55507": "11759932",
@@ -101881,7 +101937,7 @@
 ]
 },
 "q:Q142342476": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "linkedin": "https://www.linkedin.com/company/11797405",
 "parent": "",
 "parent_linkedin": "",
@@ -248406,93 +248462,93 @@
 "website": "https://zyvest.com"
 },
 "wd:cc": {
-"AD": "2026-12-30",
-"AE": "2026-12-30",
-"AR": "2026-12-30",
-"AT": "2026-12-30",
-"AU": "2026-12-30",
-"AW": "2026-12-30",
-"BD": "2026-12-30",
-"BE": "2026-12-30",
-"BG": "2026-12-30",
-"BM": "2026-12-30",
-"BN": "2026-12-30",
-"BR": "2026-12-30",
-"BS": "2026-12-30",
-"BZ": "2026-12-30",
-"CA": "2026-12-30",
-"CH": "2026-12-30",
-"CL": "2026-12-30",
-"CO": "2026-12-30",
-"CR": "2026-12-30",
-"CW": "2026-12-30",
-"CY": "2026-12-30",
-"CZ": "2026-12-30",
-"DE": "2026-12-30",
-"DK": "2026-12-30",
-"DO": "2026-12-30",
-"EC": "2026-12-30",
-"EE": "2026-12-30",
-"EG": "2026-12-30",
-"ES": "2026-12-30",
-"ET": "2026-12-30",
-"FI": "2026-12-30",
-"FJ": "2026-12-30",
-"FR": "2026-12-30",
-"GB": "2026-12-30",
-"GE": "2026-12-30",
-"GG": "2026-12-30",
-"GM": "2026-12-30",
-"GR": "2026-12-30",
-"HK": "2026-12-30",
-"HR": "2026-12-30",
-"HU": "2026-12-30",
-"ID": "2026-12-30",
-"IE": "2026-12-30",
-"IM": "2026-12-30",
-"IN": "2026-12-30",
-"IS": "2026-12-30",
-"IT": "2026-12-30",
-"JE": "2026-12-30",
-"KR": "2026-12-30",
-"LI": "2026-12-30",
-"LT": "2026-12-30",
-"LU": "2026-12-30",
-"LV": "2026-12-30",
-"MC": "2026-12-30",
-"MD": "2026-12-30",
-"ME": "2026-12-30",
-"MN": "2026-12-30",
-"MT": "2026-12-30",
-"MU": "2026-12-30",
-"MW": "2026-12-30",
-"MY": "2026-12-30",
-"NA": "2026-12-30",
-"NG": "2026-12-30",
-"NL": "2026-12-30",
-"NO": "2026-12-30",
-"NZ": "2026-12-30",
-"OM": "2026-12-30",
-"PL": "2026-12-30",
-"PT": "2026-12-30",
-"RO": "2026-12-30",
-"RS": "2026-12-30",
-"SC": "2026-12-30",
-"SE": "2026-12-30",
-"SG": "2026-12-30",
-"SI": "2026-12-30",
-"SK": "2026-12-30",
-"SM": "2026-12-30",
-"TC": "2026-12-30",
-"TH": "2026-12-30",
-"TO": "2026-12-30",
-"TR": "2026-12-30",
-"TW": "2026-12-30",
-"US": "2026-12-30",
-"UY": "2026-12-30",
-"VC": "2026-12-30",
-"VG": "2026-12-30",
-"ZA": "2026-12-30"
+"AD": "2026-12-31",
+"AE": "2026-12-31",
+"AR": "2026-12-31",
+"AT": "2026-12-31",
+"AU": "2026-12-31",
+"AW": "2026-12-31",
+"BD": "2026-12-31",
+"BE": "2026-12-31",
+"BG": "2026-12-31",
+"BM": "2026-12-31",
+"BN": "2026-12-31",
+"BR": "2026-12-31",
+"BS": "2026-12-31",
+"BZ": "2026-12-31",
+"CA": "2026-12-31",
+"CH": "2026-12-31",
+"CL": "2026-12-31",
+"CO": "2026-12-31",
+"CR": "2026-12-31",
+"CW": "2026-12-31",
+"CY": "2026-12-31",
+"CZ": "2026-12-31",
+"DE": "2026-12-31",
+"DK": "2026-12-31",
+"DO": "2026-12-31",
+"EC": "2026-12-31",
+"EE": "2026-12-31",
+"EG": "2026-12-31",
+"ES": "2026-12-31",
+"ET": "2026-12-31",
+"FI": "2026-12-31",
+"FJ": "2026-12-31",
+"FR": "2026-12-31",
+"GB": "2026-12-31",
+"GE": "2026-12-31",
+"GG": "2026-12-31",
+"GM": "2026-12-31",
+"GR": "2026-12-31",
+"HK": "2026-12-31",
+"HR": "2026-12-31",
+"HU": "2026-12-31",
+"ID": "2026-12-31",
+"IE": "2026-12-31",
+"IM": "2026-12-31",
+"IN": "2026-12-31",
+"IS": "2026-12-31",
+"IT": "2026-12-31",
+"JE": "2026-12-31",
+"KR": "2026-12-31",
+"LI": "2026-12-31",
+"LT": "2026-12-31",
+"LU": "2026-12-31",
+"LV": "2026-12-31",
+"MC": "2026-12-31",
+"MD": "2026-12-31",
+"ME": "2026-12-31",
+"MN": "2026-12-31",
+"MT": "2026-12-31",
+"MU": "2026-12-31",
+"MW": "2026-12-31",
+"MY": "2026-12-31",
+"NA": "2026-12-31",
+"NG": "2026-12-31",
+"NL": "2026-12-31",
+"NO": "2026-12-31",
+"NZ": "2026-12-31",
+"OM": "2026-12-31",
+"PL": "2026-12-31",
+"PT": "2026-12-31",
+"RO": "2026-12-31",
+"RS": "2026-12-31",
+"SC": "2026-12-31",
+"SE": "2026-12-31",
+"SG": "2026-12-31",
+"SI": "2026-12-31",
+"SK": "2026-12-31",
+"SM": "2026-12-31",
+"TC": "2026-12-31",
+"TH": "2026-12-31",
+"TO": "2026-12-31",
+"TR": "2026-12-31",
+"TW": "2026-12-31",
+"US": "2026-12-31",
+"UY": "2026-12-31",
+"VC": "2026-12-31",
+"VG": "2026-12-31",
+"ZA": "2026-12-31"
 },
 "wd:lei:097900CAKA0000233454": {
 "checked": "2026-12-11",
