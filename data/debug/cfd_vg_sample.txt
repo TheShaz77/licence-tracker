@@ -1,5 +1,5 @@
 url: https://cfds.thebcr.com/
-bytes: 326208  starts: b'<!DOCTYP'
+bytes: 326172  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -16,7 +16,7 @@ first lines:
 '    <meta name="viewport" content="width=device-width, initial-scale=1.0" />'
 
 url: https://www.fibogroup.com/
-bytes: 64947  starts: b'<!DOCTYP'
+bytes: 64787  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -33,7 +33,7 @@ first lines:
 '<script type="text/javascript" src="/assets/script-0-e9cA7R4cwXviHI87kwWfRg.js"></script>'
 
 url: https://www.ftdsystem.com/
-bytes: 161082  starts: b'<!DOCTYP'
+bytes: 161065  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -67,7 +67,7 @@ first lines:
 '        function gtag(){dataLayer.push(arguments);}'
 
 url: https://zitaplus.com/
-bytes: 79205  starts: b'\xef\xbb\xbf<!DOC'
+bytes: 79224  starts: b'\xef\xbb\xbf<!DOC'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -84,7 +84,7 @@ first lines:
 'else if(response.indexOf("message:202018")>-1){openModal(\'Error!\',\'Country information could not be found.\',\'error\');}'
 
 url: https://zooe.com/
-bytes: 208681  starts: b'<!doctyp'
+bytes: 208695  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -101,24 +101,24 @@ first lines:
 '\t<link rel="pingback" href="https://zooe.com/xmlrpc.php" />'
 
 url: https://www.exness.com/
-bytes: 593771  starts: b'<!DOCTYP'
-error: None
-columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
-headers: ['name', 'id', 'website', 'status']
-data rows: 1  kept: 1
-type values: [('', 1)]
+bytes: 238852  starts: b'<!DOCTYP'
+error: RuntimeError('licence statement (firm name + licence number) no longer found on the page')
+columns used: None
+headers: None
+data rows: None  kept: None
+type values: None
 first lines:
-'<!DOCTYPE html><html lang="en" noreg dir="ltr"><head><meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><link rel="preload" as="image" imagesrcset="https://d33vw3iu5hs0zi.cloudfront.net/media/sm_home_header_background_5af89fa200.jpg 576w,https'
+'<!DOCTYPE html><html lang="en"  lang="en" dir="ltr"><head><meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"> <title>Exness | Trusted Global Partner in Financial Trading and Technology</title> <meta name="description" content="We are Exness, a'
 '      window.__initFontFaceObserver = function() {'
 '        /* Font Face Observer v2.3.0 - © Bram Stein. License: BSD-3-Clause */(function(){function p(a,c){document.addEventListener?a.addEventListener("scroll",c,!1):a.attachEvent("scroll",c)}function u(a){document.body?a():document.addEventListener?document.addEventListener("DOMContentLoaded",functi'
 '      };'
 '    </script><script>(function(t){const e="staticLoaded";if(!localStorage.getItem(e)){window.__initFontFaceObserver(),localStorage.setItem(e,"true"),document.documentElement.style.opacity="0";const n=t.fonts.map(function(o){return new window.FontFaceObserver(o.family,{weight:o.weight}).load(t.checkS'
 '</script> <script>(()=>{const r="lcp-detected";let n=!1;function t(){n||(n=!0,document.dispatchEvent(new CustomEvent(r)))}window._onLCP=function(e){n?e():document.addEventListener(r,e,{once:!0})};function o(e){document.readyState==="loading"?document.addEventListener("DOMContentLoaded",e,{once:!0}):'
-'</script><link rel="preload" href="/stats/opF2c/" as="script"> <script>(function(){const scriptFile = "/stats/opF2c/";'
+'</script><link rel="preload" href="https://www.googletagmanager.com/gtm.js?id=GTM-N6WTNZX5" as="script"> <script>(function(){const scriptFile = "https://www.googletagmanager.com/gtm.js?id=GTM-N6WTNZX5";'
 ''
 
 url: https://www.instaforex.com/
-bytes: 364340  starts: b'<!DOCTYP'
+bytes: 364353  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -135,7 +135,7 @@ first lines:
 '        <script>'
 
 url: https://www.oanda.com/bvi-en/
-bytes: 230800  starts: b'\n\n\n\n\n\n\n\n'
+bytes: 228854  starts: b'\n\n\n\n\n\n\n\n'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -152,7 +152,7 @@ first lines:
 ''
 
 url: https://deriv.com/regulatory
-bytes: 129505  starts: b'<!DOCTYP'
+bytes: 129647  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'website', 'status']
