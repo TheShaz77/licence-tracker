@@ -10,13 +10,13 @@ first lines:
 '<!DOCTYPE html>'
 '<html lang="es">'
 '<head id="ctl00_HeaderMaster">'
-'    <!-- Response Elapsed Time: 15,6041-->'
+'    <!-- Response Elapsed Time: 9,0292-->'
 '    <title>'
 '\tLista de entidades supervisadas por la SUGEF'
 '</title><!-- OPEN GRAPH -->'
 
 url: https://www.sugef.fi.cr/entidades_supervisadas/Lista%20de%20Casas%20de%20Cambio.aspx
-bytes: 135030  starts: b'\r\n<!DOCT'
+bytes: 135037  starts: b'\r\n<!DOCT'
 error: None
 columns used: {'name': '(guessed) Descripción', 'type': None, 'id': None, 'lei': None, 'city': None, 'date': None, 'status': None, 'website': None, 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['Fecha de Actualización', 'Descripción', 'Año', 'Tipo de Documento']
@@ -27,7 +27,7 @@ first lines:
 '<!DOCTYPE html>'
 '<html lang="es">'
 '<head id="ctl00_HeaderMaster">'
-'    <!-- Response Elapsed Time: 0-->'
+'    <!-- Response Elapsed Time: 15,6232-->'
 '    <title>'
 '\tLista de entidades supervisadas por la SUGEF'
 '</title><!-- OPEN GRAPH -->'

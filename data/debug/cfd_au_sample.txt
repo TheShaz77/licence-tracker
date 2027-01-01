@@ -1,5 +1,5 @@
 url: https://www.eightcap.com/en/traders/about-us/
-bytes: 262303  starts: b'<!DOCTYP'
+bytes: 262359  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -10,7 +10,7 @@ first lines:
 '</p></div></div><div class="flex flex-col h-full fg-border-subtle border-t pt-2xl gap-3xl"><div class="flex flex-col gap-3xl xl:pr-5xl items-baseline flex-1"><p class="typography-label-md text-lg fg-text-default-black">FCA</p><p class="typography-body-md flex-1 overflow-hidden fg-text-default-black"'
 
 url: https://www.axi.com/au
-bytes: 768589  starts: b'<!DOCTYP'
+bytes: 768594  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -37,7 +37,7 @@ first lines:
 ''
 
 url: https://www.kcmtradeplus.com.au/
-bytes: 256608  starts: b'<!DOCTYP'
+bytes: 253743  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -63,7 +63,7 @@ type values: [('', 1)]
 first lines:
 '<!DOCTYPE html><html lang="en" dir="ltr" class="dwYJqa_variable"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2" as="font" crossorigin="" type="font/woff2"/><link'
 '$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentN'
-'</body></html>'
+'<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement(\'script\');d.innerHTML="window.__CF$cv$params={r:\'a7344a6e1c5fcb57\',t:\'MTc5ODgzNTUxOQ==\'};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new '
 
 url: https://www.mitrade.com/en
 bytes: 149785  starts: b'<!DOCTYP'
@@ -123,6 +123,23 @@ first lines:
 '  w.__zeroEarlyErrors=function(){'
 "    w.removeEventListener('error',save,true);"
 
+url: https://www.tmgm.com/en
+bytes: 359718  starts: b'<!DOCTYP'
+error: None
+columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
+headers: ['name', 'id', 'website', 'status']
+data rows: 1  kept: 1
+type values: [('', 1)]
+first lines:
+'<!DOCTYPE html><html  lang="en-US" class="" style=""><head><meta charset="utf-8">'
+'<meta name="viewport" content="width=device-width, initial-scale=1">'
+'<title>TMGM: CFD Broker | Award-Winning Global Online CFD Trading Platform</title>'
+'<link rel="preconnect" href="https://tmgm-cdn2.com" crossorigin="anonymous">'
+'<script src="//g.alicdn.com/frontend-lib/frontend-lib/2.3.74/antidom.js"></script><script src="//o.alicdn.com/frontend-lib/common-lib/jquery.min.js" clientSignal="1-xKr0u1R+cTVdTuNma1u9Kg13d26aad6mFJLR/AiKY2CBQ6J/JdE1AOGkfZ9rTKzEM9vfHUwvGCsD5pq46gsGM5aJZm3aNfw3OGrI/SKP7m8="></script><script src="htt'
+'<script type="text/javascript">(function(){var loaded=false;var evts=[\'scroll\',\'click\',\'touchstart\',\'wheel\',\'keydown\'];function loadGtm(){if(loaded)return;loaded=true;evts.forEach(function(e){window.removeEventListener(e,loadGtm,true);});(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({\'gtm.start\':'
+"new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],"
+"j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src="
+
 url: https://www.totality.com.au
 bytes: 90371  starts: b'<!DOCTYP'
 error: None
@@ -175,7 +192,7 @@ first lines:
 '<meta name="description" content="Leading online trading solutions for traders, investors and advisors, with direct global access to stocks, options, futures, currencies and bonds. Transparent, low commissions and financing rates and support for best execution.">'
 
 url: https://advancedmarkets.com/company/
-bytes: 142043  starts: b'<!doctyp'
+bytes: 140374  starts: b'<!doctyp'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
@@ -209,7 +226,7 @@ first lines:
 "\t\tw[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],"
 
 url: https://capital.com/en-au
-bytes: 558085  starts: b'<!DOCTYP'
+bytes: 559665  starts: b'<!DOCTYP'
 error: None
 columns used: {'name': 'name', 'type': None, 'id': 'id', 'lei': None, 'city': None, 'date': None, 'status': 'status', 'website': 'website', 'email': None, 'phone': None, 'country': None, 'regulator': None, 'address': None, 'end': None, 'exclude': None, 'require': None}
 headers: ['name', 'id', 'website', 'status']
