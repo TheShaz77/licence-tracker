@@ -1,29 +1,50 @@
 url: https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=12043
-bytes: 246  starts: b'<html><h'
+bytes: 534927  starts: b'<!DOCTYP'
 error: RuntimeError('no matching table on the page; table headers were: []')
 columns used: None
 headers: None
 data rows: None  kept: None
 type values: None
 first lines:
-"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 1128561306974676264<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>"
+'<!DOCTYPE html><html lang="en" data-beasties-container><head>'
+'    <meta charset="utf-8">'
+'    <title>Reserve Bank of India</title>'
+'    <base href="/">'
+'    <meta name="viewport" content="width=device-width, initial-scale=1">'
+'    <meta name="description" content="Reserve Bank of India — the nation\'s central bank. Policy rates, press releases, publications, regulatory guidance and citizen services.">'
+'    <meta name="robots" content="index, follow">'
+'    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">'
 
 url: https://rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2491
-bytes: 246  starts: b'<html><h'
+bytes: 534927  starts: b'<!DOCTYP'
 error: RuntimeError('no matching table on the page; table headers were: []')
 columns used: None
 headers: None
 data rows: None  kept: None
 type values: None
 first lines:
-"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 1128561306957386813<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>"
+'<!DOCTYPE html><html lang="en" data-beasties-container><head>'
+'    <meta charset="utf-8">'
+'    <title>Reserve Bank of India</title>'
+'    <base href="/">'
+'    <meta name="viewport" content="width=device-width, initial-scale=1">'
+'    <meta name="description" content="Reserve Bank of India — the nation\'s central bank. Policy rates, press releases, publications, regulatory guidance and citizen services.">'
+'    <meta name="robots" content="index, follow">'
+'    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">'
 
 url: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=3657
-bytes: 246  starts: b'<html><h'
+bytes: 534927  starts: b'<!DOCTYP'
 error: RuntimeError('no matching table on the page; table headers were: []')
 columns used: None
 headers: None
 data rows: None  kept: None
 type values: None
 first lines:
-"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 1128561306971720142<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>"
+'<!DOCTYPE html><html lang="en" data-beasties-container><head>'
+'    <meta charset="utf-8">'
+'    <title>Reserve Bank of India</title>'
+'    <base href="/">'
+'    <meta name="viewport" content="width=device-width, initial-scale=1">'
+'    <meta name="description" content="Reserve Bank of India — the nation\'s central bank. Policy rates, press releases, publications, regulatory guidance and citizen services.">'
+'    <meta name="robots" content="index, follow">'
+'    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">'
